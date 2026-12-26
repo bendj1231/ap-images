@@ -1,0 +1,120 @@
+{
+  "country": "philippines",
+  "region": "APAC",
+  "totalOperators": 12,
+  "internationalOperators": [
+    {
+      "name": "Philippine Airlines",
+      "file": "philippine-airlines.svg",
+      "title": "File:Philippine Airlines logo.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Philippine_Airlines_logo.svg",
+      "width": 512,
+      "height": 85,
+      "mime": "image/svg+xml"
+    }
+  ],
+  "regionalOperators": [
+    {
+      "name": "Cebu Pacific",
+      "file": "cebu-pacific.svg",
+      "title": "File:Cebu Pacific wordmark.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cebu_Pacific_wordmark.svg",
+      "width": 500,
+      "height": 98,
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "PAL Express",
+      "file": "pal-express.svg",
+      "title": "Logo.wine: PAL Express",
+      "url": "https://www.logo.wine/a/logo/PAL_Express/PAL_Express-Logo.wine.svg",
+      "width": 300,
+      "height": 100,
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "Philippines AirAsia",
+      "file": "philippines-airasia.svg",
+      "title": "File:AirAsia Logo.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/AirAsia_New_Logo.svg",
+      "width": 555,
+      "height": 320,
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "Cebgo",
+      "file": "cebgo.png",
+      "title": "File:Logo of Cebgo.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Logo_of_Cebgo.png",
+      "width": 300,
+      "height": 100,
+      "mime": "image/png"
+    },
+    {
+      "name": "Sunlight Air",
+      "file": "sunlight-air.png",
+      "title": "File:Sunlight-Air-PH-Logo.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sunlight-Air-PH-Logo.png",
+      "width": 300,
+      "height": 100,
+      "mime": "image/png"
+    },
+    {
+      "name": "SkyJet Airlines",
+      "file": "skyjet-airlines.png",
+      "title": "SkyJet Airlines",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/SkyJet_Airlines_Logo.png",
+      "width": 1734,
+      "height": 387,
+      "mime": "image/png"
+    },
+    {
+      "name": "Royal Air Philippines",
+      "file": "royal-air-philippines.png",
+      "title": "Royal Air Philippines",
+      "url": "https://content.airhex.com/content/logos/airlines_RW_350_100_r.png",
+      "width": 350,
+      "height": 100,
+      "mime": "image/png",
+      "note": "Demo image from Airhex"
+    },
+    {
+      "name": "Air Juan",
+      "file": "air-juan.png",
+      "title": "Air Juan",
+      "url": "https://content.airhex.com/content/logos/airlines_AO_350_100_r.png",
+      "width": 350,
+      "height": 100,
+      "mime": "image/png",
+      "note": "Demo image from Airhex"
+    },
+    {
+      "name": "Sky Pasada",
+      "file": "sky-pasada.png",
+      "title": "Sky Pasada",
+      "url": "https://app.skypasada.com/images/skypasada-logo-colored-01.png",
+      "width": 1920,
+      "height": 504,
+      "mime": "image/png"
+    },
+    {
+      "name": "Bangsamoro Airways",
+      "file": "bangsamoro-airways.png",
+      "title": "Bangsamoro Airways",
+      "url": null,
+      "width": null,
+      "height": null,
+      "mime": null
+    },
+    {
+      "name": "AirTrav",
+      "file": "airtrav.png",
+      "title": "AirTrav Philippines",
+      "url": null,
+      "width": null,
+      "height": null,
+      "mime": null,
+      "note": "Seaplane and charter operator (Manila-based)"
+    }
+  ]
+}
