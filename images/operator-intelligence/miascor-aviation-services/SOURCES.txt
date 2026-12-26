@@ -1,0 +1,20 @@
+MIASCOR imagery provenance — filed 2026-12-08, revised same pass after slot-truth audit
+All source frames are freely licensed Wikimedia Commons files used as mission/place/counterparty context imagery. They are not represented as MIASCOR corporate photography or as showing MIASCOR personnel/equipment unless the filed source itself says so.
+
+Mission/context frames:
+- src-baggage-handler.jpg — Commons baggage-handler/ramp mission texture; canonical derivatives apron-baggage-loading*.jpg and apron-custody-close.jpg
+- src-uld.jpg — Commons aircraft cargo-loader mission texture; canonical derivatives aircraft-hold-loader*.jpg and aircraft-consignment-close.jpg
+- src-dolly.jpg — Commons ULD/baggage-dolly ground-support texture; canonical derivatives uld-dolly-apron*.jpg and uld-apron-close.jpg
+- src-passport.jpg — Commons Manila NAIA Terminal 3 passenger-flow texture; canonical derivatives terminal-queue*.jpg
+- src-checkin.jpg — Commons airport check-in/passenger-counter mission texture; canonical derivatives passenger-counter*.jpg
+- src-catering-truck.jpg — Commons catering high-lift mission texture (visible third-party catering branding; used only as catering-context art, never as MIASCOR equipment); canonical derivatives catering-highlift-context*.jpg
+- src-naia-authority.jpg — Commons NAIA Terminal 4 exterior / Philippine airport-authority place texture; canonical derivatives naia-terminal-*.jpg
+
+Counterparty-subject frames:
+- qatar-airways-cargo-777f-src.jpg — Wikimedia Commons file “(A7-BFW) - Qatar Airways Cargo - Boeing 777-F - MSN 66341 - VGHS.jpg”; used for Qatar Airways Cargo counterparty/representation slots, never as MIASCOR equipment
+- gate-gourmet-8240-src.jpg — Wikimedia Commons file “Gate Gourmet 8240.JPG”; used for Gate Gourmet counterparty/catering-history slots
+- swissport-baggage-conveyor-src.jpg — Wikimedia Commons Swissport baggage conveyor/support-vehicle frame; used for the historical Swissport ownership/counterparty slot
+
+Variants are local crops/resizes of those frames. citadel-filing-mark-card.png is the filed Citadel mark composited onto a light tile so the mark remains legible on the dark strip card. No frame is represented as entity-true MIASCOR evidence.
+
+banjo-castillo-portrait.jpg — Banjo Castillo public professional portrait, mirrored from The Org CDN profile image (source page: https://theorg.com/org/citadel-pacific/org-chart/banjo-castillo); used solely as the verified person portrait beside the public professional-network door.

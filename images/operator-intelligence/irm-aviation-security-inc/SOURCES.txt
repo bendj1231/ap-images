@@ -1,0 +1,59 @@
+IRM AVIATION SECURITY — imagery provenance (filed 2026-12-08)
+
+All frames are mission/place context imagery from Wikimedia Commons,
+correctly licensed, resized to 1600px. NONE of these frames are IRM
+corporate photography, and none depict IRM personnel, clients or posts.
+The dossier never represents them as such. The public visual record of
+IRM itself is effectively empty — the imagery law therefore files the
+profession and the places, honestly captioned.
+
+naia-screening-lane.jpg
+  "Atlanta Security Line" — Wikimedia Commons, CC BY 2.0
+  the operational screening queue — the lane as it actually is
+naia-screening-lane-detail.jpg
+  "Flughafenkontrolle" — Wikimedia Commons, GFDL
+  the checkpoint control point — screening detail texture
+xray-baggage-screening.jpg
+  "X-ray baggage 2017" — Wikimedia Commons, CC BY-SA 4.0
+  walk-through metal detector and x-ray machine — the high-tech
+  screening systems lane (Rapiscan/Metor class equipment texture)
+airside-perimeter-post.jpg
+  "Jomo Kenyatta International Airport vehicle screening station" —
+  Wikimedia Commons, CC BY-SA 4.0
+  the landside/perimeter screening-station texture — access control
+  at the working edge
+cargo-security-warehouse.jpg
+  "733 AMS freight warehouse" — US Air Force photo, public domain
+  air-freight custody texture — the cargo-security chain context
+naia-terminal-departures.jpg
+  "Ninoy Aquino International Airport Terminal 3 in 2023" —
+  Wikimedia Commons, public domain. ENTITY-PLACE-TRUE — NAIA, the
+  company's primary operating footprint.
+naia-terminal-departures-detail.jpg
+  "Passport control at Manila's NAIA Terminal 3 in 2023" —
+  Wikimedia Commons, public domain. ENTITY-PLACE-TRUE — the control
+  lanes inside the company's primary footprint.
+clark-airport-terminal.jpg
+  "Clark International Airport, Clark Freeport Zone" — Wikimedia
+  Commons, CC0. ENTITY-PLACE-TRUE — the Clark footprint (terminal
+  carries the airport's former Diosdado Macapagal name).
+security-training-classroom.jpg
+  "Portland International Airport security check" — Wikimedia
+  Commons, CC BY 3.0. HONEST SUBSTITUTION, filed openly: no public
+  visual evidence exists of the 360° training floor or any civilian
+  security-training classroom in the Philippine market; the frame is
+  the operational screening lane the training builds toward, never
+  represented as the classroom itself.
+
+irm-filing-mark.png / sti360-filing-mark.png
+  Generated filing marks — the dossier's own glyph tiles in the
+  register style (cyan-on-navy wordmark, red commit bar). Generated
+  locally 2026-12-08; not the entities' corporate logos, never
+  represented as such.
+
+REJECTED IN THE EYEBALL PASS (kept out of payload):
+  TSA Atlanta event series (55643739168 etc) — PR-event portrait
+    poses before a backdrop, not screening operations.
+  "Security Forces Annual Training" — military rifle-range frame;
+    wrong lane entirely for civilian security training.
+rapiscan-tsa-screening.jpg — Wikimedia Commons "File:Rapiscan.jpg" — public domain (TSA), Rapiscan-branded screening machine in frame. Partner-subject art for the Rapiscan/Metor equipment channel; mission-true, not IRM corporate photography.
