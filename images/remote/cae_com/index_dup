@@ -1,0 +1,2204 @@
+<!doctype html>
+<html lang="en" data-entry="">
+	<head>
+			<script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} 
+				gtag('set', 'developer_id.dNzMyY2', true); 
+				gtag('consent', 'default', {'analytics_storage': 'denied'}); gtag('consent', 'default', {'ad_storage': 'denied'}); 
+				gtag('consent', 'default', {'ad_user_data': 'denied'}); gtag('consent', 'default', {'ad_personalization': 'denied'}); 
+			</script>
+			<script type="text/javascript" data-cfasync="false">
+			function OptanonWrapper() { 
+				if (OnetrustActiveGroups.indexOf('C0002') != -1) 
+					{ gtag('consent', 'update', {'analytics_storage': 'granted'})}; 
+				if (OnetrustActiveGroups.indexOf('C0004') != -1) 
+					{ 
+						gtag('consent', 'update', {'ad_storage': 'granted'})
+						gtag('consent', 'update', {'ad_user_data': 'granted'})
+						gtag('consent', 'update', {'ad_personalization': 'granted'})
+					}; 
+			} 
+			</script>
+			
+			  <script src="https://privacyportal-uat-cdn.onetrust.com/consent-receipt-scripts/scripts/otconsent-1.0.min.js" data-cfasync="false" type="text/javascript" data-ot-id="1f6d2472-c2e0-41ac-be57-db89b2576920" charset="UTF-8" id="consent-receipt-script" data-ot-consent-register-event="document-load"></script>
+			   <!-- OneTrust Cookies Consent Notice start for cae.com -->
+			  <!-- <script type="text/javascript" data-cfasync="false" src="https://cdn.cookielaw.org/consent/4a6adcef-5bfe-4609-90c9-54099c1f7f63/OtAutoBlock.js"></script> -->
+			  <script data-cfasync="false" src=https://cdn.cookielaw.org/scripttemplates/otSDKStub.js data-document-language="true" type="text/javascript" charset="UTF-8" data-domain-script="4a6adcef-5bfe-4609-90c9-54099c1f7f63" ></script>
+			  <style>
+			  section#ot-pc-lst, section#ot-lst-cnt {display:flex; flex-direction:row !important; flex-wrap:wrap !important;}
+			  #onetrust-pc-sdk .ot-consent-hdr {margin-right: 5px; max-width: 70px !important;}
+			  </style>
+			
+		<title> CAE</title>
+		<meta charset="utf-8">
+		
+		
+		<meta name="google-site-verification" content="huTgp5_wKFCkCtcOH_PdWMvKoZbXIVjpQcYOzVVOess" />
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- Social Media Tags -->
+		
+		<meta property="og:title" content="CAE" />
+		
+		
+			<meta property="og:image" content="
+	
+		https://www.cae.com/assets/img/social-image.png
+	
+" />
+		
+		
+        <meta property="og:url" content="https://www.cae.com//" />
+		
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="CAE" />
+		
+		
+		
+		<link rel="alternate" hreflang="fr" href=''>
+		
+		
+		<link rel="alternate" hreflang="de" href=''>
+		
+
+		
+			
+				<link rel="canonical" href="https://www.cae.com//" />
+			
+		
+
+		<link rel="apple-touch-icon" sizes="180x180" href="https://www.cae.com/assets/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="https://www.cae.com/assets/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="https://www.cae.com/assets/favicon/favicon-16x16.png">
+
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300;400;600;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" type="text/css" href="https://www.cae.com/assets/css/main.css?cachebreak=1787898811" /> 
+		<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/focus@3.x.x/dist/cdn.min.js"></script>
+		<script defer src="https://www.cae.com/assets/js/alpine.min.js"></script>
+
+		<!-- LityJS -->
+		<link rel="stylesheet" href="https://www.cae.com/assets/css/lity.min.css">
+
+		<!-- Smooth scroll -->
+		<script src="https://www.cae.com/assets/js/smooth-scroll.min.js"></script>
+
+		<!-- Splide -->
+		<link rel="stylesheet" href="https://www.cae.com/assets/css/splide.min.css">
+		<script src="https://www.cae.com/assets/js/splide.min.js"></script>
+		
+
+		
+
+		<!-- Facebook Pixel Code -->
+		<script type="text/plain" class="optanon-category-C0004">
+			!function(f,b,e,v,n,t,s)
+			{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+			n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+			if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+			n.queue=[];t=b.createElement(e);t.async=!0;
+			t.src=v;s=b.getElementsByTagName(e)[0];
+			s.parentNode.insertBefore(t,s)}(window,document,'script',
+			'https://connect.facebook.net/en_US/fbevents.js');
+			fbq('init', '335933006972340'); 
+			fbq('track', 'PageView');
+		</script>
+		<noscript>
+		<img height="1" width="1" 
+		src="https://www.facebook.com/tr?id=335933006972340&ev=PageView
+		&noscript=1" role="none"/>
+		</noscript>
+		<!-- End Facebook Pixel Code -->
+
+		<script type="text/javascript">
+			window.hfAccountId = "743e1a64-8677-4b59-a5bb-a021001aa4e6";
+			window.hfDomain = "https://api.herefish.com";
+			(function() {
+				var hf = document.createElement('script'); hf.type = 'text/javascript'; hf.async = true;
+				hf.src = window.hfDomain + '/scripts/hf.js';
+				var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(hf, s);
+			})();
+		</script>
+		<!-- Google Tag Manager -->
+		<script type="text/plain" class="optanon-category-C0002">
+			(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+			new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-TMC25SC');</script>
+		
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMC25SC"
+			height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+			<!-- End Google Tag Manager (noscript) -->
+		
+		
+		
+	</head>
+	<body class="antialiased" id="top" x-data="{ formPopup: false, socialPopup: false, successModal: new URLSearchParams(window.location.search).get('success') === 'true' }">
+
+		
+		<div x-cloak x-show="formPopup" class="absolute top-0 left-0 w-full h-full z-[5000]" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+    <div
+    x-cloak
+    x-show="formPopup"
+    x-transition:enter="transition ease-out duration-100"
+    x-transition:enter-start="transform opacity-0"
+    x-transition:enter-end="transform opacity-100"
+    x-transition:leave="transition ease-in duration-75"
+    x-transition:leave-start="transform opacity-100"
+    x-transition:leave-end="transform opacity-0"
+    class="fixed inset-0 transition-opacity bg-opacity-75 bg-dkBlue" aria-hidden="true"></div>
+    
+    <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
+        <div class="bg-white z-[1] w-full relative flex flex-col h-full">
+            <div class="border-b border-ltBlue">
+                <div class="siteContainer">
+                    <div class="flex items-center justify-between px-5 py-6">
+                        <img src="https://www.cae.com/assets/img/cae-footer-blue.png" class="h-8 " />
+                        <button @click="formPopup = !formPopup" type="button" class="">
+                            <img src="https://www.cae.com/assets/img/close-blue.svg" class="w-6" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white h-full">
+                <div class="appendForm h-full">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</div>
+
+		
+		<div x-cloak x-show="socialPopup" class="absolute top-0 left-0 w-full h-full z-[5000]" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+	<div
+	x-cloak
+	x-show="formPopup"
+	x-transition:enter="transition ease-out duration-100"
+	x-transition:enter-start="transform opacity-0"
+	x-transition:enter-end="transform opacity-100"
+	x-transition:leave="transition ease-in duration-75"
+	x-transition:leave-start="transform opacity-100"
+	x-transition:leave-end="transform opacity-0"
+	class="fixed inset-0 transition-opacity bg-opacity-75 bg-dkBlue" aria-hidden="true"></div>
+	
+	<div class="fixed inset-0 z-10 w-screen overflow-y-auto">
+		<div class="bg-white z-[1] w-full relative">
+			<div class="border-b border-ltBlue">
+				<div class="siteContainer">
+					<div class="flex items-center justify-between px-5 py-6">
+						<img src="https://www.cae.com/assets/img/cae-footer-blue.png" class="h-8 " />
+						<button @click="socialPopup = !socialPopup" type="button" class="">
+							<img src="https://www.cae.com/assets/img/close-blue.svg" class="w-6" />
+						</button>
+					</div>
+				</div>
+			</div>
+			<div class="bg-white siteContainerPadded">
+				<div class="py-20 w-full">
+					<h4 class="mb-16 xlargeTitle">Social media presence<h4>
+					
+					
+					<div class="flex flex-col gap-20 w-full">
+						
+						<div>
+							<div class="mb-6 mediumTitle">Corporate</div>
+							<div class="border-t border-b divide-y divide-ltGrey border-ltGrey">
+								
+								
+								<div class="flex items-center justify-between py-6">
+									<div class="md:w-3/5 flex-none">CAE Inc.</div>
+
+									<div class="flex items-center justify-start gap-6 2xl:gap-8 w-full">                            
+								
+										
+										<a href="https://www.facebook.com/cae.inc/?ref=settings" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"/>
+											</svg>
+										</a>
+										   
+
+										
+
+										                       
+										<a href="https://www.linkedin.com/company/cae/" target="_blank" >
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/>
+											</svg>
+										</a>
+										
+
+										
+										<a href="https://www.youtube.com/user/CAEvideogallery/" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/>
+											</svg>
+										</a>
+										
+
+										
+
+										
+										<a href="https://www.instagram.com/cae_inc/" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M194.4 211.7a53.3 53.3 0 1 0 59.3 88.7 53.3 53.3 0 1 0 -59.3-88.7zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12c-18.1-7.1-57.6-6.8-83.1-6.5c-4.1 0-7.9 .1-11.2 .1c-3.3 0-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5c-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2c0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2c2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5c4.1 0 7.9-.1 11.2-.1c3.3 0 7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5c6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83c0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83l0 0c-2.7-6.9-6.8-13.1-12-18.4zm-67.1 44.5A82 82 0 1 1 178.4 324.2a82 82 0 1 1 91.1-136.4zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1s2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2s7.6-.4 11.1 1.1s6.5 3.9 8.6 7s3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2s-3.9 3.2-6.2 4.2s-4.8 1.5-7.3 1.5l0 0c-3.8 0-7.5-1.1-10.6-3.2zM448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96zM357 389c-18.7 18.7-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0c-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132c1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0c25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9c-1.3 25.6-7.1 48.3-25.8 67z"/>
+											</svg>
+										</a>
+										
+									</div>
+								</div>
+								
+							</div>
+						</div>						
+
+						<div>
+							<div class="mb-6 mediumTitle">Civil Aviation</div>
+							<div class="border-t border-b divide-y divide-ltGrey border-ltGrey">
+								
+								
+								<div class="flex items-center justify-between py-6">
+									<div class="md:w-3/5 flex-none">CAE Pilot</div>
+
+									<div class="flex items-center justify-start gap-6 2xl:gap-8 w-full">                            
+								
+										
+										<a href="https://www.facebook.com/caepilot/" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"/>
+											</svg>
+										</a>
+										   
+
+										
+
+										
+
+										
+
+										
+
+										
+										<a href="https://www.instagram.com/caepilot" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M194.4 211.7a53.3 53.3 0 1 0 59.3 88.7 53.3 53.3 0 1 0 -59.3-88.7zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12c-18.1-7.1-57.6-6.8-83.1-6.5c-4.1 0-7.9 .1-11.2 .1c-3.3 0-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5c-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2c0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2c2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5c4.1 0 7.9-.1 11.2-.1c3.3 0 7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5c6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83c0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83l0 0c-2.7-6.9-6.8-13.1-12-18.4zm-67.1 44.5A82 82 0 1 1 178.4 324.2a82 82 0 1 1 91.1-136.4zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1s2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2s7.6-.4 11.1 1.1s6.5 3.9 8.6 7s3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2s-3.9 3.2-6.2 4.2s-4.8 1.5-7.3 1.5l0 0c-3.8 0-7.5-1.1-10.6-3.2zM448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96zM357 389c-18.7 18.7-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0c-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132c1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0c25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9c-1.3 25.6-7.1 48.3-25.8 67z"/>
+											</svg>
+										</a>
+										
+									</div>
+								</div>
+								
+								<div class="flex items-center justify-between py-6">
+									<div class="md:w-3/5 flex-none">CAE Aviation Jobs</div>
+
+									<div class="flex items-center justify-start gap-6 2xl:gap-8 w-full">                            
+								
+										
+										<a href="https://www.facebook.com/CAEParc/" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"/>
+											</svg>
+										</a>
+										   
+
+										
+
+										                       
+										<a href="https://www.linkedin.com/company/caeparcaviation/" target="_blank" >
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/>
+											</svg>
+										</a>
+										
+
+										
+										<a href="www" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/>
+											</svg>
+										</a>
+										
+
+										
+
+										
+									</div>
+								</div>
+								
+							</div>
+						</div>
+
+
+
+						<div>
+							<div class="mb-6 mediumTitle">Defense & Security</div>
+							<div class="border-t border-b divide-y divide-ltGrey border-ltGrey">
+								
+								
+								<div class="flex items-center justify-between py-6">
+									<div class="md:w-3/5 flex-none">Defence & Security</div>
+
+									<div class="flex items-center justify-start gap-6 2xl:gap-8 w-full">                            
+								
+										
+										<a href="https://www.facebook.com/CAEMILUSA/?ref=br_rs" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"/>
+											</svg>
+										</a>
+										   
+
+										
+
+										                       
+										<a href="https://www.linkedin.com/showcase/cae-defence-&-security/" target="_blank" >
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/>
+											</svg>
+										</a>
+										
+
+										
+										<a href="https://www.youtube.com/playlist?list=PLA918F57D1E435686" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/>
+											</svg>
+										</a>
+										
+
+										
+
+										
+										<a href="https://www.instagram.com/CAE_Defence/" target="_blank">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-8 h-8">
+												<path class="fill-brBlue" d="M194.4 211.7a53.3 53.3 0 1 0 59.3 88.7 53.3 53.3 0 1 0 -59.3-88.7zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12c-18.1-7.1-57.6-6.8-83.1-6.5c-4.1 0-7.9 .1-11.2 .1c-3.3 0-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5c-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2c0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2c2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5c4.1 0 7.9-.1 11.2-.1c3.3 0 7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5c6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83c0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83l0 0c-2.7-6.9-6.8-13.1-12-18.4zm-67.1 44.5A82 82 0 1 1 178.4 324.2a82 82 0 1 1 91.1-136.4zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1s2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2s7.6-.4 11.1 1.1s6.5 3.9 8.6 7s3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2s-3.9 3.2-6.2 4.2s-4.8 1.5-7.3 1.5l0 0c-3.8 0-7.5-1.1-10.6-3.2zM448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96zM357 389c-18.7 18.7-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0c-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132c1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0c25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9c-1.3 25.6-7.1 48.3-25.8 67z"/>
+											</svg>
+										</a>
+										
+									</div>
+								</div>
+								
+							</div>
+						</div>
+						
+
+					</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+	
+</div>
+
+
+		
+		
+		
+
+		
+
+				
+				<nav class="sticky top-0 z-[4500] py-6 bg-white border-b lg:hidden border-ltGrey/70">
+	<div class="flex justify-between px-5 bg-white">
+		<!-- Desktop Branding Logo -->
+		<a href="https://www.cae.com/" class="brand flex items-center gap-2.5 relative z-10" id="mobileBrand">
+			<svg class="logo" viewBox="0 0 64 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path class="fill-brBlue" fill-rule="evenodd" clip-rule="evenodd" d="M37.9166 18.3555H29.1727L27.0696 23.7325H21.902L27.2512 9.91369L37.9166 18.3555ZM36.2159 0.305844H31.036L40.1551 23.7325H45.3763L36.2159 0.305844ZM12.076 24.0425C15.9453 24.0425 19.4997 22.4253 21.7101 19.3382L17.9243 16.3421C16.8105 17.9833 14.8691 19.4456 12.2101 19.4456C8.26042 19.4456 5.16654 16.1778 5.16654 12.0213C5.16654 7.86466 8.26042 4.59685 12.2101 4.59685C14.8691 4.59685 16.8105 6.05913 17.9243 7.70058L21.7101 4.70427C19.4997 1.61717 15.9453 0 12.076 0C5.5157 0 0 5.33149 0 12.0213C0 18.711 5.5157 24.0425 12.076 24.0425ZM52.5801 4.75306V9.75836H62.5738V14.2062H52.5801V19.2853H64V23.7325H47.592V0.306063H63.8154V4.75306H52.5801Z" />
+			</svg>
+		</a>
+	
+		<!-- Search and product -->
+		<div class="flex items-center gap-6">
+
+			
+			<!-- User Icon -->
+			<div class="relative" x-data="{ loginOpen: false }">
+				<button @click="loginOpen = true" type="button" class="flex items-center justify-start gap-2.5 font-semibold" aria-haspopup="true" aria-expanded="false" role="button">
+					<img src="https://www.cae.com/assets/img/Mobile-User.svg" alt="Account" role="button" tabindex="0">
+					
+				</button>
+
+				
+				<div
+					x-cloak
+					x-show="loginOpen" 
+					x-on:click.away="loginOpen = !loginOpen"
+					x-transition:enter="transition ease-out duration-100"
+					x-transition:enter-start="transform opacity-0 scale-95"
+					x-transition:enter-end="transform opacity-100 scale-100"
+					x-transition:leave="transition ease-in duration-75"
+					x-transition:leave-start="transform opacity-100 scale-100"
+					x-transition:leave-end="transform opacity-0 scale-95"
+					class="absolute z-10  bg-white shadow-lg left-auto mt-2 right-0 ring-1 ring-dkBlue ring-opacity-5 focus:outline-none min-w-[16.25rem]" role="menu" aria-orientation="vertical" aria-labelledby="menu-button" tabindex="-1">
+					<div class="p-8 space-y-6" role="none">
+						<div class="flex flex-col gap-2">
+							<span class="block mb-1 text-[0.625rem] font-bold tracking-wider uppercase opacity-40">Civil Aviation</span>
+								
+								<a href="https://crewtraining.cae.com/" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">CAE Crew Training <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://help.cae.com/" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">CAE Help <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://contractor.caeparcaviation.com/" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">Technical Consultants <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://trueairport.cae.com/Accueil/" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">CAE True Airport <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://app.rosterbuster.aero/logbook/sign-in" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">RB Logbook <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://app.rosterbuster.aero/sign-in" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">RosterBuster <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://store.simhub.cae.com/" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">SimHub Store <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://simhub.cae.com/" target="_blank" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">Simulator Product Support <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+
+
+			<!-- Search Section -->
+			<div>
+				<div x-data="{ showButton1: true, showButton2: false }">
+					<button 
+					x-show="showButton1" 					
+					x-on:click="showButton1 = !showButton1; showButton2 = !showButton2" type="button" class="block hover:text-brBlue">
+						<!-- Search icon -->
+						<svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<circle class="stroke-brBlue" cx="9.66667" cy="9.66667" r="8.66667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							<path class="stroke-brBlue" d="M21 21L17 17" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+						</svg>
+					</button>
+
+					<button x-show="showButton2" x-on:click="showButton1 = !showButton1; showButton2 = !showButton2" type="button" class="block">
+						<!-- Search close icon -->
+						<svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path class="fill-brBlue" d="M20 0.942761L19.0572 0L9.96633 9.02357L0.942761 0L0 0.942761L9.02357 9.96633L0 19.0572L0.942761 20L9.96633 10.9764L19.0572 20L20 19.0572L10.9764 9.96633L20 0.942761Z" />
+						</svg>
+					</button>
+ 
+					<div
+					x-show="showButton2"
+					x-transition:enter="transition ease-out duration-100"
+					x-transition:enter-start="transform opacity-0"
+					x-transition:enter-end="transform opacity-100"
+					x-transition:leave="transition ease-in duration-75"
+					x-transition:leave-start="transform opacity-100"
+					x-transition:leave-end="transform opacity-0"
+					class="absolute left-0 z-10 w-full px-5 py-4 bg-white border-b mobileSearchBar border-ltGrey/70">
+						<span class="text-xs font-semibold tracking-widest uppercase ">Search</span>
+						<div>
+							<form class="flex items-center justify-between" method="post" action="https://www.cae.com/"  >
+<div class='hiddenFields'>
+<input type="hidden" name="ACT" value="40" />
+<input type="hidden" name="site_id" value="1" />
+<input type="hidden" name="csrf_token" value="17f2af9866286c9961b9f5278373d6afd99aebdd" data-updated="true" />
+</div>
+
+
+								<input type="text" class="w-full h-10 p-0 text-3xl border-0 mobileSearchInput placeholder:text-slate-300 focus:border-0 focus:ring-0" name="keywords" placeholder="Enter search term..." aria-label="keywords">							
+								<button type="submit" role="button" tabindex="0" aria-label="Button: clickable image">
+									<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path class="fill-dkBlue" d="M16.2 0.200195C10.8 0.200195 6.5 4.5002 6.5 9.8002C6.5 12.1002 7.3 14.2002 8.7 15.9002L0 24.4002L1.4 25.8002L10.1 17.4002C11.8 18.8002 13.9 19.6002 16.3 19.6002C21.7 19.6002 26 15.3002 26 10.0002C25.9 4.6002 21.6 0.200195 16.2 0.200195ZM16.2 17.6002C11.9 17.6002 8.3 14.1002 8.3 9.8002C8.3 5.5002 11.8 2.0002 16.2 2.0002C20.6 2.0002 24.1 5.5002 24.1 9.8002C24.1 14.1002 20.5 17.6002 16.2 17.6002Z" />
+									</svg>
+								</button>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+			<!-- Burger Menu -->
+			
+			<!-- Burger Menu -->
+			<div x-data="{ mobileMenuOpen: false }"  >
+				<button @click="mobileMenuOpen = !mobileMenuOpen" type="button" class="block hover:text-brBlue">
+					<!-- burger menu off state -->
+					<svg width="23" height="20" viewBox="0 0 23 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path class="stroke-dkBlue" d="M0 2H24" stroke-width="2"/>
+						<path class="stroke-dkBlue" d="M0 10H24" stroke-width="2"/>
+						<path class="stroke-dkBlue" d="M0 18H24" stroke-width="2"/>
+					</svg>
+				</button>
+
+				<div
+				x-cloak
+				x-show="mobileMenuOpen"
+				class="absolute top-0 left-0 w-full mobileNavWrapper bg-dkBlue">
+					<div class="fixed z-10 w-full bg-dkBlue top-0">
+						<div class="flex items-center justify-between px-5 py-6 border-b border-white/10">
+							<a href="https://www.cae.com/" class="brand flex items-center gap-2.5" id="desktopBrand">
+								<svg class="logo" viewBox="0 0 64 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M37.9166 18.3555H29.1727L27.0696 23.7325H21.902L27.2512 9.91369L37.9166 18.3555ZM36.2159 0.305844H31.036L40.1551 23.7325H45.3763L36.2159 0.305844ZM12.076 24.0425C15.9453 24.0425 19.4997 22.4253 21.7101 19.3382L17.9243 16.3421C16.8105 17.9833 14.8691 19.4456 12.2101 19.4456C8.26042 19.4456 5.16654 16.1778 5.16654 12.0213C5.16654 7.86466 8.26042 4.59685 12.2101 4.59685C14.8691 4.59685 16.8105 6.05913 17.9243 7.70058L21.7101 4.70427C19.4997 1.61717 15.9453 0 12.076 0C5.5157 0 0 5.33149 0 12.0213C0 18.711 5.5157 24.0425 12.076 24.0425V24.0425ZM52.5801 4.75306V9.75836H62.5738V14.2062H52.5801V19.2853H64V23.7325H47.592V0.306063H63.8154V4.75306H52.5801Z" fill="white"/>
+								</svg>
+							</a>
+							<button @click="mobileMenuOpen = !mobileMenuOpen" type="button" class="block">
+								<svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M20 0.942761L19.0572 0L9.96633 9.02357L0.942761 0L0 0.942761L9.02357 9.96633L0 19.0572L0.942761 20L9.96633 10.9764L19.0572 20L20 19.0572L10.9764 9.96633L20 0.942761Z" fill="#ffffff"/>
+								</svg>
+							</button>
+						</div>
+					</div>
+					<!-- mobile menu links -->
+					<div class="relative h-screen overflow-y-scroll text-white mobileNavLinksWrapper">
+						<div class="flex flex-col divide-y divide-white/10">
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-3 pl-4 ">
+									<a href="https://www.cae.com/about-cae" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-bold': !mobileSubOpen}">About CAE</a> <!-- About CAE -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+								<div 
+									x-cloak
+									x-show="mobileSubOpen"
+									class="pb-3 ml-5 border-l-2 border-brBlue">
+									<div class="px-4 py-2">
+										<a href="https://www.cae.com/about-cae/our-business">Our business</a> <!-- Our business -->
+									</div>
+									<div class="px-4 py-2">
+										<a href="https://www.cae.com/about-cae/management-team">Management Team</a> <!-- Management team -->
+									</div>
+									<div class="px-4 py-2">
+										<a href="https://www.cae.com/about-cae/history">History</a> <!-- History -->
+									</div>
+									<div class="px-4 py-2">
+										<a href="https://www.cae.com/about-cae/awards">Awards</a> <!-- Awards -->
+									</div>
+								</div>
+							</div>
+
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-3 pl-4 ">
+									<a href="https://www.cae.com/civil-aviation" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-bold': !mobileSubOpen}" >Civil Aviation</a> <!-- Civil Aviation -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+								<div 
+								x-cloak
+								x-show="mobileSubOpen"
+								class="pb-2 ml-5 border-l-2 divide-y border-brBlue divide-white/10">
+									
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/civil-aviation/become-a-pilot" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}" >Become a pilot</a> <!-- Become A Pilot -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+										<div 
+										x-show="mobileSubOpen"										
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											<div class="px-4 py-2">
+												<a href="https://www.cae.com/civil-aviation/become-a-pilot">Become a pilot</a> <!-- Our Pilot Training Programmes -->
+											</div>
+											<div class="px-4 py-2">
+												<a href="https://www.cae.com/civil-aviation/become-a-pilot/requirements-to-become-a-pilot">Requirements to Become a Pilot</a> <!-- Requirements to Become a Pilot -->
+											</div>
+											<div class="px-4 py-2">
+												<a href="https://www.cae.com/civil-aviation/become-a-pilot/requirements-to-become-a-pilot/funding">Funding</a> <!-- Funding -->
+											</div>
+											<div class="px-4 py-2">
+												<a href="https://www.cae.com/aviation-talent-forecast-2023/" target="_blank">CAE Aviation Talent Forecast 2023</a> <!-- CAE Aviation Talent Forecast 2023 -->
+											</div>
+										</div>
+									</div>
+
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/civil-aviation/aviation-training" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}" >Aviation Training</a> <!-- Aviation Training -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+
+										<div 
+										x-show="mobileSubOpen"
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-training/airline-pilot-training">Airline Pilot Training</a> <!-- Aviation Pilot Training -->
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-training/business-pilot-training">Business Pilot Training</a> <!-- Business Pilot Training -->
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-training/helicopter-pilot-training">Helicopter Pilot Training</a> <!-- Helicopter Pilot Training -->
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-training/air-traffic-services">Air Traffic Services</a> <!-- Air Traffic Services -->
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-training/advanced-air-mobility">Advanced Air Mobility</a> <!-- AAM Pilot -->
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://businessaviationlearning.cae.com/" target="_blank">eLearning Courses</a> <!-- eLearning Courses -->
+											</div>
+											
+											<div x-data="{ mobileSubOpen: false }">
+												<div class="flex items-center justify-between py-2 pl-4 ">
+													<a href="https://www.cae.com/civil-aviation/aviation-training/aircraft-maintenance-training" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}" >Aircraft Maintenance Training</a> <!-- Aviation Maintenance Training -->
+													<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+														<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+														</svg>
+													</button>
+												</div>
+
+												<div 
+												x-show="mobileSubOpen"
+												class="pb-2 ml-5 border-l-2 border-brBlue">
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-training/aircraft-maintenance-training/commercial-aircraft-maintenance-training">Commercial Aircraft Maintenance Training</a> <!-- Commercial Aircraft Maintenance Training -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-training/aircraft-maintenance-training/business-aircraft-maintenance-training">Business Aircraft Maintenance Training</a> <!-- Business Aircraft Maintenance Training -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-training/aircraft-maintenance-training/helicopter-aircraft-maintenance-training">Helicopter Aircraft Maintenance Training</a> <!-- Helicopter Aircraft Maintenance Training -->
+													</div>
+												</div>
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-training/become-cabin-crew">Become Cabin Crew</a> <!-- Become Cabin Crew -->
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/available-aircraft-platforms-apt">Available Aircraft Platforms</a> <!-- Available Aircraft Platforms -->
+											</div>
+
+											<div class="hidden px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-training/aircraft-maintenance-training/helicopter-aircraft-maintenance-training">Helicopter Aircraft Maintenance Training</a> <!-- CAE Graduate Keep Current Program -->
+											</div>
+										</div>
+									</div>
+
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/civil-aviation/instructor-pilot-jobs-at-cae" target="_blank" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Instructor Jobs</a> <!-- Aviation Jobs -->
+										</div>
+
+									</div>
+
+									
+
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/civil-aviation/aviation-software" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Aviation Software</a> <!-- Aviation Software -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+
+										<div 
+										x-show="mobileSubOpen"
+										
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											
+											<div x-data="{ mobileSubOpen: false }">
+												<div class="flex items-center justify-between py-2 pl-4 ">
+													<a href="https://www.cae.com/civil-aviation/aviation-software/flightscape" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Flightscape</a> <!-- Flight Operations Solution -->
+													<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+														<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+														</svg>
+													</button>
+												</div>
+
+												<div 
+												x-show="mobileSubOpen"
+												class="pb-2 ml-5 border-l-2 border-brBlue">
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-software/flightscape/unified-task-board">Unified Task Board</a> <!-- Unified Task Board -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-software/flightscape/operations-control">Operations Control</a> <!-- Operation Control -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-software/flightscape/flight-management">Flight Management</a> <!-- Flight Management -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-software/flightscape/crew-management">Crew Management</a> <!-- Crew Management -->
+													</div>
+
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-software/flightscape/airport-management">Airport Management</a> <!-- Airport Management -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-software/flightscape/in-flight-services-management">In-Flight Services Management</a> <!-- In-Flight Services Management -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-software/flight-operations-services">Flightscape Professional Services</a> <!-- Training Management -->
+													</div>
+												</div>
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-software/cae-pelesys">CAE Pelesys</a> <!-- Pelesys -->
+											</div>
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/aviation-software/cae-rise">CAE Rise</a> <!-- RISE -->
+											</div>
+
+											
+										</div>
+									</div>
+
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}" >Aviation Services</a> <!-- Aviation Serives -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+
+										<div 
+										x-show="mobileSubOpen"
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											<div x-data="{ mobileSubOpen: false }">
+												<div class="flex items-center justify-between py-2 pl-4 ">
+													<a href="" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Training for Airlines and Business Jet Operators</a> <!-- Training for Airlines and Business Jet Operations -->
+													<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+														<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+														</svg>
+													</button>
+												</div>
+
+												<div 
+												x-show="mobileSubOpen"
+												class="pb-2 ml-5 border-l-2 border-brBlue">
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/training-services/cadet-to-captain-training">Cadet to Captain Training</a> <!-- Cadet to Captain Training -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/training-services/cabin-crew">Cabin Crew</a> <!-- Cabin Crew -->
+													</div>
+												</div>
+											</div>
+
+											<div x-data="{ mobileSubOpen: false }">
+												<div class="flex items-center justify-between py-2 pl-4 ">
+													<a href="" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Aircraft Technical Support Services</a> <!-- Aircraft Technical Support Services -->
+													<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+														<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+														</svg>
+													</button>
+												</div>
+
+												<div 
+												x-show="mobileSubOpen"
+												class="pb-2 ml-5 border-l-2 border-brBlue">
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/aircraft-technical-support-services/camo">CAMO</a> <!-- CAMO -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/aircraft-technical-support-services/part-21-design">Part 21 Design</a> <!-- Part 21 Design -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/aircraft-technical-support-services/airline-technical-support-services">Airline Technical Support Services</a> <!-- Airline Technical Support Services -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/aircraft-technical-support-services/records-central-services">Records Central Services</a> <!-- Records Central Services -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/aircraft-technical-support-services/consultants">Consultants </a> <!-- Consultants  -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/aircraft-technical-support-services/engine-borescope-inspection">Engine Borescope Inspection</a> <!-- Engine Borescope Inspection -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/aircraft-technical-support-services/engine-management-services">Engine Management Services </a> <!-- Engine Management Services  -->
+													</div>
+												</div>
+											</div>
+
+											<div x-data="{ mobileSubOpen: false }">
+												<div class="flex items-center justify-between py-2 pl-4 ">
+													<a href="https://www.cae.com/civil-aviation/aviation-services/partners" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Partners</a> <!-- Partners -->
+													<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+														<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+														</svg>
+													</button>
+												</div>
+
+												<div 
+												x-show="mobileSubOpen"
+												class="pb-2 ml-5 border-l-2 border-brBlue">
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/partners#airline">Airlines</a> <!-- Airlines -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/partners#business">Business Aircraft Operators</a> <!-- Business Aircraft Operators -->
+													</div>
+													<div class="px-4 py-3">
+														<a href="https://www.cae.com/civil-aviation/aviation-services/partners#manufacturers">Aircraft Manufacturers</a> <!-- Aircraft Manufacturers -->
+													</div>
+												</div>
+											</div>
+
+											<div class="px-4 py-3">
+												<a href="https://www.cae.com/civil-aviation/available-aircraft-platforms-apt">Available Aircraft Platforms</a> <!-- Available Aircraft Platforms -->
+											</div>
+											
+										</div>
+
+									</div>
+
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Aviation Simulation Equipment</a> <!-- Aviation Simulation Equipment -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+
+										<div 
+										x-show="mobileSubOpen"
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											<div x-data="{ mobileSubOpen: false }">
+												<div class="flex items-center justify-between py-2 pl-4 ">
+													<a href="https://www.cae.com/civil-aviation/aviation-simulation-equipment" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Aviation Simulation Equipment</a> <!-- Training Equipment -->
+													<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+														<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+														</svg>
+													</button>
+												</div>
+
+												<div 
+												x-show="mobileSubOpen"
+												class="pb-2 ml-5 border-l-2 border-brBlue">
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/civil-aviation/aviation-simulation-equipment">Aviation Simulation Equipment</a> <!-- Training Equipment -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/civil-aviation/aviation-simulation-equipment/cae-simfinity-xr-series">CAE Simfinity XR Series</a> <!-- CAE Simfinity XR Series -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/civil-aviation/aviation-simulation-equipment/flight-training-devices">Flight Training Devices</a> <!-- Flight Training Devices -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/civil-aviation/aviation-simulation-equipment/full-flight-simulators">Full-Flight Simulators</a> <!-- Full-Flight Simulators -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/civil-aviation/aviation-simulation-equipment/full-flight-simulators/cae7000xr">CAE 7000XR Series Level D Full-flight Simulator</a> <!-- CAE 700MXR -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/civil-aviation/aviation-simulation-equipment/equipment-support-lifecycle-services">Equipment Support & Lifecycle Services</a> <!-- Equipment Support & Lifecycle Services -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/prodigy">CAE Prodigy Image Generator</a> <!-- CAE Prodigy Image Generator -->
+													</div>
+													
+												</div>
+											</div>
+											
+										</div>
+										
+									</div>
+
+
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/civil-aviation/locations" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Locations</a> <!-- Locations -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+
+										<div 
+										x-show="mobileSubOpen"
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/civil-aviation/locations#aviation-academy">Aviation Academies</a> <!-- Aviation Academies -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/civil-aviation/locations#airline-pilot-training">Airline Pilot Training/a> <!-- Airline Pilot Training -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/civil-aviation/locations#business-pilot-training">Business Pilot Training</a> <!-- Business Pilot Training -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/civil-aviation/locations#helicopter-aviation-training">Helicopter Pilot Training</a> <!-- Helicopter Pilot Training -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/civil-aviation/locations#aviation-recruitment-offices">Aircraft Technical Support Services</a> <!-- Aviation Recruitment Offices -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/civil-aviation/locations#civil-maintenance-training">Maintenance Training</a> <!-- Maintenance Training -->
+											</div>
+											
+										</div>
+										
+									</div>
+
+								</div>
+							</div>
+
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-3 pl-4 ">
+									<a href="https://www.cae.com/defense-security" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-bold': !mobileSubOpen}">Defense & Security</a> <!-- Defense & Security -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+
+								<div 
+								x-cloak
+								x-show="mobileSubOpen"
+								class="pb-2 ml-5 border-l-2 divide-y border-brBlue divide-white/10">
+
+									<div class="px-4 py-2">
+										<a href="https://www.cae.com/defense-security/who-we-are">Who we are</a> <!-- Who we are -->
+									</div>
+									
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/defense-security/what-we-do" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">What we do</a> <!-- What we do -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+										<div 
+										x-show="mobileSubOpen"										
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/what-we-do/analytics-systems-engineering">Analytics and systems engineering</a> <!-- Analytics & systems engineering -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/program-highlights">Program highlights</a> <!-- Program highlights -->
+											</div>
+
+											<div x-data="{ mobileSubOpen: false }">
+												<div class="flex items-center justify-between py-2 pl-4 ">
+													<a href="" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Training & simulation</a> <!-- Training & simulation -->
+													<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+														<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+														</svg>
+													</button>
+												</div>
+												<div 
+												x-show="mobileSubOpen"										
+												class="pb-2 ml-5 border-l-2 border-brBlue">
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/defense-security/what-we-do/training-systems">Training systems</a> <!-- Training systems -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/defense-security/what-we-do/training-services">Training Services</a> <!-- Training services -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/defense-security/what-we-do/training-centres">Training Centers</a> <!-- Training centers -->
+													</div>
+													<div class="px-4 py-3">
+													    <a href="https://www.cae.com/defense-security/what-we-do/training-systems-integration">Training Systems Integration</a> <!-- Training Systems Integration -->
+													</div>
+													
+												</div>
+											</div>
+
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/what-we-do/mission-operations-support">Mission & operations support (M&amp;OS)</a> <!-- Mission & operations support (M&OS) -->
+											</div>
+											
+										</div>
+									</div>
+
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/defense-security/multi-domain-operations" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Multi-domain operations</a> <!-- Multi-domain operations -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+										<div 
+										x-show="mobileSubOpen"										
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/air">Air</a> <!-- Air -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="">Maritime OLD</a> <!-- Maritime -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/land">Land</a> <!-- Land -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/cyber">Cyber</a> <!-- Cyber -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/space">Space</a> <!-- Space -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/defense-security/public-safety-security">Public Safety & Security</a> <!-- Public Safety & Security -->
+											</div>										
+										</div>
+									</div>
+
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/defense-security/digital-innovation-technologies">Digital innovation & technologies</a> <!-- Digital innovation & technologies -->
+									</div>
+
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/careers">Careers</a> <!-- Careers -->
+									</div>
+								</div>
+
+								
+
+							</div>
+
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-2 pl-4 ">
+									<a href="https://www.cae.com/investors" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Investors</a> <!-- Investors -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+								<div 
+								x-show="mobileSubOpen"
+								class="pb-2 ml-5 border-l-2 border-brBlue">
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/investors/speeches-and-webcasts">Speeches and Webcasts</a> <!-- Speeches and Webcasts -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/investors/governance">Governance</a> <!-- Governance -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/investors/board-of-directors">Board of Directors</a> <!-- Board of Directors -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/investors/financial-reports">Financial Reports</a> <!-- Financial Reports -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/investors/shareholder-information">Shareholder Information</a> <!-- Shareholder information -->
+									</div>
+								</div>
+							</div>
+
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-2 pl-4 ">
+									<a href="https://www.cae.com/careers" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Careers</a> <!-- Careers -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+								<div 
+								x-show="mobileSubOpen"
+								class="pb-2 ml-5 border-l-2 border-brBlue">
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/careers">Work at CAE</a> <!-- Work at CAE -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/careers/life-at-cae">Life at CAE</a> <!-- Life at CAE -->
+									</div>
+									
+									<div x-data="{ mobileSubOpen: false }">
+										<div class="flex items-center justify-between py-2 pl-4 ">
+											<a href="https://www.cae.com/careers/explore-careers" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Explore Careers</a> <!-- Explore Careers -->
+											<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+												<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+												</svg>
+											</button>
+										</div>
+										<div 
+										x-show="mobileSubOpen"										
+										class="pb-2 ml-5 border-l-2 border-brBlue">
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/careers/students">Students & early career</a> <!-- Students -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/careers/professionals">Professionals</a> <!-- Professionals -->
+											</div>
+											<div class="px-4 py-3">
+											    <a href="https://www.cae.com/cae-usa/careers-at-cae-usa/veterans">Veterans</a> <!-- Veterabs -->
+											</div>									
+										</div>
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/careers/events">Events</a> <!-- Events -->
+									</div>
+								</div>
+							</div>
+
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-2 pl-4 ">
+									<a href="https://www.cae.com/sustainability" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Sustainability</a> <!-- Sustainability -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+								<div 
+								x-show="mobileSubOpen"
+								class="pb-2 ml-5 border-l-2 border-brBlue">
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/sustainability/sustainability-program">Sustainability Program</a> <!-- Sustainability Program -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/sustainability/environmental-stewardship">Environmental Stewardship</a> <!-- Environmental Stewardship -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/sustainability/social-capital">Social Capital</a> <!-- Social Capital -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/sustainability/indigenous-relations">Indigenous Relations</a> <!-- Indigenous Relations -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/sustainability/responsible-business-conduct">Responsible Business Conduct</a> <!-- Responsible Business Conduct -->
+									</div>
+								</div>
+							</div>
+
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-2 pl-4 ">
+									<a href="https://www.cae.com/media-centre" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Media Centre</a> <!-- Media Centre -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+								<div 
+								x-show="mobileSubOpen"
+								class="pb-2 ml-5 border-l-2 border-brBlue">
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/media-centre/media-room">Media Room</a> <!-- Media Room -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/media-centre/press-releases">Press releases</a> <!-- Press Release -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/media-centre/events">Events</a> <!-- Events -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/media-centre/brand-kit">Brand Kit</a> <!-- Brand Kit -->
+									</div>
+								</div>
+							</div>
+
+							<div x-data="{ mobileSubOpen: false }">
+								<div class="flex items-center justify-between py-2 pl-4 ">
+									<a href="https://www.cae.com/contact-us" :class="{'text-brBlue font-bold': mobileSubOpen, 'font-normal': !mobileSubOpen}">Contact Us</a> <!-- Contact Us -->
+									<button @click="mobileSubOpen = !mobileSubOpen" type="button" class="py-2 pl-6 pr-5">
+										<svg :class="{'rotate-90': mobileSubOpen}" class="transition-transform duration-300" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1.25 15.5L8.75 8L1.25 0.5" stroke="white"/>
+										</svg>
+									</button>
+								</div>
+								<div 
+								x-show="mobileSubOpen"
+								class="pb-2 ml-5 border-l-2 border-brBlue">
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/contact-us/civil-aviation">Civil Aviation</a> <!-- Civil Aviation -->
+									</div>
+									<div class="px-4 py-3">
+										<a href="https://www.cae.com/contact-us/defence-security/corporate-headquarters">Defence & Security</a> <!-- Defense & Security -->
+									</div>
+								</div>
+							</div>
+
+							<div class="px-4 py-3">
+								<a href="https://www.cae.com/blog">Blog</a> <!-- Blog -->
+							</div>
+
+							<div class="px-4 py-3">
+								<a href="https://www.cae.com/suppliers">Suppliers</a> <!-- Suppliers -->
+							</div>
+
+							<div class="px-4 py-3">
+								<a href="https://www.cae.com/worldwide-presence">Worldwide Presence</a> <!-- World Presence -->
+							</div>
+							
+							<div class="py-6 ">
+								<span class="px-4 mb-3 text-xs font-bold tracking-widest uppercase ">Changer de langue</span>
+								<div class="flex flex-col gap-4 px-4 py-2 mt-2">
+									
+										
+									
+										
+										<a href="https://www.cae.com/?ACT=44&amp;lang_id=2&amp;url=aHR0cHMlM0ElMkYlMkZ3d3cuY2FlLmNvbSUyRmZyJTNGdXJsJTNEYUhSMGNITWxNMEVsTWtZbE1rWjNkM2N1WTJGbExtTnZiU1V5Um1aeUpUSkdZMkZ5Y21sbGNtVno=" class="text-white" role="menuitem" tabindex="-1" lang="fr" hreflang="fr">Français</a>
+										
+									
+								</div>
+							</div>
+
+						</div>
+
+					</div>
+
+				</div>
+			</div>
+
+
+
+
+		</div>
+	</div>
+</nav>
+				
+				<nav class="hidden lg:block bg-dkBlue">
+	<div class="flex items-center justify-between siteContainer">
+		<div class="flex items-center justify-start -ml-3">
+			<a href="https://www.cae.com/about-cae" class="top-nav-link ">About CAE</a>
+			<a href="https://www.cae.com/civil-aviation" class="top-nav-link ">Civil Aviation</a>
+			<a href="https://www.cae.com/defense-security" class="top-nav-link ">Defense & Security</a>
+		</div>
+
+		<div class="flex items-center justify-start">
+			<div class="relative" x-data="{ supportOpen: false }">
+				<a href="https://www.cae.com/contact-us/customer-support" class="top-nav-link flex items-center justify-start">Support</a>
+				<div
+					x-cloak
+					x-show="supportOpen" 
+					x-on:click.away="supportOpen = !supportOpen"
+					x-transition:enter="transition ease-out duration-100"
+					x-transition:enter-start="transform opacity-0 scale-95"
+					x-transition:enter-end="transform opacity-100 scale-100"
+					x-transition:leave="transition ease-in duration-75"
+					x-transition:leave-start="transform opacity-100 scale-100"
+					x-transition:leave-end="transform opacity-0 scale-95"
+					class="absolute z-10 -translate-x-1/2 bg-white shadow-lg left-1/2 ring-1 ring-dkBlue ring-opacity-5 focus:outline-none min-w-[16.25rem]" role="menu" aria-orientation="vertical" aria-labelledby="menu-button" tabindex="-1">
+					<div class="p-8 space-y-6" role="none">
+						<div class="flex flex-col gap-2">
+							<span class="block mb-1 text-[0.625rem] font-bold tracking-wider uppercase opacity-40">Civil Aviation</span>
+							<a href="https://help.cae.com/" target="_blank" class="block text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">CAE Crew Training</a>
+							<a href="https://rosterbuster.zendesk.com/hc/en-us/categories/360002316159-RB-Logbook" target="_blank" class="block text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">RB Logbook</a>
+							<a href="https://rosterbuster.zendesk.com/hc/en-us" class="block text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">RosterBuster</a>
+							<a href="https://pelesys.atlassian.net/servicedesk/customer/portals" class="block text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">Pelesys Administrator</a>
+							<a href="https://www.cae.com/contact-us" class="block text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">Contact Us</a>
+						</div>
+						<div class="flex flex-col gap-2">
+							<span class="block mb-1 text-[0.625rem] font-bold tracking-wider uppercase opacity-40">Defense & Security</span>
+							<a href="https://www.cae.com/contact-us/defence-security/customer-support" class="block text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">Customer Support</a>
+						</div>
+
+					</div>
+				</div>
+			</div>
+			
+			<!-- Language Bar -->
+			<div x-data="{ langOpen: false }" class="relative inline-block text-left"> 
+				<div>
+					<button @click="langOpen = true" type="button" class="flex items-center justify-start gap-1 top-nav-link" id="menu-button" aria-expanded="true" aria-haspopup="true">
+						<span class="inline-block">
+							
+								English
+							
+								
+							</span>
+						<svg class="w-3.5 h-3.5 text-white" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+							<path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+						</svg>
+					</button>
+				</div>
+				<div
+					x-cloak
+					x-show="langOpen" 
+					x-on:click.away="langOpen = !langOpen"
+					x-transition:enter="transition ease-out duration-100"
+					x-transition:enter-start="transform opacity-0 scale-95"
+					x-transition:enter-end="transform opacity-100 scale-100"
+					x-transition:leave="transition ease-in duration-75"
+					x-transition:leave-start="transform opacity-100 scale-100"
+					x-transition:leave-end="transform opacity-0 scale-95"
+					class="absolute z-10 -translate-x-1/2 bg-white shadow-lg left-1/2 ring-1 ring-dkBlue ring-opacity-5 focus:outline-none" role="menu" aria-orientation="vertical" aria-labelledby="menu-button" tabindex="-1">
+					<div class="flex flex-col gap-2 p-8" role="none">
+						<!-- Active: "bg-gray-100 text-gray-900", Not Active: "text-gray-700" -->
+						
+							
+						
+							
+							<a href="https://www.cae.com/?ACT=44&amp;lang_id=2&amp;url=aHR0cHMlM0ElMkYlMkZ3d3cuY2FlLmNvbSUyRmZyJTNGdXJsJTNEYUhSMGNITWxNMEVsTWtZbE1rWjNkM2N1WTJGbExtTnZiU1V5Um1aeUpUSkdZMkZ5Y21sbGNtVno=" class="block text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1" lang="fr" hreflang="fr">Français</a>
+							
+						
+					</div>
+				</div>
+			</div>
+
+			<!-- Mega Menu -->
+			<div x-data="{ megaMenu: false }" x-cloak class="">
+				<button x-on:click="megaMenu = !megaMenu" type="button" class="flex items-center justify-start gap-2 -mr-3 top-nav-link" aria-haspopup="true" aria-expanded="false" role="button">
+					<span>Menu</span>	
+					<img src="https://www.cae.com/assets/img/burger-white.svg" class="" width="12" height="9" role="presentation">
+				</button>
+				<div
+				x-cloak
+				x-show="megaMenu"
+				x-transition:enter="transition ease-out duration-100"
+				x-transition:enter-start="transform opacity-0"
+				x-transition:enter-end="transform opacity-100"
+				x-transition:leave="transition ease-in duration-75"
+				x-transition:leave-start="transform opacity-100"
+				x-transition:leave-end="transform opacity-0"
+				class="absolute top-0 left-0 z-[4500] flex flex-col justify-center w-full h-full bg-dkBlue">
+					<button x-on:click="megaMenu = !megaMenu" type='button' class="absolute top-8 right-8 2xl:top-12 2xl:right-12">
+						<img src="https://www.cae.com/assets/img/Close-mega.svg" />
+					</button>
+					<div class="flex items-center justify-center gap-24">
+						<!-- Left Side Business Unit Grid --> 
+						<div class="flex-none flex flex-col gap-6 w-[25rem] h-[42rem]">
+							
+							<!-- Media Page Pod Element -->
+							<a href="https://www.cae.com/about-cae" class="w-full mppWrapper aspect-video">								
+								<div class="absolute top-0 left-0 z-20 flex flex-col justify-end w-full h-full px-6 py-6">
+									<div class="flex flex-col items-start gap-3">
+										<span class="text-2xl font-semibold text-white md:text-3xl">About CAE</span>
+									</div>
+								</div>
+
+								<div class="absolute top-0 left-0 z-10 w-full h-full bg-gradient-to-t from-black/75 to-black/0"></div>
+								<img src="https://www.cae.com/assets/img/about-us-home-bg.jpg" class="mppImg" />
+							</a>
+							
+							<!-- Media Page Pod Element -->
+							<a href="https://www.cae.com/civil-aviation" class="w-full mppWrapper aspect-video">
+								<div class="absolute top-0 left-0 z-20 flex flex-col justify-end w-full h-full px-6 py-6">
+									<div class="flex flex-col items-start gap-3">
+										<span class="text-2xl font-semibold text-white md:text-3xl">Civil Aviation</span>
+									</div>
+								</div>
+
+								<div class="absolute top-0 left-0 z-10 w-full h-full bg-gradient-to-t from-black/75 to-black/0"></div>
+								<img src="https://www.cae.com/assets/img/Civil-Aviation-Home.png" class="mppImg" />
+							</a>
+							
+							<!-- Media Page Pod Element -->
+							<a href="https://www.cae.com/defense-security" class="w-full mppWrapper aspect-video">
+								<div class="absolute top-0 left-0 z-20 flex flex-col justify-end w-full h-full px-6 py-6">
+									<div class="flex flex-col items-start gap-3">
+										<span class="text-2xl font-semibold text-white md:text-3xl">Defense & Security</span>
+									</div>
+								</div>
+
+								<div class="absolute top-0 left-0 z-10 w-full h-full bg-gradient-to-t from-black/75 to-black/0"></div>
+								<img src="https://www.cae.com/assets/img/DS_-_Image_3.png" class="mppImg" />
+							</a>
+
+						</div>
+
+						<!-- Right Side Menu List -->
+						<div class="flex flex-col gap-16">
+							<a href="https://www.cae.com/"><img src="https://www.cae.com/assets/img/cae-logo-popup-burger.png" class="w-[7.3125rem]" /></a>
+							<div class="flex flex-col gap-8">
+								<a href="https://www.cae.com/careers" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Careers </a>
+								<a href="https://www.cae.com/investors" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Investors </a>
+								<a href="https://www.cae.com/sustainability" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Sustainability </a>
+								<a href="https://www.cae.com/worldwide-presence" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Worldwide Presence </a>
+								<a href="https://www.cae.com/blog" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Blog </a>
+								<a href="" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline"> </a>
+								<a href="https://www.cae.com/media-centre" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Media Centre </a>
+								<a href="https://www.cae.com/suppliers" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Suppliers </a>
+								<a href="https://www.cae.com/contact-us" class="text-lg font-bold leading-none text-white underline-offset-4 hover:underline">Contact Us </a>
+							</div>
+							<div>
+								
+								
+								
+								
+								<a href="https://www.cae.com/?ACT=44&amp;lang_id=2&amp;url=aHR0cHMlM0ElMkYlMkZ3d3cuY2FlLmNvbSUyRmZyJTNGdXJsJTNEYUhSMGNITWxNMEVsTWtZbE1rWjNkM2N1WTJGbExtTnZiU1V5Um1aeUpUSkdZMkZ5Y21sbGNtVno=" class="leading-none text-white underline-offset-4 hover:underline">Français</a>
+								
+								
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</nav>
+		
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="relative flex flex-col-reverse lg:block" data-block-name="header_full_video">
+	<div class="flex flex-col justify-start headerSiteContainer">
+		
+		<!-- Desktop only -->
+		
+		<div class="hidden lg:flex items-center justify-between py-[2.375rem]">
+			<!-- Logo -->
+			<div class="branding-block">
+				<a href="https://www.cae.com/" class="">
+					<img src="https://www.cae.com/assets/img/new-cae-white.png" class="w-20" />
+				</a>
+			</div>
+
+			<!-- Search / Signin -->
+			<div class="flex items-center justify-end gap-9">
+				<!-- Search Feature -->
+				<div class="relative z-[2]" x-data="{ searchOpen: false }">
+					<button @click="searchOpen = true" type="button" class="flex items-center justify-start gap-2.5 font-semibold text-white" aria-haspopup="false" aria-expanded="false" role="button">
+						<img src="https://www.cae.com/assets/img/search-white.svg" loading="lazy" alt="">
+						<div class="title">Search</div>
+					</button>
+					<div
+						x-cloak
+						x-show="searchOpen"
+						x-on:click.away="searchOpen = !searchOpen"
+						x-transition:enter="transition ease-out duration-100"
+						x-transition:enter-start="transform opacity-0 scale-95"
+						x-transition:enter-end="transform opacity-100 scale-100"
+						x-transition:leave="transition ease-in duration-75"
+						x-transition:leave-start="transform opacity-100 scale-100"
+						x-transition:leave-end="transform opacity-0 scale-95"
+						x-cloak class="absolute right-0 -top-2 ">
+						<div class="">
+							<form method="post" action="https://www.cae.com/"  >
+<div class='hiddenFields'>
+<input type="hidden" name="params" value="eyJyZXN1bHRfcGFnZSI6InNlYXJjaFwvcmVzdWx0cyJ9" />
+<input type="hidden" name="sig" value="4f4b291a83057d794621127a04fbdecf6bac6108dff9dafb4f422ed9abeb7d35" />
+<input type="hidden" name="ACT" value="40" />
+<input type="hidden" name="site_id" value="1" />
+<input type="hidden" name="csrf_token" value="17f2af9866286c9961b9f5278373d6afd99aebdd" data-updated="true" />
+</div>
+
+
+								<div class="absolute left-[0.875rem] top-2.5">
+									<img src="https://www.cae.com/assets/img/search.svg" loading="lazy" alt="">
+								</div>
+								<input type="text" class="search-field" maxlength="256" name="keywords" aria-label="keywords" data-name="Search" placeholder="Enter search term..." id="keywords">
+								<input type="submit" value="Submit" hidden="" style="display: none;">
+							</form>
+						</div>
+						<button type="button" @click="searchOpen = !searchOpen" class="absolute top-0 right-2.5 px-[0.375px] h-9">
+							<img src="https://www.cae.com/assets/img/search-close-blue.svg" loading="lazy" alt="">
+						</button>
+					</div>
+				</div>
+
+				<span id="authLinks" style="display:none;"></span>
+
+				<!-- Login Feature -->
+				
+				<div class="relative" x-data="{ loginOpen: false }">
+					<button @click="loginOpen = true" type="button" class="flex items-center justify-start gap-2.5 font-semibold text-white" aria-haspopup="true" aria-expanded="false" role="button">
+						<img src="https://www.cae.com/assets/img/user-white.svg" loading="lazy" width="15" alt="">
+						<div class="title" style="color:#ffffff;">Sign in/Sign up</div>
+					</button>
+
+					
+					<div
+						x-cloak
+						x-show="loginOpen" 
+						x-on:click.away="loginOpen = !loginOpen"
+						x-transition:enter="transition ease-out duration-100"
+						x-transition:enter-start="transform opacity-0 scale-95"
+						x-transition:enter-end="transform opacity-100 scale-100"
+						x-transition:leave="transition ease-in duration-75"
+						x-transition:leave-start="transform opacity-100 scale-100"
+						x-transition:leave-end="transform opacity-0 scale-95"
+						class="absolute z-10  bg-white shadow-lg left-auto mt-2 right-0 ring-1 ring-dkBlue ring-opacity-5 focus:outline-none min-w-[16.25rem]" role="menu" aria-orientation="vertical" aria-labelledby="menu-button" tabindex="-1">
+						<div class="p-8 space-y-6" role="none">
+							<div class="flex flex-col gap-2">
+								<span class="block mb-1 text-[0.625rem] font-bold tracking-wider uppercase opacity-40">Civil Aviation</span>
+                                <a href="https://crewtraining.cae.com/" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">CAE Crew Training <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://contractor.caeparcaviation.com/" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">Technical Consultants <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://trueairport.cae.com/Accueil/" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">CAE True Airport <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://app.rosterbuster.aero/logbook/sign-in" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">RB Logbook <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://app.rosterbuster.aero/sign-in" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">RosterBuster <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://store.simhub.cae.com/" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">SimHub Store <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+								<a href="https://simhub.cae.com/" class="flex items-center justify-start gap-2 text-sm text-dkBlue underline-offset-4 hover:underline" role="menuitem" tabindex="-1">Simulator Product Support <img src="https://www.cae.com/assets/img/arrow-up-right.svg" /></a>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+		
+
+
+		<div class="grow flex flex-col bg-dkBlue lg:bg-transparent w-full justify-center py-12 lg:py-0 lg:min-h-[35.625rem] xl:h-[53.75rem] px-5 lg:px-0 lg:w-[26.25rem] xl:w-[35.625rem]">
+			<div class="flex flex-col gap-6 lg:gap-8">
+				
+				<h1 class="text-white leading-tight text-[2rem] md:text-[2.5rem] xl:text-[3rem]">
+					<span class="text-brBlue">One CAE.</span><br />Infinite Possibilities.
+				</h1>
+				<div class="pr-12 leading-tight text-white lg:text-xl lg:pr-0">Unleashing the power of technology to make the world safer.</div>
+				<div>
+					
+					<a href="https://youtu.be/fQzLHGGEUxc" class="solidBlueBtn noHover group" data-lity data-block-name="button_video_popup" >	
+	<div>Watch the video</div>
+	<img src="https://www.cae.com/assets/img/play-icon-white.svg" height="14" loading="lazy" alt="" class="transition duration-150 group-hover:relative group-hover:translate-x-1">
+</a>
+				</div>
+			</div>
+		</div>
+
+	</div>
+	<!-- Video Overlay -->
+	<div class="videoOverlay"></div>
+	<video autoplay="" muted="" loop="" class="homeHeaderVideo">
+		<source src="https://www.cae.com/content/videos/cae_corporate-video_snippet_16022024_1.mp4" type="video/mp4">
+	</video>
+</header><section class="bg-white    section  overflow-hidden block block md:block" id="" data-block-name="section">
+	
+		<div class="siteContainer">
+	
+
+	
+
+<div class="contentBlock  two_columns " data-block-name="2_columns_12_12">
+	<div class="flex-col gap-6 lg:gap-12  md:col-span-1   flex block md:flex" data-block-name="column_50" data-scoped="">
+	<a x-data="{ showButton1: true, showButton2: false }" @mouseleave="showButton1 = true; showButton2 = false" href="https://www.cae.com/civil-aviation"   class="mppWrapper " data-block-name="media_page_pods">
+	<div @mouseenter="showButton1 = false; showButton2 = true" class="absolute top-0 left-0 z-20 flex flex-col justify-end w-full h-full px-6 py-6 xl:px-12 xl:py-12">
+		<div class="flex flex-col items-start gap-3">
+			
+			<span class="text-2xl lg:text-4xl font-semibold leading-tight text-white ">Civil Aviation</span>
+						
+			<div class="flex items-center justify-start gap-3">
+				<span class="font-semibold text-white">Discover More</span>
+				 
+				<!-- Circle Arrow Element -->
+				<svg x-show="showButton1" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="stroke-white" cx="20" cy="20" r="19.5" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+				
+
+				<!-- Circle Hover Blue Arrow Element -->
+				<svg x-cloak x-show="showButton2" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="fill-brBlue" cx="20" cy="20" r="20" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+
+			</div>
+		</div>
+	</div>
+
+	<div class="absolute top-0 left-0 z-10 w-full h-full bg-gradient-to-t from-black/75 to-black/0"></div>
+	<img src="https://www.cae.com/content/images/_webp/Civil-Aviation-Home_.png_webp_40cd750bba9870f18aada2478b24840a.webp" data-ot-ignore class="mppImg">
+</a> 
+</div> <div class="flex-col gap-6 lg:gap-12  md:col-span-1   flex block md:flex" data-block-name="column_50" data-scoped="">
+	<a x-data="{ showButton1: true, showButton2: false }" @mouseleave="showButton1 = true; showButton2 = false" href="https://www.cae.com/defense-security"   class="mppWrapper " data-block-name="media_page_pods">
+	<div @mouseenter="showButton1 = false; showButton2 = true" class="absolute top-0 left-0 z-20 flex flex-col justify-end w-full h-full px-6 py-6 xl:px-12 xl:py-12">
+		<div class="flex flex-col items-start gap-3">
+			
+			<span class="text-2xl lg:text-4xl font-semibold leading-tight text-white ">Defense & Security</span>
+						
+			<div class="flex items-center justify-start gap-3">
+				<span class="font-semibold text-white">Discover More</span>
+				 
+				<!-- Circle Arrow Element -->
+				<svg x-show="showButton1" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="stroke-white" cx="20" cy="20" r="19.5" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+				
+
+				<!-- Circle Hover Blue Arrow Element -->
+				<svg x-cloak x-show="showButton2" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="fill-brBlue" cx="20" cy="20" r="20" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+
+			</div>
+		</div>
+	</div>
+
+	<div class="absolute top-0 left-0 z-10 w-full h-full bg-gradient-to-t from-black/75 to-black/0"></div>
+	<img src="https://www.cae.com/content/images/_webp/DS-home_.png_webp_40cd750bba9870f18aada2478b24840a.webp" data-ot-ignore class="mppImg">
+</a> 
+</div> 
+</div>
+
+	
+		</div>
+	
+</section><section class="bg-white    section  overflow-hidden block block md:block" id="" data-block-name="section">
+	
+		<div class="siteContainerPadded">
+	
+
+	<div class="flex flex-col gap-0 lg:gap-0 " data-block-name="vertical_spacing_group">
+	<div class="flex flex-col justify-between items-start md:items-center gap-2 pb-5 border-b border-ltGrey  md:flex-row md-gap-0" data-block-name="section_header_with_link">
+	<div class="smallTitle">Press Releases</div>
+	<a href="https://www.cae.com/media-centre/press-releases"   class="blueArrowLink " data-block-name="link_text_arrow" >
+	<span>See All Press Releases</span>
+	<svg class="flex-none" width="16" height="8" viewBox="0 0 16 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+		<path class="fill-brBlue" fill-rule="evenodd" clip-rule="evenodd" d="M15.3185 4.4714L12.2204 7.80474C11.9785 8.06509 11.5862 8.06509 11.3442 7.80474C11.1208 7.56442 11.1036 7.18626 11.2926 6.92473L11.3442 6.86193L13.3846 4.66667L0.628759 4.66667V3.33333L13.3846 3.33333L11.3442 1.13807C11.1208 0.897749 11.1036 0.519595 11.2926 0.258067L11.3442 0.195262C11.5675 -0.0450605 11.919 -0.0635469 12.1621 0.139803L12.2204 0.195262L15.3185 3.5286C15.5605 3.78894 15.5605 4.21105 15.3185 4.4714Z"></path>
+	</svg>
+</a>
+</div><div data-block-name="template_partial">
+
+	<div class="grid grid-cols-1 divide-y divide-ltGrey border-b border-ltGrey">
+
+<!-- Article -->
+<a href="https://www.cae.com/media-centre/press-releases/cae-announces-the-final-2026-meeting-board-of-directors-election-results-and-welcomes-bruce-ross-to-its-board-of-directors" class="flex flex-col lg:h-[9rem] gap-4 lg:px-6 lg:flex-row lg:gap-12 pt-4 group hover:bg-paleGrey pb-5 ">
+  <div class="flex-none w-full md:w-32">
+	<div class="text-sm font-bold tracking-[0.8] uppercase text-dkGrey leading-normal " x-data="{
+		entryDate: 1786635060,  /* This is the UNIX timestamp in seconds (example: September 10, 2024) */
+		formattedDate() {
+			return new Date(this.entryDate * 1000).toLocaleDateString(document.documentElement.lang, {
+				year: 'numeric',
+				month: 'short',
+				day: 'numeric'
+			});
+		}
+	}"><span x-text="formattedDate()"></span>
+	</div>
+  </div>
+  <div class="flex flex-col items-start justify-between w-full gap-4 text-base lg:gap-0 grow ">
+	<h4 class="text-base font-semibold leading-normal lg:text-lg group-hover:text-brBlue">CAE announces the final 2026 Meeting Board of Directors election results and welcomes Bruce Ross to its Board of Directors</h4>
+	<div class="badgeGroup">
+		
+	</div>
+  </div>
+</a>
+<!-- end of Article -->
+
+<!-- Article -->
+<a href="https://www.cae.com/media-centre/press-releases/cae-reports-first-quarter-fiscal-2027-results" class="flex flex-col lg:h-[9rem] gap-4 lg:px-6 lg:flex-row lg:gap-12 pt-4 group hover:bg-paleGrey pb-5 ">
+  <div class="flex-none w-full md:w-32">
+	<div class="text-sm font-bold tracking-[0.8] uppercase text-dkGrey leading-normal " x-data="{
+		entryDate: 1786568400,  /* This is the UNIX timestamp in seconds (example: September 10, 2024) */
+		formattedDate() {
+			return new Date(this.entryDate * 1000).toLocaleDateString(document.documentElement.lang, {
+				year: 'numeric',
+				month: 'short',
+				day: 'numeric'
+			});
+		}
+	}"><span x-text="formattedDate()"></span>
+	</div>
+  </div>
+  <div class="flex flex-col items-start justify-between w-full gap-4 text-base lg:gap-0 grow ">
+	<h4 class="text-base font-semibold leading-normal lg:text-lg group-hover:text-brBlue">CAE reports first quarter fiscal 2027 results</h4>
+	<div class="badgeGroup">
+		
+		<span class="badge">Corporate</span>
+	    
+		<span class="badge">Press release</span>
+	    
+	</div>
+  </div>
+</a>
+<!-- end of Article -->
+
+<!-- Article -->
+<a href="https://www.cae.com/media-centre/press-releases/cae-to-lead-design-of-ymx-drone-control-centre" class="flex flex-col lg:h-[9rem] gap-4 lg:px-6 lg:flex-row lg:gap-12 pt-4 group hover:bg-paleGrey pb-5 ">
+  <div class="flex-none w-full md:w-32">
+	<div class="text-sm font-bold tracking-[0.8] uppercase text-dkGrey leading-normal " x-data="{
+		entryDate: 1784735100,  /* This is the UNIX timestamp in seconds (example: September 10, 2024) */
+		formattedDate() {
+			return new Date(this.entryDate * 1000).toLocaleDateString(document.documentElement.lang, {
+				year: 'numeric',
+				month: 'short',
+				day: 'numeric'
+			});
+		}
+	}"><span x-text="formattedDate()"></span>
+	</div>
+  </div>
+  <div class="flex flex-col items-start justify-between w-full gap-4 text-base lg:gap-0 grow ">
+	<h4 class="text-base font-semibold leading-normal lg:text-lg group-hover:text-brBlue">CAE to lead design of YMX drone control centre</h4>
+	<div class="badgeGroup">
+		
+		<span class="badge">Defense & Security</span>
+	    
+		<span class="badge">Press release</span>
+	    
+	</div>
+  </div>
+</a>
+<!-- end of Article -->
+
+</div>
+   
+</div>
+</div>
+
+	
+		</div>
+	
+</section><section class="bg-white    section  overflow-hidden block block md:block" id="" data-block-name="section">
+	
+		<div class="siteContainer">
+	
+
+	
+
+<div class="contentBlock  two_columns " data-block-name="2_columns_12_12">
+	<div class="flex-col gap-6 lg:gap-12  md:col-span-1   flex block md:flex" data-block-name="column_50" data-scoped="">
+	<a x-data="{ showButton1: true, showButton2: false }" @mouseleave="showButton1 = true; showButton2 = false" href="https://www.cae.com/investors"   class="mppWrapper " data-block-name="media_page_pods">
+	<div @mouseenter="showButton1 = false; showButton2 = true" class="absolute top-0 left-0 z-20 flex flex-col justify-end w-full h-full px-6 py-6 xl:px-12 xl:py-12">
+		<div class="flex flex-col items-start gap-3">
+			
+			<span class="text-2xl lg:text-4xl font-semibold leading-tight text-white ">Investors</span>
+						
+			<div class="flex items-center justify-start gap-3">
+				<span class="font-semibold text-white">Discover More</span>
+				 
+				<!-- Circle Arrow Element -->
+				<svg x-show="showButton1" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="stroke-white" cx="20" cy="20" r="19.5" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+				
+
+				<!-- Circle Hover Blue Arrow Element -->
+				<svg x-cloak x-show="showButton2" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="fill-brBlue" cx="20" cy="20" r="20" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+
+			</div>
+		</div>
+	</div>
+
+	<div class="absolute top-0 left-0 z-10 w-full h-full bg-gradient-to-t from-black/75 to-black/0"></div>
+	<img src="https://www.cae.com/content/images/Corporate/_webp/Investors_Main_.jpg_webp_40cd750bba9870f18aada2478b24840a.webp" data-ot-ignore class="mppImg">
+</a> 
+</div> <div class="flex-col gap-6 lg:gap-12  md:col-span-1   flex block md:flex" data-block-name="column_50" data-scoped="">
+	<a x-data="{ showButton1: true, showButton2: false }" @mouseleave="showButton1 = true; showButton2 = false" href="https://careers.cae.com/global/en"  target="_blank" class="mppWrapper " data-block-name="media_page_pods">
+	<div @mouseenter="showButton1 = false; showButton2 = true" class="absolute top-0 left-0 z-20 flex flex-col justify-end w-full h-full px-6 py-6 xl:px-12 xl:py-12">
+		<div class="flex flex-col items-start gap-3">
+			
+			<span class="text-2xl lg:text-4xl font-semibold leading-tight text-white ">Join our team!</span>
+						
+			<div class="flex items-center justify-start gap-3">
+				<span class="font-semibold text-white">View our open jobs</span>
+				 
+				<!-- Circle Arrow Element -->
+				<svg x-show="showButton1" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="stroke-white" cx="20" cy="20" r="19.5" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+				
+
+				<!-- Circle Hover Blue Arrow Element -->
+				<svg x-cloak x-show="showButton2" class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<circle class="fill-brBlue" cx="20" cy="20" r="20" vector-effect="non-scaling-stroke" />
+					<path class="fill-white" fill-rule="evenodd" clip-rule="evenodd" d="M27.8185 20.4714L24.7204 23.8047C24.4785 24.0651 24.0862 24.0651 23.8442 23.8047C23.6208 23.5644 23.6036 23.1863 23.7926 22.9247L23.8442 22.8619L25.8846 20.6667H13.1288C13.1288 20.6667 13.1288 19.3333 13.1288 19.3333H25.8846L23.8442 17.1381C23.6208 16.8977 23.6036 16.5196 23.7926 16.2581L23.8442 16.1953C24.0675 15.9549 24.419 15.9365 24.6621 16.1398L24.7204 16.1953L27.8185 19.5286C28.0605 19.7889 28.0605 20.2111 27.8185 20.4714Z" />
+				</svg>
+
+			</div>
+		</div>
+	</div>
+
+	<div class="absolute top-0 left-0 z-10 w-full h-full bg-gradient-to-t from-black/75 to-black/0"></div>
+	<img src="https://www.cae.com/content/images/Corporate/_webp/Careers_at_CAE_Home-Media-Pod-woman_.jpg_webp_40cd750bba9870f18aada2478b24840a.webp" data-ot-ignore class="mppImg">
+</a> 
+</div> 
+</div>
+
+	
+		</div>
+	
+</section><section class="bg-white   section  overflow-hidden block block md:block" id="" data-block-name="section">
+	
+		<div class="siteContainerPadded">
+	
+
+	<div class="flex flex-col gap-6 lg:gap-12 " data-block-name="vertical_spacing_group">
+	<div class="flex flex-col justify-between items-start md:items-center gap-2  md:flex-row md-gap-0" data-block-name="section_header_with_link">
+	<div class="mediumTitle">Upcoming Events</div>
+	<a href="https://www.cae.com/media-centre/events"   class="blueArrowLink " data-block-name="link_text_arrow" >
+	<span>See all events</span>
+	<svg class="flex-none" width="16" height="8" viewBox="0 0 16 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+		<path class="fill-brBlue" fill-rule="evenodd" clip-rule="evenodd" d="M15.3185 4.4714L12.2204 7.80474C11.9785 8.06509 11.5862 8.06509 11.3442 7.80474C11.1208 7.56442 11.1036 7.18626 11.2926 6.92473L11.3442 6.86193L13.3846 4.66667L0.628759 4.66667V3.33333L13.3846 3.33333L11.3442 1.13807C11.1208 0.897749 11.1036 0.519595 11.2926 0.258067L11.3442 0.195262C11.5675 -0.0450605 11.919 -0.0635469 12.1621 0.139803L12.2204 0.195262L15.3185 3.5286C15.5605 3.78894 15.5605 4.21105 15.3185 4.4714Z"></path>
+	</svg>
+</a>
+</div><div class="grid grid-cols-1 gap-6 md:grid-cols-3 2xl:gap-12" data-block-name="events_card_preview" id="events_card_preview_dynamic">
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var wrapper = document.getElementById('events_card_preview_dynamic');
+    if (!wrapper) return;
+
+    var number_of_items_to_show = parseInt('3', 10) || 3; // fallback to 3 if not set
+    var business_unit_category_ids = '';
+    var hidden_categories = '';
+    var site_url = 'https://www.cae.com/';
+
+    var requestUrl = site_url + 'templates/upcoming-events/' + encodeURIComponent(number_of_items_to_show) + '/' + encodeURIComponent(business_unit_category_ids);
+
+    // Utility to check if two delimited lists overlap
+    function hasMatchingCategory(eventCategories, hiddenCategories) {
+        if (!hiddenCategories) return true; // If no filter, always show
+        var eventCatArr = eventCategories.split(',').map(function(x) { return x.trim(); }).filter(Boolean);
+        var hiddenCatArr = hidden_categories.split(',').map(function(x) { return x.trim(); }).filter(Boolean);
+        // At least one cat in hidden_categories must also be in eventCategories
+        return hiddenCatArr.some(function(cat) {
+            return eventCatArr.includes(cat);
+        });
+    }
+
+    fetch(requestUrl)
+        .then(function(response) {
+            if (!response.ok) throw new Error('Network response was not ok');
+            return response.text();
+        })
+        .then(function(html) {
+            var tempDiv = document.createElement('div');
+            tempDiv.innerHTML = html;
+            // Find all .eventCard in the fetched HTML
+            var eventCards = Array.from(tempDiv.querySelectorAll('.eventCard'));
+            var filteredCards = [];
+
+            if (hidden_categories && hidden_categories.trim() !== "") {
+                // Only include cards that have a matching category in the data-categories of the card
+                filteredCards = eventCards.filter(function(card) {
+                    var categories = card.getAttribute('data-categories') || '';
+                    return hasMatchingCategory(categories, hidden_categories);
+                });
+            } else {
+                filteredCards = eventCards; // No filter, include all
+            }
+
+            var count = 0;
+            filteredCards.forEach(function(card) {
+                if (count < number_of_items_to_show) {
+                    wrapper.appendChild(card);
+                    count++;
+                }
+            });
+
+            // If no .eventCard found, just insert the raw HTML as a fallback (potentially error message)
+            if (filteredCards.length === 0) {
+                wrapper.insertAdjacentHTML('beforeend', html);
+            }
+        })
+        .catch(function(error) {
+            console.error('Failed to fetch events:', error);
+            // wrapper.insertAdjacentHTML('beforeend', '<div class="text-red-600">Failed to load events.</div>');
+        });
+});
+</script>
+</div>
+</div>
+
+	
+		</div>
+	
+</section>
+
+
+
+		
+		
+				<footer id="footer" data-hiddenmenu="footer" class="z-0 text-white bg-dkBlue">
+	<div class="top siteContainer">
+		<div class="grid grid-cols-1 gap-12 py-12 lg:gap-6 lg:grid-cols-4 2xl:grid-cols-5 lg:py-16">
+			
+			<a href="https://www.cae.com/" role="button" tabindex="0">
+				<span class="sr-only">CAE</span>
+				<img src="https://www.cae.com/assets/img/cae-footer-blue.png" class="w-[7.5rem]" />
+			</a>
+
+			<div class="flex flex-col gap-6 text-xs lg:text-base">
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/about-cae">About CAE</a> 
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/civil-aviation">Civil Aviation</a> 
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/defense-security">Defense & Security</a> 		 
+				<span class="lg:hidden"><a class="underline-offset-4 hover:underline" href="https://www.cae.com/careers">Careers</a></span> 
+				<span class="lg:hidden"><a class="underline-offset-4 hover:underline" href="https://www.cae.com/investors">Investors</a></span> 
+				<span class="lg:hidden"><a class="underline-offset-4 hover:underline" href="https://www.cae.com/sustainability">Sustainability</a></span> 
+				<span class="lg:hidden"><a class="underline-offset-4 hover:underline" href="https://www.cae.com/suppliers">Suppliers</a></span> 
+				<span class="lg:hidden"><a class="underline-offset-4 hover:underline" href="https://www.cae.com/media-centre">Media Centre</a></span> 
+				<span class="lg:hidden"><a class="underline-offset-4 hover:underline" href="https://www.cae.com/contact-us">Contact Us</a></span> 
+			</div>
+
+			<div class="flex-col hidden gap-6 lg:flex">
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/careers">Careers</a> 
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/investors">Investors</a> 
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/sustainability">Sustainability</a> 
+			</div>
+
+			<div class="flex-col hidden gap-6 lg:flex">
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/contact-us">Contact Us</a> 
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/media-centre">Media Centre</a> 
+				<a class="underline-offset-4 hover:underline" href="https://www.cae.com/suppliers">Suppliers</a> 
+
+				
+			</div>
+			
+			<div class="flex-col hidden gap-6 2xl:flex">
+				<h3 class="block mb-3 text-sm font-bold leading-none tracking-wide uppercase opacity-75">Worldwide Presence</h3>
+				<a class="block" href="https://www.cae.com/worldwide-presence" role="button" tabindex="0" aria-label="Button: clickable image">
+					<span class="sr-only">Map</span>
+					<img src="https://www.cae.com/assets/img/map-footer.png" class="img-responsive map" />
+				</a>
+				<div>
+					<a class="blueArrowLink" href="https://www.cae.com/worldwide-presence">
+						<div class="text-[#5084f4]">See our worldwide presence</div>
+						<img src="https://www.cae.com/assets/img/arrow-right.svg" />
+					</a>
+					
+				</div>
+			</div>
+
+		</div>
+
+		<div class="grid-cols-1 gap-12 mb-12 lg:grid lg:gap-6 lg:grid-cols-4 2xl:grid-cols-5">
+			<div class="col-span-3 lg:col-start-2 2xl:col-start-2 2xl:col-span-5">
+				<div>
+					<div class="flex flex-col gap-6">
+						<div class="flex items-center justify-start gap-6">
+							
+							<a href="https://www.linkedin.com/company/cae/" target="_blank">
+								<span class="sr-only">LinkedIn</span>
+								<img class="h-6" src="https://www.cae.com/assets/img/linkedin-icon-footer.svg" role="button" tabindex="0" />
+							</a>
+							<a href="https://www.facebook.com/cae.inc/" target="_blank">
+								<span class="sr-only">Facebook</span>
+								<img class="h-6" src="https://www.cae.com/assets/img/facebook-icon-footer.svg" role="button" tabindex="0" />
+							</a>
+							<a href="https://www.youtube.com/channel/UC6qn2OUlHuqKddomyIvZy4g" target="_blank">
+								<span class="sr-only">Youtube</span>
+								<img class="h-6" src="https://www.cae.com/assets/img/youtube-icon-footer.svg" role="button" tabindex="0" />
+							</a>
+							<a href="https://www.instagram.com/cae_inc/" target="_blank">
+								<span class="sr-only">Instagram</span>
+								<img class="h-6" src="https://www.cae.com/assets/img/instagram-icon-footer.svg" role="button" tabindex="0" />
+							</a>
+						</div>
+
+						<div>
+							<button type="buttopn" class="blueArrowLink" @click="socialPopup = !socialPopup" id="openSocialAll">
+								<div class="text-[#5084f4]">See all social networks</div>
+								<img src="https://www.cae.com/assets/img/arrow-right.svg" />
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+	
+
+	<div class="py-6 text-sm border-t lg:py-3 border-t-white/20">
+		<div class="relative col-span-4 col-start-2 siteContainer">
+			<div class="grid text-xs lg:grid-cols-4 2xl:grid-cols-5 lg:text-sm">
+				<div class="flex flex-col justify-between gap-4 lg:gap-0 xl:items-center xl:flex-row lg:col-start-1 lg:col-span-4 2xl:col-span-5">
+					<div class="whitespace-nowrap">
+						©CAE Inc. 2026. All rights reserved. 
+					</div>
+
+					<div class="flex flex-col w-full gap-2 lg:items-center lg:flex-row xl:gap-5 lg:justify-between">
+
+						<div class="flex flex-col justify-start w-full gap-2 pr-0 xl:justify-end lg:flex-row xl:pr-4">
+							<a href="/content/docs/CAE_MSS2026-EN_Final_%28signed%29.pdf">Modern Slavery Statement</a>
+							<span class="hidden lg:block">|</span>
+							<a href="https://www.cae.com/terms-of-use-agreement">Legal notice</a>
+							<span class="hidden lg:block">|</span>
+							<a href="https://www.cae.com/privacy-policy">CAE Privacy policy</a>
+							<span class="hidden lg:block">|</span>
+							<a href="https://www.cae.com/cookie-policy">Cookie Policy</a>
+							<span class="hidden lg:block">|</span>
+							<a href="javascript:OneTrust.ToggleInfoDisplay();" role="button" tabindex="0">Change cookie settings</a>
+						</div>
+
+						<a href="#top" class="absolute bottom-0 xl:relative right-5 lg:right-5 md:-top-1 xl:top-0">
+							<span class="sr-only">Back to top</span>
+							<img src="https://www.cae.com/assets/img/new-navTop-icon.png" width="48px" height="48px" role="button" tabindex="0" />
+						</a>
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</footer>
+		
+	<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v3d52b47920f24c319d37e2661827c42b1787588026925" integrity="sha512-d9sL6GJLXn6fInD1+TVXhTcQOsmxeHfmHAvwGDIxp5TO+uo1fiWW7mHomMj4MLRlCsJDTqXzWLHJFFlPCEIj/A==" data-cf-beacon='{"version":"2024.11.0","token":"088caec1e1b94510a3db7502125f70be"}' crossorigin="anonymous"></script>
+</body>
+	
+
+	<script defer src="https://www.cae.com/assets/js/jquery-3.7.1.min.js"></script>
+	<script defer src="https://www.cae.com/assets/js/lity.min.js"></script>
+	<script defer src="https://www.cae.com/assets/js/forms.js?cache=1787898811"></script>
+	<script defer src="https://www.cae.com/assets/js/linkify.js"></script>
+	<script defer src="https://www.cae.com/assets/js/linkify-jquery.js"></script>
+	
+	
+	
+	
+	
+	
+
+
+	<script>
+		/* Smooth Scroll Library */
+		var scroll = new SmoothScroll('a[href*="#"]');
+	</script>
+	<script>
+		function scrollToReveal() {
+			return {
+				sticky: false,
+				lastPos: window.scrollY + 0,
+				scroll() {
+				this.sticky = window.scrollY > this.$refs.navbar.offsetHeight && this.lastPos > window.scrollY;
+				this.lastPos = window.scrollY;
+				}
+			}
+		}
+	</script>
+
+	<script>
+		// Loop over the form entries to create a legend for the iframe url
+		const formLegend = {
+				
+				"7497" :  "https://caecivil.formstack.com/forms/tss",
+				
+				"7447" :  "https://caecivil.formstack.com/forms/fto_funding_info",
+				
+				"7443" :  "https://caecivil.formstack.com/forms/new_delhi_bengaluru_location",
+				
+				"7393" :  "https://cmsforms.cae.com/form/aviation_academy_form_salesforce",
+				
+				"7374" :  "https://form.typeform.com/to/jEZiQrfU",
+				
+				"7372" :  "https://petersearsorganization.formstack.com/forms/sales_lead_form_template_copy",
+				
+				"7370" :  "https://v0oygqqo.paperform.co/",
+				
+				"7349" :  "https://cmsforms.cae.com/form/aftermarket_form",
+				
+				"7348" :  "https://cmsforms.cae.com/form/rise_form",
+				
+				"7341" :  "https://caecivil.formstack.com/forms/camt_apac",
+				
+				"7328" :  "https://cmsforms.cae.com/form/cfs_latam_pt",
+				
+				"7327" :  "https://cmsforms.cae.com/form/cfs_latam_es",
+				
+				"7316" :  "https://caecivil.formstack.com/forms/airline_pilot_pathway_phoenix",
+				
+				"7279" :  "https://caecivil.formstack.com/forms/b2c_cat_training",
+				
+				"7268" :  "https://caecivil.formstack.com/forms/cabin_crew_spain_spanish_copy",
+				
+				"7267" :  "https://caecivil.formstack.com/forms/cabin_crew_spain_spanish",
+				
+				"7264" :  "https://cmsforms.cae.com/form/pelesys_landing",
+				
+				"7247" :  "https://cmsforms.cae.com/form/cfs_utb",
+				
+				"7221" :  "https://cmsforms.cae.com/form/custom_easyjet_dream_saleforce_es",
+				
+				"7220" :  "https://cmsforms.cae.com/form/custom_easyjet_dream_saleforce_it",
+				
+				"7219" :  "https://cmsforms.cae.com/form/custom_easyjet_dream_saleforce_nl",
+				
+				"7191" :  "https://cmsforms.cae.com/form/civil_contact_us_reduced_interests",
+				
+				"7189" :  "https://cmsforms.cae.com/form/custom_easyjet_dream_saleforce",
+				
+				"7171" :  "https://cmsforms.cae.com/form/defence_training_form",
+				
+				"7165" :  "https://cmsforms.cae.com/form/generic_contact_phone",
+				
+				"5804" :  "https://forms.zohopublic.com/cae3/form/TravelItineraryForm/formperma/NvPruosxxhJARCkVBeCoR4ujt8pmHRwYZ7iThIeIgsA",
+				
+				"5767" :  "https://cmsforms.cae.com/form/custom_civil_contact_us",
+				
+				"5698" :  "https://cmsforms.cae.com/index.php/form/custom_business_aviation_training",
+				
+				"5666" :  "https://cmsforms.cae.com/form/supplier_form",
+				
+				"5510" :  "https://cmsforms.cae.com/form/sponsorship",
+				
+				"5275" :  "https://cmsforms.cae.com/form/bpt_contact_sales_cta",
+				
+				"5230" :  "https://cmsforms.cae.com/form/pelesys_contact",
+				
+				"4268" :  "https://cmsforms.cae.com/form/bamt_form",
+				
+				"4251" :  "https://cmsforms.cae.com/form/civil_form_locations",
+				
+				"4231" :  "https://cmsforms.cae.com/form/custom_aircraft_maintenance_training",
+				
+				"1607" :  "https://cmsforms.cae.com/form/aviation_academy_form_salesforce",
+				
+				"1606" :  "https://cmsforms.cae.com/form/defence_generic_form",
+				
+				"1605" :  "https://cmsforms.cae.com/form/custom_civil_contact_us",
+				
+				"1604" :  "https://cmsforms.cae.com/form/generic_contact",
+				
+		}
+	</script>
+
+	<script>
+
+	(function() {
+	var hash = window.location.hash;
+	if (hash) {
+		// Find the button with attribute 'url-slug' matching the slug
+		var button = document.querySelector('button[url-slug="' + hash + '"]');
+		if (button) {
+		setTimeout(() => {button.click();}, 500)
+		}
+	}
+	})();
+
+	</script>
+
+	
+
+	<img height="1" width="1" style="display:none;" alt="" src="https://dc.ads.linkedin.com/collect/?pid=1200889&conversionId=1083801&fmt=gif" role="none" />
+	<script type="text/javascript">
+	(function(e,t,o,n,p,r,i){e.visitorGlobalObjectAlias=n;e[e.visitorGlobalObjectAlias]=e[e.visitorGlobalObjectAlias]||function(){(e[e.visitorGlobalObjectAlias].q=e[e.visitorGlobalObjectAlias].q||[]).push(arguments)};e[e.visitorGlobalObjectAlias].l=(new Date).getTime();r=t.createElement("script");r.src=o;r.async=true;i=t.getElementsByTagName("script")[0];i.parentNode.insertBefore(r,i)})(window,document,"https://diffuser-cdn.app-us1.com/diffuser/diffuser.js","vgo");
+	vgo('setAccount', '477041947');
+	vgo('setTrackByDefault', true);
+	
+	vgo('process');
+	</script>
+
+</html>
