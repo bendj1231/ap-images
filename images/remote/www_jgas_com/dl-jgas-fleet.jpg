@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1">
+	<meta name="format-detection" content="telephone=no">
+	<title>404エラー - 株式会社Japan General Aviation Service</title>
+	<meta name="keywords" content="エラーページ" />
+	<meta name="description" content="指定されたURLのページは存在しません。サイト更新などによってURLが変更になったか、URLが正しく入力されていない可能性があります。ブラウザの再読込を行ってもこのページが表示される場合は、サイトマップでお求めのページをお探しください。" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500&family=Nothing+You+Could+Do&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700&family=Roboto:wght@500;900&family=Yellowtail&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/dcms_media/css/template_c2.css" />
+<link rel="stylesheet" href="/dcms_media/css/sub.css" />
+
+<link rel="stylesheet" href="/dcms_media/css/swiper-bundle.min.css" />
+<link rel="stylesheet" href="/dcms_media/css/bootstrap.min.css" />
+<link rel="stylesheet" href="/dcms_media/css/block.min.css" />
+<link rel="stylesheet" href="/dcms_media/css/style.min.css" />
+<link rel="stylesheet" href="/dcms_media/css/header_original.min.css" />
+
+<script src="/dcms_media/js/jquery-3.5.1.min.js"></script>
+<script src="/dcms_media/js/popper.min.js"></script><!--ツールチップ-->
+<script src="/dcms_media/js/bootstrap.min.js"></script>
+<script src="/dcms_media/js/siema.min.js"></script><!--スライダー-->
+<script src="/dcms_media/js/jquery.matchHeight.js"></script><!--高さ-->
+<script src="/dcms_media/js/swiper-bundle.min.js"></script><!--スライダー-->
+<script src="/dcms_media/js/current.js"></script>
+<!-- script -->
+<script>
+  $(function () {
+    var lh = "";
+    lh = location.href;
+    if (lh.match(/dcmsadm/)) {
+    } else {
+//2column pagetitle
+      $('.pagetitle_bg01').insertAfter('#locator');
+
+//header
+      $("header .gnavi_btn_sp").on("click", function() {
+      //$("header .gnavi_area").slideToggle();
+      //$("header").toggleClass("active");
+      //$("header .gnavi_btn_sp").toggleClass("active");
+      //$("body").toggleClass("fixed");
+
+      if($(this).hasClass("active")){
+ 			$("header .gnavi_area").removeClass("active");
+      //$("body").removeClass("fixed");
+      $(this).removeClass("active");
+      $("header").removeClass("active");
+
+		} else {
+
+			$("header .gnavi_area").addClass("active");
+      //$("body").addClass("fixed");
+      $(this).addClass("active");
+      $("header").addClass("active");
+
+		}	
+    });
+//sp tab menu height
+$(window).on('load resize',function(){
+  $('.gnavi_area').css('max-height',$(window).height() - 60 - 116);
+});
+
+$("header .mm_btn").on("click", function() {
+	if($(this).hasClass("active")){
+ 			$(this).removeClass("active");
+		} else {
+			$("header .mm_btn").removeClass("active");
+			$(this).addClass("active");
+
+		}	
+});
+
+$(".back_area").on("click", function() {
+	if($("header .mm_btn").hasClass("active")){
+ 			$("header .mm_btn").removeClass("active");
+		}	
+});
+
+    var $win = $(window);
+    $win.on('load resize',function(){
+      var windowWidth = window.innerWidth;
+      if(windowWidth <= 1025){
+        //$('.header_row1').insertBefore('nav');
+        $('header .gnavi_area').insertAfter('#header_area');
+        
+      } else {
+        $('header .gnavi_area').insertAfter('.gnavi_btn_sp');
+        $('.header_row1').insertAfter('#header_logo');
+      }
+      if(windowWidth <= 1025){
+        $(".sp_btn").on("click", function() {
+          $("#subnav_list").slideToggle();
+          $(".sp_btn").toggleClass("active");
+        });
+      }
+    });
+
+    //Sitemap
+    $('#sitemap a[href*="en.html"]').each(function() {
+           $(this).closest('li').addClass('en_items');
+    });
+
+}
+  });
+</script>
+<script>
+var lh = "";
+  lh = location.href;
+if (lh.match(/dcmsadm/)){
+} else {
+$(document).ready(function(){
+
+$('.rss_news').each(function () {
+$(this).insertBefore($(this).parent());
+});
+
+});
+}
+</script>
+
+<!--###_DCMS_BLOCKDOWNLOAD_BOOTSTRAP_CSS_###-->
+<!--###_DCMS_BLOCKDOWNLOAD_BOOTSTRAP_JS_###-->
+<script defer src="https://trace.bluemonkey.jp/trace.js"></script>
+
+		<!--start Google Analytics -->
+	<script id="_bownow_ts">
+var _bownow_ts = document.createElement('script');
+_bownow_ts.charset = 'utf-8';
+_bownow_ts.src = 'https://contents.bownow.jp/js/UTC_2079a4ec6f3e1e823926/trace.js';
+document.getElementsByTagName('head')[0].appendChild(_bownow_ts);
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P4ZV6KDN');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4ZV6KDN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->	<!--end Google Analytics -->
+	
+</head>
+<body id="common" class="common notice_area_wrap page_">
+<div id="wrapper">
+<header class="bs_header-01">
+<div id="header">
+<div id="header_area">
+<div id="header_logo"><a href="/"><img src="/dcms_media/other/h-logo.svg" alt="JapanGeneralAviationService" width="146" height="80" /></a></div>
+<div class="header_row1">
+<ul class="header_language">
+<li class="on"><a href="/">JP</a></li>
+<li><a href="/en.html">EN</a></li>
+</ul>
+<div class="mt-lg-0 p-lg-0 pr-lg-3 clearfix"><!--
+<div class="nav-btn btn btn-main icon-download d-block float-none float-md-left mr-0 mr-md-2 mb-2 mb-md-0"><a href="/download.html">資料ダウンロード</a></div>
+-->
+<div class="nav-btn btn btn-accent-02 icon-mail d-block float-none float-md-right"><a href="/contact.html">お問い合わせ</a></div>
+</div>
+</div>
+<div class="gnavi_btn_sp"><button class="gnavi_btn_sp_in" type="button"><span class="dmy"><!--btn--></span> <span class="dmy"><!--btn--></span> <span class="dmy"><!--btn--></span></button></div>
+<div class="gnavi_area"><nav>
+<ul class="js-current">
+<li class="js-current__top"><a href="/">HOME</a></li>
+<li><a href="/strength.html">JGASの強み</a></li>
+<li id="globalnav03" class="megamenu"><span class="mm_btn business-current">事業内容<span class="sp_square"> </span></span>
+<div class="mm_contents">
+<div class="back_area">&nbsp;</div>
+<div class="inner">
+<div class="inner_contents js-matchHeight">
+<div class="mm_title">
+<div class="image"><img src="/dcms_media/image/h-business-img.jpg" alt="会社概要" width="270" height="169" /></div>
+<p class="jp_title">事業内容</p>
+<p class="en_title text-en text-gray-500 mb-5 montserrat">OUR BUSINESS</p>
+<div class="btn btn-outline-main btn-block"><a href="/business.html">事業内容 TOPへ</a></div>
+</div>
+<ul class="">
+<li><a class="js-matchHeight-top" href="/business/aircraft-sales.html">航空機販売</a>
+<ul>
+<li><a href="/business/aircraft-sales/cirrus.html">シーラス・エアクラフト<br />(CIRRUS AIRCRAFT)</a></li>
+<!--
+<li><a href="/business/aircraft-sales/embraer.html">エンブラエル(EMBRAER)</a></li>
+<li><a href="/business/aircraft-sales/bell.html">BELL TEXTRON BELL505</a></li>
+<li><a href="/business/aircraft-sales/used.html">中古航空機の販売</a></li>
+--></ul>
+</li>
+<li><a class="js-matchHeight-top" href="/business/mainte-repair.html">航空機整備／改修</a>
+<ul>
+<li><a href="/business/mainte-repair/maintenance.html">航空機整備</a></li>
+<li><a href="/business/mainte-repair/maintenance/hondaaircraftservicecenter.html">Authorized Service Center</a></li>
+<li><a href="/business/mainte-repair/repair.html">航空機改修</a></li>
+<!--
+<li><a href="/business/mainte-repair/contract.html">事業機の整備受託</a></li>
+-->
+<li><a href="/business/mainte-repair/center.html">整備センター紹介</a></li>
+</ul>
+</li>
+<li><a class="js-matchHeight-top" href="/business/flight-approval.html">運航承認の取得支援</a></li>
+<li><a class="js-matchHeight-top" href="/business/parts.html">航空機部品販売事業</a>
+<ul>
+<li><a href="/business/parts/sales.html">航空機部品販売</a></li>
+<!--
+<li><a href="/business/parts/repair.html">航空機部品修理</a></li>
+-->
+<li><a href="/business/parts/other-business.html">その他の業務</a></li>
+</ul>
+</li>
+<!--
+<li><a class="js-matchHeight-top" href="/business/entertainment.html">エンタメ事業</a></li>
+-->
+<li><a class="js-matchHeight-top" href="/business/school.html">フライトスクール</a>
+<ul>
+<li><a href="/business/school/pilot-training.html">プロパイロット養成</a>
+<ul>
+<li><a href="/business/school/pilot-training/domestic.html">国内一貫コース</a></li>
+<!--
+<li><a href="/business/school/pilot-training/overseas-license.html">海外ライセンサーコース</a></li>
+--></ul>
+</li>
+<li><a href="/business/school/training-contract.html">操縦訓練受託</a></li>
+<li><a href="/business/school/various.html">各種訓練</a></li>
+<li><a href="/business/school/owners-training.html">CIRRUSオーナー様向けの訓練</a></li>
+</ul>
+</li>
+<li><a class="js-matchHeight-top" href="/business/insurance.html">JGAS保険サービス</a>
+<ul>
+<li><a href="/business/insurance/aviation-insurance.html">航空機保険</a></li>
+<li><a href="/business/insurance/car-insurance.html">自動車保険</a></li>
+<li><a href="/business/insurance/other-insurance.html">その他の保険</a></li>
+</ul>
+</li>
+<!--
+<li><a class="js-matchHeight-top" href="/business/equipment-sales.html">航空機関連器材販売</a>
+<ul>
+<li><a href="/business/equipment-sales/maintenance-equipment.html">整備器材・各種装備品の販売</a></li>
+</ul>
+</li>
+--></ul>
+</div>
+</div>
+</div>
+</li>
+<!--
+<li><a href="/achievement.html">実績紹介</a></li>
+-->
+<li class="megamenu"><span class="mm_btn company-current">会社概要<span class="sp_square"> </span></span>
+<div class="mm_contents">
+<div class="back_area">&nbsp;</div>
+<div class="inner">
+<div class="inner_contents">
+<div class="mm_title">
+<div class="image"><img src="/dcms_media/image/h-company-img.jpg" alt="会社概要" width="270" height="169" /></div>
+<p class="jp_title">会社概要</p>
+<p class="en_title text-en text-gray-500 mb-5 montserrat">COMPANY</p>
+<div class="btn btn-outline-main btn-block"><a href="/company.html">会社概要 TOPへ</a></div>
+</div>
+<ul>
+<li><a href="/company/profile.html">会社案内</a></li>
+<li><a href="/company/csr.html">社会への貢献</a></li>
+<li><a href="/company/safety.html">安全への取り組み</a></li>
+<li><a href="/company/group.html">グループ会社一覧</a></li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<!--
+<li><a href="/faq.html">よくあるご質問</a></li>
+-->
+<li class="blog-current"><a href="/blog/">JGAS AVIATION BLOG</a></li>
+<li><a href="/news.html">お知らせ</a></li>
+<li><a href="/recruit.html">採用情報</a></li>
+</ul>
+</nav></div>
+</div>
+</div>
+</header>
+<div class="bs_header-spacer original-h">&nbsp;</div>
+<div id="container">
+
+<div id="locator_template_c2">
+	<ol class="inner" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+		<li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+			<a href="/" itemprop="item">
+				<span itemprop="name">HOME</span>
+			</a>
+			<meta itemprop="position" content="1">
+		</li>
+		<li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+			<span itemprop="name">ページは存在しません / Page does not exist</span>
+			<meta itemprop="position" content="2">
+		</li>
+	</ol>
+</div>
+
+<div class="mt-0 py-4 py-md-6 mb-5 mb-md-6 mb-lg-7 pagetitle_bg01" style="background-image: url('/dcms_media/image/pagetitle_bg01.png');">
+<div class="container text-left">
+<h1 class="dlb_title-h1 font-weight-bold mb-0 text-white">404エラー / 404 Not Found</h1>
+</div>
+</div>
+
+<div class="container text-center my-5">
+	<h2 class="dlb_title-h2">ページは存在しません / Page does not exist</h2>
+</div>
+
+<div class="container">
+	<div class="text-center mb-6 mb-md-7 mb-lg-8">
+				<p>指定されたURLのページは存在しません。<br>サイト更新などによってURLが変更になったか、URLが正しく入力されていない可能性があります。<br>ブラウザの再読込を行ってもこのページが表示される場合は、サイトマップでお求めのページをお探しください。</p>
+
+		<div class="row mt-4 mt-md-5 mb-5">
+			<div class="col-12 col-md-4 col-lg-3 offset-md-2 offset-lg-3 mb-3 mb-md-0">
+				<div class="btn btn-main btn-block">
+					<a href="https://www.jgas.com/">TOPへ戻る</a>
+				</div>
+			</div>
+			<div class="col-12 col-md-4 col-lg-3 mb-0">
+				<div class="btn btn-main btn-block">
+					<a href="https://www.jgas.com/sitemap.html">サイトマップへ</a>
+				</div>
+			</div>
+		</div>
+
+		<p>The page with the specified URL does not exist.<br />The URL may have changed due to site updates, or the URL may not have been entered correctly.<br />If this page is displayed even after reloading the browser, please search for the page you are looking for in the site map.</p>
+		<div class="row mt-4 mt-md-5">
+			<div class="col-12 col-md-4 col-lg-3 offset-md-2 offset-lg-3 mb-3 mb-md-0">
+				<div class="btn btn-main btn-block">
+					<a href="https://www.jgas.com/en.html">to TOP</a>
+				</div>
+			</div>
+			<div class="col-12 col-md-4 col-lg-3 mb-0">
+				<div class="btn btn-main btn-block">
+					<a href="https://www.jgas.com/en/sitemap.html">To site map</a>
+				</div>
+			</div>
+		</div>
+		
+	</div><!--notice_section_end-->
+</div>
+
+</div>
+
+<!-- CVエリア -->
+<section class="cv-area dlb_contents_info" style="background-image: url('/dcms_media/image/cv-bg.jpg');">
+<div class="container py-4 py-md-5">
+<p class="text-center montserrat h2 text-gray-500 mb-0">CONTACT</p>
+<h2 class="dlb_title-h2 text-main text-center">お問い合わせ</h2>
+<h3 class="h5 dlb_title-h5 text-center">メールでのお問い合わせ</h3>
+<div class="row text-break justify-content-center">
+<div class="col-12 col-md-6 col-lg-4">
+<div class="dlb_contents_info-item px-3 py-4 py-md-4 bg-white text-center rounded">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon01.svg" alt="機体" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2"><a href="/contact/form01.html">機体について</a></h4>
+<p class="mb-0">航空機販売、整備などについては<span class="d-inline-block">こちらからお問い合わせください</span></p>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4 mt-3 mt-md-0">
+<div class="h-100 dlb_contents_info-item px-3 py-4 py-md-4 bg-white text-center rounded">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon04.svg" alt="航空機部品販売" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2"><a href="/contact/form02.html">航空機部品販売について</a></h4>
+<p class="mb-0">販売中の部品やオンラインショップについてはこちらからお問い合わせください</p>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4 mt-3 mt-lg-0">
+<div class="h-100 dlb_contents_info-item px-3 py-4 py-md-4 bg-white text-center rounded">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon02.svg" alt="フライトスクール" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2"><a href="/contact/form03.html">フライトスクールについて</a></h4>
+<p class="mb-0">操縦訓練については<span class="d-inline-block">こちらからお問い合わせください</span></p>
+</div>
+</div>
+<!--
+
+<div class="col-12 col-md-6 col-lg-4 mt-3">
+<div class="h-100 dlb_contents_info-item px-3 py-4 py-md-4 bg-white h-100 text-center rounded">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon03.svg" alt="航空機関連器材販売" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2"><a href="/contact/form04.html">航空機関連器材販売について</a></h4>
+<p class="mb-0">整備器材、各種装備品の販売については<span class="d-inline-block">こちらからお問い合わせください</span></p>
+</div>
+</div>
+
+-->
+<div class="col-12 col-md-6 col-lg-4 mt-3">
+<div class="dlb_contents_info-item px-3 py-4 py-md-4 bg-white h-100 text-center rounded">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon05.svg" alt="保険" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2"><a href="/contact/form05.html">保険について</a></h4>
+<p class="mb-0">JGAS保険サービスについては<span class="d-inline-block">こちらからお問い合わせください</span></p>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4 mt-3">
+<div class="dlb_contents_info-item px-3 py-4 py-md-4 bg-white h-100 text-center rounded">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon09.svg" alt="その他のお問い合わせ" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2"><a href="/contact/form06.html">その他のお問い合わせ</a></h4>
+<p class="mb-0">その他のご不明点については<span class="d-inline-block">こちらからお問い合わせください</span></p>
+</div>
+</div>
+<div class="col-12 col-md-12 col-lg-4 mt-3">
+<div class="px-3 py-4 py-md-4 h-100 text-center">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon06.svg" alt="お電話" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2">お電話でのお問い合わせ</h4>
+<p class="h2 font-weight-bold mt-3 tel">03-5778-5285</p>
+<p class="fs14 mb-0">受付時間 9：00～18：00<br class="d-block d-xl-none" />（土日・祝日除く）</p>
+</div>
+</div>
+<!--
+
+<div class="col-12 col-md-6 col-lg-4 mt-3">
+<div class="px-3 py-4 py-md-4 border border-main h-100 text-center">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon07.svg" alt="資料ダウンロード" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2">資料ダウンロード</h4>
+<p class="mb-0">販売している機体やフライトスクール<br class="d-none d-xl-block" />に関する詳しい資料を<br />ダウンロードいただけます。</p>
+<div class="btn btn-white btn-block border border-main mt-3"><a href="/download.html">詳細ページへ</a></div>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4 mt-3">
+<div class="px-3 py-4 py-md-4 border border-main h-100 text-center">
+<div class="mb-3"><img src="/dcms_media/other/cv-icon08.svg" alt="よくある質問" width="68" height="68" /></div>
+<h4 class="h5 dlb_title-h4 mb-0 text-center text-main stretched-link mb-2">よくある質問</h4>
+<p class="mb-0">お客さまからよくお問い合わせいただく<br class="d-none d-xl-block" />ご質問事項については<br />こちらよりご確認いただけます。</p>
+<div class="btn btn-white btn-block border border-main mt-3"><a href="/faq.html">詳細ページへ</a></div>
+</div>
+</div>
+</div>
+</div>
+
+--></div>
+</div>
+</section>
+<!-- CVエリア end --> <!-- フッター -->
+<div id="footer-01" class="bs_footer-01 border-top">
+<div class="container my-0"><!-- ロゴ -->
+<div class="bs_footer-icon row py-3 align-items-center justify-content-between">
+<div class="col bs_footer-logo"><a href="#"><img src="/dcms_media/other/logo.svg" alt="JapanGeneralAviationService" width="110" height="60" /></a></div>
+<div class="col col-8 col-sm-5 col-md-7 col-lg-5 col-xl-5 text-main">〒107-0061<br />東京都港区北青山3-6-7　<span class="d-inline-block">青山パラシオタワー11階</span></div>
+</div>
+</div>
+<div class="bg-main">
+<div class="container my-0"><!-- リンク -->
+<div class="row row-cols-1 row-cols-md-3 row-cols-lg-4 py-3 py-md-5">
+<div class="col">
+<div>
+<div class="btn btn-link bs_text-link"><a href="/">HOME</a></div>
+</div>
+<div>
+<div class="btn btn-link bs_text-link"><a href="/strength.html">JGASの強み</a></div>
+</div>
+</div>
+<div class="col">
+<div class="btn btn-link bs_text-link"><a href="/business.html">事業内容</a></div>
+<ul class="list-unstyled mb-0 pl-2 d-none d-md-block">
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/aircraft-sales.html">航空機販売</a></div>
+</li>
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/mainte-repair.html">航空機整備／改修</a></div>
+</li>
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/flight-approval.html">運航承認の取得支援</a></div>
+</li>
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/parts.html">航空機部品販売事業</a></div>
+</li>
+<!--
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/entertainment.html">エンタメ事業</a></div>
+</li>
+-->
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/school.html">フライトスクール</a></div>
+</li>
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/insurance.html">JGAS保険サービス</a></div>
+</li>
+<!--
+
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/business/equipment-sales.html">航空機関連器材販売</a></div>
+</li>
+
+--></ul>
+</div>
+<div class="col"><!--
+<div>
+<div class="btn btn-link bs_text-link"><a href="/achievement.html">実績紹介</a></div>
+</div>
+-->
+<div>
+<div class="btn btn-link bs_text-link"><a href="/company.html">会社概要</a></div>
+</div>
+<ul class="list-unstyled mb-0 pl-2 d-none d-md-block">
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/company/profile.html">会社案内</a></div>
+</li>
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/company/csr.html">社会への貢献</a></div>
+</li>
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/company/safety.html">安全への取り組み</a></div>
+</li>
+<li>
+<div class="btn btn-link btn-sm bs_text-link"><a href="/company/group.html">グループ会社一覧</a></div>
+</li>
+</ul>
+</div>
+<div class="col mt-0 mt-md-3 mt-lg-0"><!--
+
+<div class="sp-ib">
+<div class="btn btn-link bs_text-link"><a href="/faq.html">よくあるご質問</a></div>
+</div>
+
+-->
+<div class="sp-ib">
+<div class="btn btn-link bs_text-link"><a href="/blog/">JGAS AVIATION BLOG</a></div>
+</div>
+<div class="sp-ib">
+<div class="btn btn-link bs_text-link"><a href="/news.html">お知らせ</a></div>
+</div>
+<div class="sp-ib">
+<div class="btn btn-link bs_text-link"><a href="/recruit.html">採用情報</a></div>
+</div>
+<!--
+
+<div class="sp-ib">
+<div class="btn btn-link bs_text-link"><a href="/download.html">資料ダウンロード</a></div>
+</div>
+
+-->
+<div class="sp-ib">
+<div class="btn btn-link bs_text-link"><a href="/contact.html">お問い合わせ</a></div>
+</div>
+</div>
+</div>
+<!-- フッター --></div>
+</div>
+<div class="bg-main text-inherit">
+<div class="container my-0 my-0 pb-5 pb-md-0"><footer class="row py-4">
+<div class="col-12 col-lg-5 text-center text-lg-left mb-3 mb-lg-0">
+<ul class="list-unstyled mb-0">
+<li class="d-inline-block text-white pr-3 border-right border-white"><a href="/privacy.html">プライバシーポリシー</a></li>
+<li class="d-inline-block text-white pl-2"><a href="/sitemap.html">サイトマップ</a></li>
+</ul>
+</div>
+<div class="col-12 col-lg-7 text-white text-center text-lg-right bs_copyright"><small>Copyright &copy; 2023 Japan General Aviation Service Co.,Ltd. All rights reserved.</small></div>
+</footer></div>
+</div>
+</div>
+<!-- scroll top -->
+<div class="share_top-link">
+<div class="container">
+<div class="top-link" style="display: none;">
+<div class="btn btn-accent-02"><a href="#">&nbsp;</a></div>
+</div>
+</div>
+</div>
+<!-- scroll top end -->
+</div>
+
+</body>
+</html>

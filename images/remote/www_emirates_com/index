@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" class="ek">
+
+	<head>
+		<title>Book Flights | Find Hotels and Car Rental | Emirates</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<link rel="stylesheet" type="text/css" href="/failover/css/akamai.css" />
+		<link rel="stylesheet" type="text/css" href="https://c.ekstatic.net/shared/fonts/iconography/iconography.css" />
+	</head>
+
+	<body>
+		<script>
+			dataLayer = [{ 'pageName': '/ Errors / WAF error page' }]
+		</script>
+
+		<!-- Google Tag Manager -->
+		<noscript><iframe id="ifmGTM" title="Google Tag Manager"
+		src="//www.googletagmanager.com/ns.html?id=GTM-NVKM49"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-NVKM49');</script>
+		<!-- End Google Tag Manager -->
+
+		<header>
+			<div class="akamai-error container-fluid navigation">
+				<div class="row black-stripe">
+					<div class="col-md-12">
+						<div class="container">
+							<div class="row">
+								<div class="col-md-12">
+									<div class="logo-emirates">
+										<img alt="Emirates Logo" src="https://c.ekstatic.net/ecl/logos/emirates/emirates-logo-badge.svg"/>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main class="main">
+			
+			<div class="akamai-error akamai-outage top-banner-bg pad-0 container-fluid">
+				<div class="hero-banner">
+					<div class="hero-banner__backdrop">
+						<div class="image--background">
+						</div>
+					</div>
+					<div class="hero-banner__content">
+						<div class="hero-banner__title hero-banner__title--error">
+							<div class="hero-banner__hero-line">We’re Sorry <span class="hero-banner__error--icon">I</span></div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="akamai-error pad-0 container">
+				<div class="outage-message">
+					<p>The page you’re trying to access is restricted.</p>
+					<p>Reference number: 18.52bd2817.1787907244.d9b2264. </p>
+					<p>Please go to <a href="https://www.emirates.com">emirates.com</a> if you’d like to search, book or manage flights. </p>
+				</div>
+			</div>
+
+			<div class="akamai-error pad-0 container">
+				<div class="ancillary-products">
+					<div class="ancillary-products__container">
+						<ul class="ancillary-products__list" data-auto="ancillary-products">
+							<li class="ancillary-products__item ancillary-products__item--4">
+								<a href="https://fly2.emirates.com/CAB/IBE.aspx?j=f" target="_self" class="link ancillary-product ancillary-product--vertical call-to-action">
+									<bdi class="ancillary-product__icon pictogram-wrapper" aria-hidden="true"><span class="icon icon-outbound"></span></bdi>
+									<span class="link--fake link--default ancillary-product__caption"><span class="link__text">Search for flights</span></span>
+								</a>
+							</li>
+							<li class="ancillary-products__item ancillary-products__item--4">
+								<a href="https://fly2.emirates.com/CAB/MYB.aspx?j=f" target="_self" class="link ancillary-product ancillary-product--vertical call-to-action">
+									<bdi class="ancillary-product__icon pictogram-wrapper" aria-hidden="true"><i class="icon icon-mytrips"></i></bdi>
+									<span class="link--fake link--default ancillary-product__caption"><span class="link__text">Manage your booking</span></span>
+								</a>
+							</li>
+							<li class="ancillary-products__item ancillary-products__item--4">
+								<a href="https://mobile.emirates.com/english/help/offices/local_emirates_offices.xhtml" target="_self" class="link ancillary-product ancillary-product--vertical call-to-action">
+									<bdi class="ancillary-product__icon pictogram-wrapper" aria-hidden="true"><i class="icon icon-contact"></i></bdi>
+									<span class="link--fake link--default ancillary-product__caption"><span class="link__text">Contact us</span></span>
+								</a>
+							</li>
+							<li class="ancillary-products__item ancillary-products__item--4">
+								<a href="https://twitter.com/Emirates" target="_blank" class="link ancillary-product ancillary-product--vertical ancillary-product--external call-to-action">
+									<bdi class="ancillary-product__icon pictogram-wrapper" aria-hidden="true"><i class="icon icon-twitter"></i></bdi>
+									<span class="link--fake link--default ancillary-product__caption"><span class="link__text">Twitter</span></span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</main>
+		
+		<footer>
+			<div class="container-fluid akamai-error">
+				<div class="row">
+					<div class="col-md-12">
+						<div class="container">
+							<div class="row">
+								<div class="col-xs-12 botfix">
+									<div class="footer-disclaimer">
+										<p id="copyright" class="copyright-text">© $YEAR$ The Emirates Group. All rights reserved.</p>
+									</div>
+									<div class="logo-emirates-footer">
+										<img alt="Emirates Logo" src="https://c.ekstatic.net/ecl/logos/emirates/emirates-logo-badge.svg"/>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script type="text/javascript">
+			var copyrightContent = document.getElementById("copyright");
+			if (typeof copyrightContent !== 'undefined')
+				copyrightContent.innerHTML = copyrightContent.innerHTML.replace("$YEAR$", new Date().getFullYear());
+		</script>
+
+	</body>
+
+</html>

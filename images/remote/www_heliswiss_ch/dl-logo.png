@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html prefix="og: https://ogp.me/ns#" lang="de" dir="ltr">
+<head><script>var gdprConfigurationOptions = { complianceType: 'opt-in',
+																			  cookieConsentLifetime: 180,
+																			  cookieConsentSamesitePolicy: '',
+																			  cookieConsentSecure: 1,
+																			  cookieJoomlaSettings: 0,
+																			  cookieConsentDomain: '',
+																			  cookieConsentPath: '/',
+																			  disableFirstReload: 0,
+																	  		  blockJoomlaSessionCookie: 0,
+																			  blockExternalCookiesDomains: 0,
+																			  externalAdvancedBlockingModeCustomAttribute: 'id',
+																			  allowedCookies: '',
+																			  blockCookieDefine: 1,
+																			  autoAcceptOnNextPage: 0,
+																			  revokable: 1,
+																			  lawByCountry: 1,
+																			  checkboxLawByCountry: 1,
+																			  blockPrivacyPolicy: 0,
+																			  cacheGeolocationCountry: 1,
+																			  countryAcceptReloadTimeout: 1000,
+																			  usaCCPARegions: null,
+																			  countryEnableReload: 1,
+																			  customHasLawCountries: [""],
+																			  dismissOnScroll: 0,
+																			  dismissOnTimeout: 0,
+																			  containerSelector: 'body',
+																			  hideOnMobileDevices: 0,
+																			  autoFloatingOnMobile: 0,
+																			  autoFloatingOnMobileThreshold: 1024,
+																			  autoRedirectOnDecline: 0,
+																			  autoRedirectOnDeclineLink: '',
+																			  showReloadMsg: 0,
+																			  showReloadMsgText: 'Anwendung der Einstellungen und Neuladen der Seite...',
+																			  showConsentID: 0,
+																			  defaultClosedToolbar: 0,
+																			  toolbarLayout: 'basic',
+																			  toolbarTheme: 'block',
+																			  toolbarButtonsTheme: 'decline_first',
+																			  revocableToolbarTheme: 'advanced',
+																			  toolbarPosition: 'bottom-left',
+																			  toolbarCenterTheme: 'compact',
+																			  revokePosition: 'revoke-top',
+																			  toolbarPositionmentType: 1,
+																			  positionCenterSimpleBackdrop: 0,
+																			  positionCenterBlurEffect: 0,
+																			  positionCenterBlurEffectAlwaysFirstVisit: 0,
+																			  preventPageScrolling: 0,
+																			  popupEffect: 'fade',
+																			  popupBackground: '#122f4e',
+																			  popupText: '#ffffff',
+																			  popupLink: '#ffffff',
+																			  buttonBackground: '#ffffff',
+																			  buttonBorder: '#ffffff',
+																			  buttonText: '#122f4e',
+																			  highlightOpacity: '100',
+																			  highlightBackground: '#223d58',
+																			  highlightBorder: '#ffffff',
+																			  highlightText: '#ffffff',
+																			  highlightDismissBackground: '#223d58',
+																		  	  highlightDismissBorder: '#ffffff',
+																		 	  highlightDismissText: '#ffffff',
+																			  autocenterRevokableButton: 0,
+																			  hideRevokableButton: 0,
+																			  hideRevokableButtonOnscroll: 1,
+																			  customRevokableButton: 0,
+																			  customRevokableButtonAction: 0,
+																			  headerText: 'Diese Webseite verwendet Cookies!',
+																			  messageText: 'Diese Website verwendet Cookies, um Ihnen das beste Erlebnis auf unserer Website zu bieten.',
+																			  denyMessageEnabled: 1, 
+																			  denyMessage: 'Sie haben die Verwendung von Cookies abgelehnt. Um die bestmögliche Nutzung dieser Website zu gewährleisten, stimmen Sie bitte der Verwendung von Cookies zu.',
+																			  placeholderBlockedResources: 1, 
+																			  placeholderBlockedResourcesAction: 'acceptall',
+																	  		  placeholderBlockedResourcesText: 'Sie müssen Cookies akzeptieren und die Seite neu laden, um diesen Inhalt zu sehen',
+																			  placeholderIndividualBlockedResourcesText: 'Sie müssen die nicht-notwendigen Cookies akzeptieren und die Seite neu laden, um diesen Inhalt zu sehen',
+																			  placeholderIndividualBlockedResourcesAction: 1,
+																			  placeholderOnpageUnlock: 1,
+																			  scriptsOnpageUnlock: 1,
+																			  autoDetectYoutubePoster: 0,
+																			  autoDetectYoutubePosterApikey: 'AIzaSyBDgprK5bGd3VfVmXu0Js0ftdiLDCzrkAs',
+																			  dismissText: 'Ignorieren',
+																			  allowText: 'Auswahl speichern',
+																			  denyText: 'Ablehnen',
+																			  cookiePolicyLinkText: '',
+																			  cookiePolicyLink: 'javascript:void(0)',
+																			  cookiePolicyRevocableTabText: 'Cookie-Einstellungen',
+																			  cookiePolicyRevocableTabIcon: 'text',
+																			  cookiePolicyRevocableTabIconCustom: '',
+																			  privacyPolicyLinkText: 'Datenschutzerklärung',
+																			  privacyPolicyLink: 'datenschutz',
+																			  googleCMPTemplate: 0,
+																			  enableGdprBulkConsent: 0,
+																			  displayBulkConsentDomains: 0,
+																			  bulkConsentDomains: [""],
+																			  enableCustomScriptExecGeneric: 0,
+																			  customScriptExecGeneric: '',
+																			  categoriesCheckboxTemplate: 'cc-checkboxes-switchers',
+																			  toggleCookieSettings: 0,
+																			  toggleCookieSettingsLinkedView: 0,
+																			  toggleCookieSettingsButtonsArea: 0,
+ 																			  toggleCookieSettingsLinkedViewSefLink: '/de/component/gdpr/',
+																	  		  toggleCookieSettingsText: '<span class="cc-cookie-settings-toggle" role="button" tabindex="0">Einstellungen <span class="cc-cookie-settings-toggler">&#x25EE</span></span>',
+																			  toggleCookieSettingsButtonBackground: '#333333',
+																			  toggleCookieSettingsButtonBorder: '#ffffff',
+																			  toggleCookieSettingsButtonText: '#ffffff',
+																			  showLinks: 1,
+																			  blankLinks: '_self',
+																			  autoOpenPrivacyPolicy: 0,
+																			  openAlwaysDeclined: 0,
+																			  cookieSettingsLabel: 'Cookie-Einstellungen:',
+															  				  cookieSettingsDesc: 'Wählen Sie, welche Art von Cookies Sie deaktivieren möchten, indem Sie auf die Kontrollkästchen klicken. Klicken Sie auf den Namen einer Kategorie, um weitere Informationen über die verwendeten Cookies zu erhalten.',
+																			  cookieCategory1Enable: 1,
+																			  cookieCategory1Name: 'Notwendig',
+																			  cookieCategory1Locked: 1,
+																			  cookieCategory2Enable: 1,
+																			  cookieCategory2Name: 'Einstellungen',
+																			  cookieCategory2Locked: 0,
+																			  cookieCategory3Enable: 1,
+																			  cookieCategory3Name: 'Statistiken',
+																			  cookieCategory3Locked: 0,
+																			  cookieCategory4Enable: 0,
+																			  cookieCategory4Name: 'Marketing',
+																			  cookieCategory4Locked: 0,
+																			  cookieCategoriesDescriptions: {},
+																			  alwaysReloadAfterCategoriesChange: 0,
+																			  preserveLockedCategories: 1,
+																			  declineButtonBehavior: 'soft',
+																			  honorGpc: 0,
+																			  blockCheckedCategoriesByDefault: 0,
+																			  reloadOnfirstDeclineall: 0,
+																			  trackExistingCheckboxSelectors: '',
+															  		  		  trackExistingCheckboxConsentLogsFormfields: 'name,email,subject,message',
+																			  allowallShowbutton: 1,
+																			  allowallText: 'Alle Cookies zulassen',
+																			  allowallButtonBackground: '#ffffff',
+																			  allowallButtonBorder: '#ffffff',
+																			  allowallButtonText: '#122f4e',
+																			  allowallButtonTimingAjax: 'fast',
+																			  includeAcceptButton: 0,
+																			  includeDenyButton: 0,
+																			  trackConsentDate: 0,
+																			  execCustomScriptsOnce: 1,
+																			  optoutIndividualResources: 1,
+																			  blockIndividualResourcesServerside: 0,
+																			  disableSwitchersOptoutCategory: 0,
+																			  autoAcceptCategories: 0,
+																			  allowallIndividualResources: 1,
+																			  blockLocalStorage: 0,
+																			  blockSessionStorage: 0,
+																			  externalAdvancedBlockingModeTags: 'iframe,script,img,source,div',
+																			  enableCustomScriptExecCategory1: 0,
+																			  customScriptExecCategory1: '',
+																			  enableCustomScriptExecCategory2: 0,
+																			  customScriptExecCategory2: '',
+																			  enableCustomScriptExecCategory3: 0,
+																			  customScriptExecCategory3: '',
+																			  enableCustomScriptExecCategory4: 0,
+																			  customScriptExecCategory4: '',
+																			  enableCustomDeclineScriptExecCategory1: 0,
+																			  customScriptDeclineExecCategory1: '',
+																			  enableCustomDeclineScriptExecCategory2: 0,
+																			  customScriptDeclineExecCategory2: '',
+																			  enableCustomDeclineScriptExecCategory3: 0,
+																			  customScriptDeclineExecCategory3: '',
+																			  enableCustomDeclineScriptExecCategory4: 0,
+																			  customScriptDeclineExecCategory4: '',
+																			  enableCMPPreferences: 0,
+																			  enableGTMEventsPreferences: 0,
+																			  enableCMPStatistics: 0,
+																			  enableGTMEventsStatistics: 0,
+																			  enableCMPAds: 1,
+																			  enableUETAds: 0,
+																			  enableGTMEventsAds: 0,
+																			  enableClarityAnalytics: 0,
+                                                                              enableClarityAds: 0,
+																			  fancyboxAlwaysBody: 0,
+																			  debugMode: 0
+																		};</script>
+    <meta charset="utf-8">
+	<meta name="author" content="Max Mustermann">
+	<meta name="HandheldFriendly" content="true">
+	<meta name="apple-mobile-web-app-capable" content="YES">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-TileImage" content="images/favicon/ms-icon-144x144.png">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:url" content="https://www.heliswiss.ch/de/error-404">
+	<meta name="twitter:title" content="404">
+	<meta name="twitter:description" content="Swiss Helicopter ist mit 40 modernen Helikoptern an 15 Standorten in der gesamten Schweiz und im Fürstentum Liechtenstein vertreten und ist täglich für Erlebnis">
+	<meta name="description" content="Swiss Helicopter ist mit 40 modernen Helikoptern an 15 Standorten in der gesamten Schweiz und im Fürstentum Liechtenstein vertreten und ist täglich für Erlebnis">
+	<title>404</title>
+	<link href="/images/favicon/apple-icon-57x57.png" rel="apple-touch-icon" sizes="57x57">
+	<link href="/images/favicon/apple-icon-60x60.png" rel="apple-touch-icon" sizes="60x60">
+	<link href="/images/favicon/apple-icon-72x72.png" rel="apple-touch-icon" sizes="72x72">
+	<link href="/images/favicon/apple-icon-76x76.png" rel="apple-touch-icon" sizes="76x76">
+	<link href="/images/favicon/apple-icon-114x114.png" rel="apple-touch-icon" sizes="114x114">
+	<link href="/images/favicon/apple-icon-120x120.png" rel="apple-touch-icon" sizes="120x120">
+	<link href="/images/favicon/apple-icon-144x144.png" rel="apple-touch-icon" sizes="144x144">
+	<link href="/images/favicon/apple-icon-152x152.png" rel="apple-touch-icon" sizes="152x152">
+	<link href="/images/favicon/apple-icon-180x180.png" rel="apple-touch-icon" sizes="180x180">
+	<link href="/images/favicon/android-icon-192x192.png" rel="icon" sizes="192x192" type="image/png">
+	<link href="/images/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+	<link href="/images/favicon/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png">
+	<link href="/images/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+	<link href="/images/favicon/manifest.json" rel="manifest">
+	<link href="https://www.heliswiss.ch/de/suche?format=opensearch" rel="search" title="OpenSearch Swiss Helicopter" type="application/opensearchdescription+xml">
+
+	<style>
+        @font-face {
+            font-family: 'TT Norms Pro';
+            src: url('https://www.heliswiss.ch/media/templates/site/swisshelicopter/fonts/TT_Norms_Pro_Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'TT Norms Pro';
+            src: url('https://www.heliswiss.ch/media/templates/site/swisshelicopter/fonts/TT_Norms_Pro_Bold.woff2') format('woff2');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+	</style>
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www./gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-PT43JZ2');</script>
+	<!-- End Google Tag Manager -->
+    <link href="/media/templates/site/swisshelicopter/css/global/colors_standard.css?14a4f3" rel="stylesheet">
+	<link href="/media/mod_popup_login/css/template.css?14a4f3" rel="stylesheet">
+	<link href="/media/system/css/joomla-fontawesome.min.css?14a4f3" rel="lazy-stylesheet"><noscript><link href="/media/system/css/joomla-fontawesome.min.css?14a4f3" rel="stylesheet"></noscript>
+	<link href="/media/templates/site/swisshelicopter/css/template.css?14a4f3" rel="stylesheet">
+	<link href="/media/mod_languages/css/template.min.css?14a4f3" rel="stylesheet">
+	<link href="/media/vendor/chosen/css/chosen.css?1.8.7" rel="stylesheet">
+	<link href="/media/templates/site/swisshelicopter/css/vendor/joomla-custom-elements/joomla-alert.css?0.4.1" rel="stylesheet">
+	<link href="/plugins/system/gdpr/assets/css/cookieconsent.min.css?14a4f3" rel="stylesheet">
+	<link href="/plugins/system/gdpr/assets/css/jquery.fancybox.min.css?14a4f3" rel="stylesheet">
+	<link href="/media/templates/site/swisshelicopter/css/user.css?14a4f3" rel="stylesheet">
+	<link href="/media/plg_system_jcepro/site/css/content.min.css?86aa0286b6232c4a5b58f892ce080277" rel="stylesheet">
+	<link href="/plugins/system/aikon_super_preloader/assets/css/styles.css" rel="stylesheet">
+	<link href="/media/com_phocamaps/css/phocamaps.css" rel="stylesheet">
+	<link href="/media/plg_content_phocamaps/css/default.css" rel="stylesheet">
+	<link href="https://www.heliswiss.ch/components/com_jshopping/css/artd.css?14a4f3" rel="stylesheet">
+	<style>:root {
+		--hue: 214;
+		--template-bg-light: #f0f4fb;
+		--template-text-dark: #495057;
+		--template-text-light: #ffffff;
+		--template-link-color: var(--link-color);
+		--template-special-color: #001B4C;
+		
+	}</style>
+	<style>div.cc-window.cc-floating{max-width:32em}@media(max-width: 639px){div.cc-window.cc-floating:not(.cc-center){max-width: none}}div.cc-window, span.cc-cookie-settings-toggler, span.cc-cookie-domains-toggler{font-size:16px}div.cc-revoke{font-size:16px}div.cc-settings-label,span.cc-cookie-settings-toggle{font-size:14px}div.cc-window.cc-banner{padding:1em 1.8em}div.cc-window.cc-floating{padding:2em 1.8em}input.cc-cookie-checkbox+span:before, input.cc-cookie-checkbox+span:after{border-radius:1px}div.cc-center,div.cc-floating,div.cc-checkbox-container,div.gdpr-fancybox-container div.fancybox-content,ul.cc-cookie-category-list li,fieldset.cc-service-list-title legend{border-radius:0px}div.cc-window a.cc-btn,span.cc-cookie-settings-toggle{border-radius:0px}</style>
+	<style>a.cc-btn.cc-dismiss{display:none}</style>
+	<style>fieldset.cc-cookie-list-title .gdpr_cookie_switcher label.gdpr_onoffswitch-label{height: 18px;border-radius:10px}fieldset.cc-cookie-list-title .gdpr_cookie_switcher span.gdpr_onoffswitch-switch{width: 14px;height: 14px;border-radius:10px}div.gdpr-component-view div.cc-checkboxes-container span.cc-checkboxes-placeholder,div.gdpr-component-view div.cc-checkboxes-container input.cc-cookie-checkbox+span::before{border-radius:10px;height:14px;width:14px;bottom:2px}div.gdpr-component-view div.cc-checkboxes-container input.cc-cookie-checkbox+span{height:18px}div.gdpr-component-view div.cc-checkboxes-container input.cc-cookie-checkbox+span::before{left:3px}div.gdpr-component-view div.cc-checkboxes-container input.cc-cookie-checkbox:checked+span::before{transform:translateX(22px)}</style>
+	<style>div.cc-checkboxes-container{margin-top:15px}div.cc-checkbox-container > span{position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background-color:#ccc;transition:.4s;border-radius:1px}div.cc-checkbox-container{margin-right:4px;margin-bottom:6px}div.cc-checkbox-container > span::before{position:absolute;content:"";height:19px;width:19px;left:4px;bottom:3px;background-color:#fff!important;transition:all .4s!important;border-color:#FFF!important;border:none;border-radius:2px}div.cc-checkbox-container > span::after{display:none}div.cc-checkbox-container input + span{position:relative;display:inline-block;width:55px;height:25px}div.cc-checkbox-container input:checked + span{background-color:#19a319}div.cc-checkbox-container input:focus + span{box-shadow:0 0 1px #2196F3}div.cc-checkbox-container input:checked + span::before{transform:translateX(28px)}div.cc-checkboxes-container input:disabled + span{background-color:#f01f1f;opacity:.8;cursor:auto}div.cc-checkboxes-container div.cc-checkbox-container a{border:none;margin-right:8px}a.cc-link label{font-weight:600;margin:0 0 0 2px}input.cc-cookie-checkbox{display:none}div.cc-settings-label{display:flex;align-items:center}div.cc-checkbox-container > span{border-radius:15px}div.cc-checkbox-container > span::before{border-radius:50%}</style>
+	<style>@media (max-width: 979px){
+    body{
+        display: grid;
+        height: auto;
+    }
+    .cc-window.cc-banner, .cc-window.cc-left, .cc-window.cc-right {
+        left: 0;
+        right: 0;
+    }
+    .cc-window.cc-bottom {
+        bottom: 0;
+    }
+    div.cc-window.cc-floating:not(.cc-center) {
+        max-width: none;
+    }
+    div.cc-window{
+        position: sticky;
+        order: 999;
+        z-index: 99999998;
+    }
+}</style>
+	<style>div#apreloader{background:#f7f7f7;}#apreloader-text{color:#4a4444;}
+					.cube,
+					.double-bounce1, .double-bounce2,
+					.sticks > div,
+					.cube1, .cube2,
+					.round,
+					.dot1, .dot2,
+					.straightdots > div,
+					.container1 > div, .container2 > div, .container3 > div,
+					.movingBallLineG, .movingBallG,
+					.windows8 .wBall .wInnerBall {
+						background-color: #4a4444;
+					} #apreloader-content-wrap span#apreloader-text{ font-size: 14px;}</style>
+
+    <script type="application/json" class="joomla-script-options new">{"joomla.jtext":{"JSHOWPASSWORD":"Passwort anzeigen","JHIDEPASSWORD":"Passwort ausblenden","MOD_FINDER_SEARCH_VALUE":"Suche &hellip;","ERROR":"Fehler","MESSAGE":"Nachricht","NOTICE":"Hinweis","WARNING":"Warnung","SUCCESS":"Erfolg","JCLOSE":"Schließen","JOK":"OK","JOPEN":"Öffnen"},"system.paths":{"root":"","rootFull":"https:\/\/www.heliswiss.ch\/","base":"","baseFull":"https:\/\/www.heliswiss.ch\/"},"csrf.token":"e3272baabe73c53239cf453b625c9a33","system.keepalive":{"interval":3600000,"uri":"\/de\/component\/ajax\/?format=json"}}</script>
+	<script src="/media/system/js/core.min.js?a3d8f8"></script>
+	<script src="/media/templates/site/swisshelicopter/js/template.js?14a4f3" defer></script>
+	<script src="/media/system/js/keepalive.min.js?08e025" type="module"></script>
+	<script src="/media/system/js/fields/passwordview.min.js?61f142" defer></script>
+	<script src="/media/vendor/bootstrap/js/modal.min.js?5.3.8" type="module"></script>
+	<script src="/media/vendor/jquery/js/jquery.min.js?3.7.1"></script>
+	<script src="/media/templates/site/swisshelicopter/js/scripts.js?14a4f3"></script>
+	<script src="/media/templates/site/swisshelicopter/js/vendor/chosen/chosen.jquery.min.js?1.8.7"></script>
+	<script src="/media/legacy/js/joomla-chosen.min.js?14a4f3"></script>
+	<script src="/media/com_finder/js/finder.min.js?755761" type="module"></script>
+	<script src="/media/system/js/messages.min.js?9a4811" type="module"></script>
+	<script src="/plugins/system/gdpr/assets/js/jquery.fancybox.min.js?14a4f3" defer></script>
+	<script src="/plugins/system/gdpr/assets/js/cookieconsent.min.js?14a4f3" defer></script>
+	<script src="/plugins/system/gdpr/assets/js/init.js?14a4f3" defer></script>
+	<script src="/plugins/system/aikon_super_preloader/assets/js/preloader.scripts.js"></script>
+	<script src="/media/com_phocamaps/js/base64.js"></script>
+	<script>
+			function countChar(textarea, max, suffix) {
+                var len = textarea.value.length;
+                if (len >= max) {
+                    textarea.value = textarea.value.substring(0, max);
+                    len = max;
+                }
+                jQuery('#charNum' + suffix).text(len + '/' + max);
+            };
+			jQuery(document).ready(function () {
+				jQuery('.menu li.deeper > .separator').click(function () {
+					if (window.matchMedia('(min-width: 1001px)').matches) {
+						if (!jQuery(this).parent('li').hasClass('active')) {
+						jQuery('.menu li.deeper').removeClass('active');
+						}
+					}
+					
+					jQuery(this).parent('li').toggleClass('active');
+				});
+				
+				jQuery('.default-open + ul > li').addClass('active');
+				
+				jQuery('#menu-icon').click(function() {
+					jQuery(this).parents('#menu-wrap').toggleClass('menu-active');
+					jQuery(this).parents('#header').toggleClass('menu-active');
+			//		jQuery('.menu-active .deeper > .separator').click(function() {
+			//			jQuery(this).parent('li').toggleClass('active');
+			//		});
+				});
+
+				jQuery('video').click(function() {
+				  //console.log(this); 
+				  if (this.paused) {
+				    this.play();
+				  } else {
+				    this.pause();
+				  }
+				});
+			});
+			document.addEventListener('touchstart', function(){}, true);
+			</script>
+	<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https:\/\/www.heliswiss.ch\/de\/","name":"Startseite"}},{"@type":"ListItem","position":2,"item":{"@id":"https:\/\/www.heliswiss.ch\/de\/error-404","name":"error 404"}}]}</script>
+	<script>
+		jQuery(document).ready(function (){
+			jQuery('.advancedSelect').jchosen({"disable_search_threshold":10,"search_contains":true,"allow_single_deselect":true,"placeholder_text_multiple":"Werte eingeben oder ausw\u00e4hlen","placeholder_text_single":"Wert ausw\u00e4hlen","no_results_text":"Keine passenden Ergebnisse gefunden."});
+		});
+	</script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.heliswiss.ch/#/schema/Organization/base","name":"Swiss Helicopter","url":"https://www.heliswiss.ch/"},{"@type":"WebSite","@id":"https://www.heliswiss.ch/#/schema/WebSite/base","url":"https://www.heliswiss.ch/","name":"Swiss Helicopter","publisher":{"@id":"https://www.heliswiss.ch/#/schema/Organization/base"},"potentialAction":{"@type":"SearchAction","target":"https://www.heliswiss.ch/de/suche?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://www.heliswiss.ch/#/schema/WebPage/base","url":"https://www.heliswiss.ch/de/error-404","name":"404","description":"Swiss Helicopter ist mit 40 modernen Helikoptern an 15 Standorten in der gesamten Schweiz und im Fürstentum Liechtenstein vertreten und ist täglich für Erlebnis","isPartOf":{"@id":"https://www.heliswiss.ch/#/schema/WebSite/base"},"about":{"@id":"https://www.heliswiss.ch/#/schema/Organization/base"},"inLanguage":"de-DE"},{"@type":"Article","@id":"https://swisshelicopter.ch/#/schema/com_content/article/516","name":"404","headline":"404","inLanguage":"de-DE","isPartOf":{"@id":"https://swisshelicopter.ch/#/schema/WebPage/base"}}]}</script>
+	<script>var gdprConfigurationOptions = { complianceType: 'opt-in',
+																			  cookieConsentLifetime: 180,
+																			  cookieConsentSamesitePolicy: '',
+																			  cookieConsentSecure: 1,
+																			  cookieJoomlaSettings: 0,
+																			  cookieConsentDomain: '',
+																			  cookieConsentPath: '/',
+																			  disableFirstReload: 0,
+																	  		  blockJoomlaSessionCookie: 0,
+																			  blockExternalCookiesDomains: 0,
+																			  externalAdvancedBlockingModeCustomAttribute: 'id',
+																			  allowedCookies: '',
+																			  blockCookieDefine: 1,
+																			  autoAcceptOnNextPage: 0,
+																			  revokable: 1,
+																			  lawByCountry: 1,
+																			  checkboxLawByCountry: 1,
+																			  blockPrivacyPolicy: 0,
+																			  cacheGeolocationCountry: 1,
+																			  countryAcceptReloadTimeout: 1000,
+																			  usaCCPARegions: null,
+																			  countryEnableReload: 1,
+																			  customHasLawCountries: [""],
+																			  dismissOnScroll: 0,
+																			  dismissOnTimeout: 0,
+																			  containerSelector: 'body',
+																			  hideOnMobileDevices: 0,
+																			  autoFloatingOnMobile: 0,
+																			  autoFloatingOnMobileThreshold: 1024,
+																			  autoRedirectOnDecline: 0,
+																			  autoRedirectOnDeclineLink: '',
+																			  showReloadMsg: 0,
+																			  showReloadMsgText: 'Anwendung der Einstellungen und Neuladen der Seite...',
+																			  showConsentID: 0,
+																			  defaultClosedToolbar: 0,
+																			  toolbarLayout: 'basic',
+																			  toolbarTheme: 'block',
+																			  toolbarButtonsTheme: 'decline_first',
+																			  revocableToolbarTheme: 'advanced',
+																			  toolbarPosition: 'bottom-left',
+																			  toolbarCenterTheme: 'compact',
+																			  revokePosition: 'revoke-top',
+																			  toolbarPositionmentType: 1,
+																			  positionCenterSimpleBackdrop: 0,
+																			  positionCenterBlurEffect: 0,
+																			  positionCenterBlurEffectAlwaysFirstVisit: 0,
+																			  preventPageScrolling: 0,
+																			  popupEffect: 'fade',
+																			  popupBackground: '#122f4e',
+																			  popupText: '#ffffff',
+																			  popupLink: '#ffffff',
+																			  buttonBackground: '#ffffff',
+																			  buttonBorder: '#ffffff',
+																			  buttonText: '#122f4e',
+																			  highlightOpacity: '100',
+																			  highlightBackground: '#223d58',
+																			  highlightBorder: '#ffffff',
+																			  highlightText: '#ffffff',
+																			  highlightDismissBackground: '#223d58',
+																		  	  highlightDismissBorder: '#ffffff',
+																		 	  highlightDismissText: '#ffffff',
+																			  autocenterRevokableButton: 0,
+																			  hideRevokableButton: 0,
+																			  hideRevokableButtonOnscroll: 1,
+																			  customRevokableButton: 0,
+																			  customRevokableButtonAction: 0,
+																			  headerText: 'Diese Webseite verwendet Cookies!',
+																			  messageText: 'Diese Website verwendet Cookies, um Ihnen das beste Erlebnis auf unserer Website zu bieten.',
+																			  denyMessageEnabled: 1, 
+																			  denyMessage: 'Sie haben die Verwendung von Cookies abgelehnt. Um die bestmögliche Nutzung dieser Website zu gewährleisten, stimmen Sie bitte der Verwendung von Cookies zu.',
+																			  placeholderBlockedResources: 1, 
+																			  placeholderBlockedResourcesAction: 'acceptall',
+																	  		  placeholderBlockedResourcesText: 'Sie müssen Cookies akzeptieren und die Seite neu laden, um diesen Inhalt zu sehen',
+																			  placeholderIndividualBlockedResourcesText: 'Sie müssen die nicht-notwendigen Cookies akzeptieren und die Seite neu laden, um diesen Inhalt zu sehen',
+																			  placeholderIndividualBlockedResourcesAction: 1,
+																			  placeholderOnpageUnlock: 1,
+																			  scriptsOnpageUnlock: 1,
+																			  autoDetectYoutubePoster: 0,
+																			  autoDetectYoutubePosterApikey: 'AIzaSyBDgprK5bGd3VfVmXu0Js0ftdiLDCzrkAs',
+																			  dismissText: 'Ignorieren',
+																			  allowText: 'Auswahl speichern',
+																			  denyText: 'Ablehnen',
+																			  cookiePolicyLinkText: '',
+																			  cookiePolicyLink: 'javascript:void(0)',
+																			  cookiePolicyRevocableTabText: 'Cookie-Einstellungen',
+																			  cookiePolicyRevocableTabIcon: 'text',
+																			  cookiePolicyRevocableTabIconCustom: '',
+																			  privacyPolicyLinkText: 'Datenschutzerklärung',
+																			  privacyPolicyLink: 'datenschutz',
+																			  googleCMPTemplate: 0,
+																			  enableGdprBulkConsent: 0,
+																			  displayBulkConsentDomains: 0,
+																			  bulkConsentDomains: [""],
+																			  enableCustomScriptExecGeneric: 0,
+																			  customScriptExecGeneric: '',
+																			  categoriesCheckboxTemplate: 'cc-checkboxes-switchers',
+																			  toggleCookieSettings: 0,
+																			  toggleCookieSettingsLinkedView: 0,
+																			  toggleCookieSettingsButtonsArea: 0,
+ 																			  toggleCookieSettingsLinkedViewSefLink: '/de/component/gdpr/',
+																	  		  toggleCookieSettingsText: '<span class="cc-cookie-settings-toggle" role="button" tabindex="0">Einstellungen <span class="cc-cookie-settings-toggler">&#x25EE</span></span>',
+																			  toggleCookieSettingsButtonBackground: '#333333',
+																			  toggleCookieSettingsButtonBorder: '#ffffff',
+																			  toggleCookieSettingsButtonText: '#ffffff',
+																			  showLinks: 1,
+																			  blankLinks: '_self',
+																			  autoOpenPrivacyPolicy: 0,
+																			  openAlwaysDeclined: 0,
+																			  cookieSettingsLabel: 'Cookie-Einstellungen:',
+															  				  cookieSettingsDesc: 'Wählen Sie, welche Art von Cookies Sie deaktivieren möchten, indem Sie auf die Kontrollkästchen klicken. Klicken Sie auf den Namen einer Kategorie, um weitere Informationen über die verwendeten Cookies zu erhalten.',
+																			  cookieCategory1Enable: 1,
+																			  cookieCategory1Name: 'Notwendig',
+																			  cookieCategory1Locked: 1,
+																			  cookieCategory2Enable: 1,
+																			  cookieCategory2Name: 'Einstellungen',
+																			  cookieCategory2Locked: 0,
+																			  cookieCategory3Enable: 1,
+																			  cookieCategory3Name: 'Statistiken',
+																			  cookieCategory3Locked: 0,
+																			  cookieCategory4Enable: 0,
+																			  cookieCategory4Name: 'Marketing',
+																			  cookieCategory4Locked: 0,
+																			  cookieCategoriesDescriptions: {},
+																			  alwaysReloadAfterCategoriesChange: 0,
+																			  preserveLockedCategories: 1,
+																			  declineButtonBehavior: 'soft',
+																			  honorGpc: 0,
+																			  blockCheckedCategoriesByDefault: 0,
+																			  reloadOnfirstDeclineall: 0,
+																			  trackExistingCheckboxSelectors: '',
+															  		  		  trackExistingCheckboxConsentLogsFormfields: 'name,email,subject,message',
+																			  allowallShowbutton: 1,
+																			  allowallText: 'Alle Cookies zulassen',
+																			  allowallButtonBackground: '#ffffff',
+																			  allowallButtonBorder: '#ffffff',
+																			  allowallButtonText: '#122f4e',
+																			  allowallButtonTimingAjax: 'fast',
+																			  includeAcceptButton: 0,
+																			  includeDenyButton: 0,
+																			  trackConsentDate: 0,
+																			  execCustomScriptsOnce: 1,
+																			  optoutIndividualResources: 1,
+																			  blockIndividualResourcesServerside: 0,
+																			  disableSwitchersOptoutCategory: 0,
+																			  autoAcceptCategories: 0,
+																			  allowallIndividualResources: 1,
+																			  blockLocalStorage: 0,
+																			  blockSessionStorage: 0,
+																			  externalAdvancedBlockingModeTags: 'iframe,script,img,source,div',
+																			  enableCustomScriptExecCategory1: 0,
+																			  customScriptExecCategory1: '',
+																			  enableCustomScriptExecCategory2: 0,
+																			  customScriptExecCategory2: '',
+																			  enableCustomScriptExecCategory3: 0,
+																			  customScriptExecCategory3: '',
+																			  enableCustomScriptExecCategory4: 0,
+																			  customScriptExecCategory4: '',
+																			  enableCustomDeclineScriptExecCategory1: 0,
+																			  customScriptDeclineExecCategory1: '',
+																			  enableCustomDeclineScriptExecCategory2: 0,
+																			  customScriptDeclineExecCategory2: '',
+																			  enableCustomDeclineScriptExecCategory3: 0,
+																			  customScriptDeclineExecCategory3: '',
+																			  enableCustomDeclineScriptExecCategory4: 0,
+																			  customScriptDeclineExecCategory4: '',
+																			  enableCMPPreferences: 0,
+																			  enableGTMEventsPreferences: 0,
+																			  enableCMPStatistics: 0,
+																			  enableGTMEventsStatistics: 0,
+																			  enableCMPAds: 1,
+																			  enableUETAds: 0,
+																			  enableGTMEventsAds: 0,
+																			  enableClarityAnalytics: 0,
+                                                                              enableClarityAds: 0,
+																			  fancyboxAlwaysBody: 0,
+																			  debugMode: 0
+																		};var gdpr_ajax_livesite='https://www.heliswiss.ch/';var gdpr_enable_log_cookie_consent=1;</script>
+	<script>var gdprUseCookieCategories=1;var gdpr_ajaxendpoint_cookie_category_desc='https://www.heliswiss.ch/index.php?option=com_gdpr&task=user.getCookieCategoryDescription&format=raw&lang=de';</script>
+	<script>var gdprCookieCategoryDisabled2=1;</script>
+	<script>var gdprCookieCategoryDisabled3=1;</script>
+	<script>var gdprCookieCategoryDisabled4=1;</script>
+	<script>var gdprJSessCook='8893dbb759e75eaf8fd6b253a1e80980';var gdprJSessVal='ij48jnd7bjldd5jrubl2g7jte96lh2ns';var gdprJAdminSessCook='35d44d9ef98cbcd1a57a57204d736720';var gdprPropagateCategoriesSession=2;var gdprAlwaysPropagateCategoriesSession=1;var gdprAlwaysCheckCategoriesSession=0;</script>
+	<script>var gdprFancyboxWidth=700;var gdprFancyboxHeight=800;var gdprCloseText='Schließen';</script>
+	<link href="https://www.heliswiss.ch/de/error-404" rel="canonical">
+	<meta property="og:title" content="404"/>
+	<meta property="og:type" content="article"/>
+	<meta property="og:url" content="https://www.heliswiss.ch/de/error-404"/>
+	<meta property="og:site_name" content="Swiss Helicopter"/>
+	<meta property="og:description" content="Swiss Helicopter ist mit 40 modernen Helikoptern an 15 Standorten in der gesamten Schweiz und im F&uuml;rstentum Liechtenstein vertreten und ist t&auml;glich f&uuml;r Erlebnis"/>
+
+</head>
+
+<body class="site com_content wrapper-static view-article no-layout no-task itemid-743 default">
+
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe
+					  height="0" width="0" style="display:none;visibility:hidden" data-original-src="https://www.googletagmanager.com/ns.html?id=GTM-PT43JZ2" data-source="gdprlock"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+	<script type="text/javascript">
+		window.dataLayer = window.dataLayer || [];
+		window.dataLayer.push({});
+	</script>
+
+	<div id="wrap-all" class="clear">
+				<div id="header">
+			<div id="menu-wrap">
+				<div class="container">
+					<div class="menu-right">
+						<h3 id="menu-icon"><span>Menu</span></h3>
+						<div id="menu">
+							<ul class="mod-menu mod-list nav menu">
+<li class="nav-item item-230"><a href="/de/aktuelles" >Aktuelles</a></li><li class="nav-item item-130 divider deeper parent"><span class="mod-menu__separator separator">Dienstleistungen</span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-133 divider deeper parent"><span class="mod-menu__separator separator toggle"><img src="/images/icons/Rot/passagierflug_nav.svg" alt="Passagierflüge"><span class="image-title">Passagierflüge</span></span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-136"><a href="/de/dienstleistungen/passagierfluege/rundfluege" >Rundflüge</a></li><li class="nav-item item-137"><a href="/de/dienstleistungen/passagierfluege/selber-helikopter-fliegen" >Selber Helikopter fliegen</a></li><li class="nav-item item-138"><a href="/de/dienstleistungen/passagierfluege/heliski" >Heliski</a></li><li class="nav-item item-139"><a href="/de/dienstleistungen/passagierfluege/skydiving" >Skydiving</a></li><li class="nav-item item-140"><a href="/de/dienstleistungen/passagierfluege/taxi-vip" >Taxi / VIP</a></li><li class="nav-item item-141"><a href="/de/dienstleistungen/passagierfluege/film-und-fotofluege" >Film- und Fotoflüge</a></li><li class="nav-item item-735"><a href="/de/dienstleistungen/passagierfluege/hochzeitsfluege" >Hochzeitsflüge</a></li><li class="nav-item item-142"><a href="/de/dienstleistungen/passagierfluege/gruppenangebote" >Gruppenangebote</a></li><li class="nav-item item-1940"><a href="/de/dienstleistungen/passagierfluege/rundfluege-maennlichen" >Rundflüge Männlichen</a></li><li class="nav-item item-1125"><a href="/de/dienstleistungen/passagierfluege/int-lauberhornrennen" >Int. Lauberhornrennen</a></li><li class="nav-item item-265"><a href="/de/dienstleistungen/passagierfluege/last-minute-helicopterflights" >Last Minute</a></li><li class="nav-item item-143"><a href="/de/dienstleistungen/passagierfluege/packages" >Packages</a></li><li class="nav-item item-1963"><a href="/de/dienstleistungen/passagierfluege/passagier-briefing" >Passagier-Briefing</a></li></ul></li><li class="nav-item item-135 divider deeper parent"><span class="mod-menu__separator separator toggle"><img src="/images/icons/Rot/transportflug_nav.svg" alt="Transportflüge"><span class="image-title">Transportflüge</span></span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-145 parent"><a href="/de/dienstleistungen/transportfluege/uebersicht-transportfluege" >Übersicht Transportflüge</a></li><li class="nav-item item-146"><a href="/de/dienstleistungen/transportfluege/regionalprogramme" >Regionalprogramme</a></li><li class="nav-item item-147"><a href="/de/dienstleistungen/transportfluege/film-und-fotofluege" >Film- und Fotoflüge</a></li><li class="nav-item item-148"><a href="/de/dienstleistungen/transportfluege/hilfs-und-rettungseinsaetze" >Hilfs- und Rettungseinsätze</a></li><li class="nav-item item-149"><a href="/de/dienstleistungen/transportfluege/katastropheneinsaetze" >Katastropheneinsätze</a></li><li class="nav-item item-144"><a href="/de/dienstleistungen/transportfluege/kontakte-transportanfragen" >Kontakte Transportanfragen</a></li></ul></li><li class="nav-item item-134 divider deeper parent"><span class="mod-menu__separator separator toggle"><img src="/images/icons/Rot/flugschule_nav.svg" alt="Flugschule"><span class="image-title">Flugschule</span></span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-652"><a href="/de/dienstleistungen/flugschule/unsere-flugschule" >Unsere Flugschule</a></li><li class="nav-item item-201"><a href="/de/dienstleistungen/flugschule/wie-werde-ich-helikopterpilot" >Wie werde ich Helikopterpilot</a></li><li class="nav-item item-202"><a href="/de/dienstleistungen/flugschule/probelektion-mit-fluglehrer" >Probelektion mit Fluglehrer</a></li><li class="nav-item item-1524"><a href="/de/dienstleistungen/flugschule/schnupperflugtage" >Schnupperflugtage</a></li><li class="nav-item item-1731"><a href="/de/dienstleistungen/flugschule/infoabende" >Infoabende</a></li><li class="nav-item item-2132"><a href="/de/dienstleistungen/flugschule/swiss-helicopter-pro-talents" >Swiss Helicopter Pro Talents</a></li><li class="nav-item item-203"><a href="/de/dienstleistungen/flugschule/privatpilot-ppl-h" >Privatpilot PPL(H)</a></li><li class="nav-item item-204"><a href="/de/dienstleistungen/flugschule/berufspilot-cpl-h" >Berufspilot CPL(H) / ATPL(H)</a></li><li class="nav-item item-207"><a href="/de/dienstleistungen/flugschule/gebirgslandeausbildung-mou" >Gebirgslandeausbildung (MOU)</a></li><li class="nav-item item-209"><a href="/de/dienstleistungen/flugschule/weitere-ausbildungen" >Weitere Ausbildungen</a></li><li class="nav-item item-1805"><a href="/de/flugschulkalender?view=list" >Flugschulkalender</a></li><li class="nav-item item-200"><a href="/de/dienstleistungen/flugschule/wir-gratulieren-zur-pruefung" >Wir gratulieren zur Prüfung</a></li><li class="nav-item item-2512"><a href="/de/dienstleistungen/flugschule/wo-unsere-absolventen-heute-fliegen" >Wo unsere Absolventen heute fliegen</a></li></ul></li></ul></li><li class="nav-item item-131 divider deeper parent"><span class="mod-menu__separator separator _4cols">Über uns</span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-193 divider deeper parent"><span class="mod-menu__separator separator toggle"><img src="/images/icons/Rot/stellen_nav.svg" alt="Über Swiss Helicopter"><span class="image-title">Über Swiss Helicopter</span></span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-1787"><a href="/de/ueber-uns/swisshelicopter/nachhaltigkeit" >Nachhaltigkeit</a></li><li class="nav-item item-267"><a href="/de/ueber-uns/swisshelicopter/werte" >Unsere Werte</a></li><li class="nav-item item-273"><a href="/de/ueber-uns/swisshelicopter/mitarbeitende?view=default&amp;id=2&amp;jalayout=team&amp;itemperrow=3&amp;itempercol=3&amp;fullpage=1&amp;sticky=0&amp;scrolltop=1&amp;autopage=1&amp;direction=sb-horizontal&amp;default_result_view=grid&amp;show_more=0" >Mitarbeitende</a></li><li class="nav-item item-268"><a href="/de/ueber-uns/swisshelicopter/unterhalt" >Unterhalt</a></li><li class="nav-item item-269"><a href="/de/ueber-uns/swisshelicopter/zertifikate" >Zertifikate</a></li><li class="nav-item item-350"><a href="/de/ueber-uns/swisshelicopter/webcams" >Webcams</a></li><li class="nav-item item-309"><a href="/de/ueber-uns/swisshelicopter/links-partner" >Links/Partner</a></li><li class="nav-item item-270"><a href="/de/ueber-uns/swisshelicopter/offene-stellen" >Offene Stellen</a></li><li class="nav-item item-857"><a href="/de/ueber-uns/swisshelicopter/events-termine" >Events und Termine</a></li><li class="nav-item item-785"><a href="/de/ueber-uns/swisshelicopter/feedback" >Feedback</a></li></ul></li><li class="nav-item item-272 divider deeper parent"><span class="mod-menu__separator separator toggle"><img src="/images/icons/Rot/standorte_nav.svg" alt="Standorte"><span class="image-title">Standorte</span></span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-1594"><a href="/de/ueber-uns/standorte/agno" >Agno</a></li><li class="nav-item item-292"><a href="/de/ueber-uns/standorte/balzers" >Balzers</a></li><li class="nav-item item-293"><a href="/de/ueber-uns/standorte/bern-belp" >Bern-Belp</a></li><li class="nav-item item-294"><a href="/de/ueber-uns/standorte/epagny-gruyeres" >Epagny-Gruyères</a></li><li class="nav-item item-295"><a href="/de/ueber-uns/standorte/erstfeld" >Erstfeld</a></li><li class="nav-item item-296"><a href="/de/ueber-uns/standorte/gordola" >Gordola</a></li><li class="nav-item item-300"><a href="/de/ueber-uns/standorte/gstaad-grund" >Gstaad-Grund</a></li><li class="nav-item item-297"><a href="/de/ueber-uns/standorte/gsteigwiler-interlaken" >Gsteigwiler-Interlaken</a></li><li class="nav-item item-298"><a href="/de/ueber-uns/standorte/kuessnacht" >Küssnacht</a></li><li class="nav-item item-299"><a href="/de/ueber-uns/standorte/pfaffnau" >Pfaffnau</a></li><li class="nav-item item-301"><a href="/de/ueber-uns/standorte/samedan-st-moritz" >Samedan-St. Moritz</a></li><li class="nav-item item-302"><a href="/de/ueber-uns/standorte/schattenhalb-meiringen" >Schattenhalb-Meiringen</a></li><li class="nav-item item-303"><a href="/de/ueber-uns/standorte/tavanasa" >Tavanasa</a></li><li class="nav-item item-304"><a href="/de/ueber-uns/standorte/untervaz" >Untervaz</a></li><li class="nav-item item-305"><a href="/de/ueber-uns/standorte/zweisimmen" >Zweisimmen</a></li></ul></li><li class="nav-item item-274 divider deeper parent"><span class="mod-menu__separator separator toggle"><img src="/images/icons/Rot/flotte_nav.svg" alt="Flotte"><span class="image-title">Flotte</span></span>
+<ul class="mod-menu__sub nav-child list-unstyled small"><li class="nav-item item-341"><a href="/de/ueber-uns/flotte/ecureuil-h125-as-350-b3" >Ecureuil H125 (AS 350 B3)</a></li><li class="nav-item item-342"><a href="/de/ueber-uns/flotte/colibri-h120-ec-120-b" >Colibri H120 (EC 120 B)</a></li><li class="nav-item item-347"><a href="/de/ueber-uns/flotte/cabri-g2" >Cabri G2</a></li><li class="nav-item item-2133"><a href="/de/ueber-uns/flotte/columbia-107-ii-vertol" >Columbia 107-II Vertol</a></li><li class="nav-item item-343"><a href="/de/ueber-uns/flotte/super-puma-as-332-c1" >Super Puma AS 332 C1</a></li></ul></li></ul></li><li class="nav-item item-132"><a href="/de/shop" ><img src="/images/shop.svg" alt="" width="20" height="20" loading="lazy"><span class="image-title">Shop</span></a></li><li class="nav-item item-2477"><a href="/de/ueber-uns/swisshelicopter/events-termine" class="menu-item-mobile">Events </a></li><li class="nav-item item-2478"><a href="/de/ueber-uns/swisshelicopter/offene-stellen" class="menu-item-mobile">Jobs </a></li></ul>
+
+						</div>
+					</div>
+				</div>
+			</div>
+			<div id="h-wrap">
+				<div class="container">
+					<div id="logo">
+<div id="mod-custom91" class="mod-custom custom">
+    <a href="/index.php"><img src="/images/swisshelicopter_normal_white.svg" alt="swiss helicopters" class="logo-white"><img src="/images/swisshelicopter_normal_black.svg" alt="swiss helicopters" class="logo-dark"><img src="/images/swisshelicopter_small_black.svg" alt="swiss helicopters" class="logo-small-dark"></a>
+<a href="https://swisshelicopter-group.ch/" class="logo-shg" target="_blank"><img src="/images/Swiss-Helicopter-Group-Logo-W.svg" alt="swiss helicopter group"></a></div>
+</div>
+					<div id="topright"><div class="module  lang-mod">
+<div class="mod-languages">
+
+<form name="lang" method="post" action="https://www.heliswiss.ch/de/error-404">
+    <select class="inputbox advancedSelect" onchange="document.location.replace(this.value);" >
+                    <option dir="ltr" value="/it/error-404" >
+                Italiano</option>
+                    <option dir="ltr" value="/fr/error-404" >
+                Français</option>
+                    <option dir="ltr" value="/de/error-404" selected="selected">
+                Deutsch</option>
+                    <option dir="ltr" value="/en/error-404" >
+                English</option>
+            </select>
+</form>
+
+</div>
+</div>
+<div class="module  searchmodul">
+
+<form class="mod-finder js-finder-searchform form-search" action="/de/suche" method="get" role="search">
+    <label for="mod-finder-searchword996" class="visually-hidden finder">Suchen</label><div class="mod-finder__search input-group"><input type="text" name="q" id="mod-finder-searchword996" class="js-finder-search-query form-control" value="" placeholder="Suche &hellip;"><button class="btn btn-primary" type="submit"><span class="visually-hidden">Suchen</span></button></div>
+            </form>
+</div>
+<div class="module  cart">
+<div id = "jshop_module_cart">
+  <div>
+    	<a href = "/de/warenkorb/view"><span id = "jshop_quantity_products">0</span></a>
+  </div>
+</div>
+</div>
+<div class="module  top-nav">
+<ul class="mod-menu mod-list nav menu">
+<li class="nav-item item-2476"><a href="https://swisshelicopter-group.ch/jobs/" target="_blank" rel="noopener noreferrer">Jobs</a></li></ul>
+</div>
+</div>
+				</div>
+			</div>
+		</div>
+
+				
+		
+		
+					<div id="breadcrumbs">
+				<div class="container">
+					<nav class="mod-breadcrumbs__wrapper" aria-label="Breadcrumbs">
+    <ol class="mod-breadcrumbs breadcrumb px-3 py-2">
+        
+        <li class="mod-breadcrumbs__item breadcrumb-item" id="pw-item-0"><a href="/de/" class="pathway pw"><span>Startseite</span></a><span class="divider"></span></li><li class="mod-breadcrumbs__item breadcrumb-item active"><span>error 404</span></li>    </ol>
+    </nav>
+
+				</div>
+			</div>
+		
+		
+					<div id="maincontent" class="">
+				<div class="container">
+					<div id="mc-wrap" class="clear">
+						                        						<div id="component">
+							<div id="system-message-container" aria-live="polite"></div>
+
+							<div class="com-content-article item-page" itemscope itemtype="https://schema.org/Article">
+    <meta itemprop="inLanguage" content="de-DE">
+    
+    
+        
+        
+    
+    
+        
+    
+                                                <div itemprop="articleBody" class="com-content-article__body clearfix">
+        <div class="moduletable  error404">
+        
+<div id="mod-custom774" class="mod-custom custom  error404">
+    <h1>404</h1>
+<h2>Ups ‐ Entschuldigung, da ist etwas schiefgelaufen!</h2>
+<h3>Die gesuchte Seite konnte leider nicht gefunden werden.</h3>
+<a href="/index.php" title="404 Error" class="btn">Zurück zur Startseite</a></div>
+</div>
+     </div>
+
+        
+                                        </div>
+						</div>
+					</div>
+				</div>
+			</div>
+		
+        
+		
+		
+					<div id="content-bottom3">
+				<div class="module">
+    <h3 class="h2">Wir sind mit unseren Helikopterbasen immer in Ihrer Nähe</h3>
+<div id="mod-custom106" class="mod-custom custom">
+    <p class="lead">Swiss Helicopter ist an 15 Standorten in der ganzen Schweiz und im Fürstentum Liechtenstein für Sie da. <br />Mit unserer modernen Flotte bieten wir eine maximale Verfügbarkeit. Wir setzen auf Schweizer Präzision und Professionalität, kompetenten Service und Verlässlichkeit in allen Bereichen.</p></div>
+</div>
+<div class="module">
+
+<div id="mod-custom998" class="mod-custom custom">
+    <div class="phocamaps"><div class="phocamaps-box" align="center" style="margin:0;padding:0;margin-top:10px;"><div style="margin:0;padding:0;width:100%;height:626px" data-source="gdprlock"></div></div><script type="text/javascript">//<![CDATA[
+
+ var tst = document.getElementById('');
+ var tstInt;
+ var map;
+ var markersmap = [];
+
+
+ function CancelEvent(event) { 
+   var e = event; 
+   if (typeof e.preventDefault == 'function') e.preventDefault(); 
+   if (typeof e.stopPropagation == 'function') e.stopPropagation(); 
+   if (window.event) { 
+      window.event.cancelBubble = true; /* for IE */
+      window.event.returnValue = false; /* for IE */
+   } 
+ }
+
+ function Check() {
+   if (tst) {
+      if (tst.offsetWidth != tst.getAttribute("oldValuePlgPM1")) {
+         tst.setAttribute("oldValuePlgPM1",tst.offsetWidth);
+             if (tst.getAttribute("refreshMapPlgPM1")==0) {
+                if (tst.offsetWidth > 0) {
+                   clearInterval(tstInt);
+                   get();
+                  tst.setAttribute("refreshMapPlgPM1", 1);
+                } 
+             }
+         }
+     }
+ }
+
+ function get(){
+   if (tst.offsetWidth > 0) {
+
+ var phocaLatLngPlgPM1 = new google.maps.LatLng(46.7069939, 8.599938400000042);
+ var phocaOptionsPlgPM1 = {
+   zoom: 8,
+   center: phocaLatLngPlgPM1,
+mapTypeControl: false,
+   navigationControl: true,
+   navigationControlOptions: {style: google.maps.NavigationControlStyle.DEFAULT},
+   scaleControl: true,
+   scrollwheel: false,
+   disableDoubleClickZoom: 0,
+   styles: [{"elementType":"all","featureType":"water","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#22416b"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"labels.icon","featureType":"all","stylers":[{"visibility":"off"},{"invert_lightness":"0"},{"color":""},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"labels.text.fill","featureType":"all","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#616161"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"labels.text.stroke","featureType":"all","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#f5f5f5"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"labels.text.fill","featureType":"administrative.land_parcel","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#bdbdbd"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"labels.text.fill","featureType":"poi","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#757575"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"geometry","featureType":"road.highway","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#e4e4e4"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"all","featureType":"landscape.natural","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#f2f2f2"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"all","featureType":"landscape.man_made","stylers":[{"visibility":""},{"invert_lightness":"0"},{"color":"#f2f2f2"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"all","featureType":"poi.park","stylers":[{"visibility":"off"},{"invert_lightness":"0"},{"color":"#f2f2f2"},{"weight":""},{"hue":""},{"saturation":""},{"lightness":""},{"gamma":""}]},{"elementType":"labels.icon","featureType":"road.highway","stylers":[{"visibility":"on"},{"invert_lightness":"0"},{"color":""},{"weight":""},{"hue":""},{"saturation":"-100"},{"lightness":"35"},{"gamma":""}]}],
+   mapTypeId: google.maps.MapTypeId.ROADMAP
+
+, cameraControl: false, zoomControl: true };
+
+var PhocaOpenedWindow;map = new google.maps.Map(document.getElementById(''), phocaOptionsPlgPM1);
+ var phocaImage7PlgPM1 = new google.maps.MarkerImage('https://swisshelicopter.ch/images/bt_googlemap/place/icon/helipad.png');
+ var phocaPoint1PlgPM1 = new google.maps.LatLng(46.00377, 8.90784);
+ var markerPhocaMarker1PlgPM1 = new google.maps.Marker({
+ title:"Basis Agno", 
+   markerId:1, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint1PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow1PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Agno</h3>Via Aeroporto 24 <br>CH-6982 Agno <br><br><a href=\"tel:+41916102020\">Tel. +41 91 610 20 20</a> <br><a href=\"mailto:info&#64;eliticinotarmac.ch\">agno&#64;swisshelicopter.ch</a> <br><a href=\"/de/ueber-uns/standorte/agno\" class=\"basebutton\"><br>Zur Basis<br></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker1PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow1PlgPM1.open(map, markerPhocaMarker1PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow1PlgPM1
+ });
+ var phocaPoint2PlgPM1 = new google.maps.LatLng(47.0681512, 9.4818712);
+ var markerPhocaMarker2PlgPM1 = new google.maps.Marker({
+ title:"Basis Balzers", 
+   markerId:2, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint2PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow2PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Balzers</h3>Schifflände 2<br />FL-9496 Balzers<br /> <br /> <br /><a href=\"https://api.whatsapp.com/send?phone=41795225757\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /> <a href=\"tel:+423 388 20 40\">Tel.&nbsp;+423 388 20 40</a><br /><a href=\"mailto:balzers&#64;swisshelicopter.ch\">balzers&#64;swisshelicopter.ch</a> <a href=\"mailto:chur&#64;swisshelicopter.ch\"><br /></a> <br /><a href=\"/de/ueber-uns/standorte/balzers\" class=\"basebutton\">Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker2PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow2PlgPM1.open(map, markerPhocaMarker2PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow2PlgPM1
+ });
+ var phocaPoint3PlgPM1 = new google.maps.LatLng(46.90540, 7.49838);
+ var markerPhocaMarker3PlgPM1 = new google.maps.Marker({
+ title:"Basis Bern-Belp", 
+   markerId:3, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint3PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow3PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Bern-Belp</h3>Muristrasse 114<br />CH-3123 Belp<br /><br /> <br /><a href=\"https://api.whatsapp.com/send?phone=41798289001\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 31 818 88 88\">Tel. +41 31 818 88 88</a><br /><a href=\"mailto:bern-belp&#64;swisshelicopter.ch\">bern-belp&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/bern-belp\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker3PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow3PlgPM1.open(map, markerPhocaMarker3PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow3PlgPM1
+ });
+ var phocaPoint4PlgPM1 = new google.maps.LatLng(46.59604356403057, 7.093286420686469);
+ var markerPhocaMarker4PlgPM1 = new google.maps.Marker({
+ title:"Basis Epagny-Gruyères", 
+   markerId:4, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint4PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow4PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Epagny-Gruyères</h3>Route de l&#39;Aérodrome 43 <br />CH-1663 Epagny <br /><br /><a href=\"https://api.whatsapp.com/send?phone=41798289002\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 26 921 23 23\">Tel. +41 26 921 23 23</a><br /><a href=\"mailto:gruyeres&#64;swisshelicopter.ch\">gruyeres&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/epagny-gruyeres\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker4PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow4PlgPM1.open(map, markerPhocaMarker4PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow4PlgPM1
+ });
+ var phocaPoint5PlgPM1 = new google.maps.LatLng(46.83405820000001, 8.639582099999984);
+ var markerPhocaMarker5PlgPM1 = new google.maps.Marker({
+ title:"Basis Erstfeld", 
+   markerId:5, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint5PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow5PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Erstfeld</h3>Breiteli 21 <br />CH-6472 Erstfeld<br /><br /><a href=\"tel:+41 41 882 00 50\">Tel. +41 41 882 00 50</a><br /><a href=\"mailto:erstfeld&#64;swisshelicopter.ch\">erstfeld&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/erstfeld\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker5PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow5PlgPM1.open(map, markerPhocaMarker5PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow5PlgPM1
+ });
+ var phocaPoint6PlgPM1 = new google.maps.LatLng(46.1638629, 8.881329100000016);
+ var markerPhocaMarker6PlgPM1 = new google.maps.Marker({
+ title:"Basis Gordola", 
+   markerId:6, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint6PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow6PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Gordola</h3>Via Aeroporto 17<br />CH-6596 Gordola<br /><br /><a href=\"tel:+41 91 745 44 88\">Tel. +41 91 745 44 88</a><br /><a href=\"mailto:gordola&#64;swisshelicopter.ch\">gordola&#64;swisshelicopter.ch<br /></a><a href=\"/de/ueber-uns/standorte/gordola\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker6PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow6PlgPM1.open(map, markerPhocaMarker6PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow6PlgPM1
+ });
+ var phocaPoint7PlgPM1 = new google.maps.LatLng(46.428733, 7.271572999999989);
+ var markerPhocaMarker7PlgPM1 = new google.maps.Marker({
+ title:"Basis Gstaad-Grund", 
+   markerId:7, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint7PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow7PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Gstaad-Grund</h3>Heliport Moosvorsassweg <br />CH-3783 Gstaad-Grund<br /><br /><a href=\"https://api.whatsapp.com/send?phone=41798289000\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 33 755 13 21\">Tel. +41 33 755 13 21</a><br /><a href=\"mailto:gstaad&#64;swisshelicopter.ch\">gstaad&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/gstaad-grund\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker7PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow7PlgPM1.open(map, markerPhocaMarker7PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow7PlgPM1
+ });
+ var phocaPoint8PlgPM1 = new google.maps.LatLng(46.64790, 7.87833);
+ var markerPhocaMarker8PlgPM1 = new google.maps.Marker({
+ title:"Basis Gsteigwiler-Interlaken", 
+   markerId:8, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint8PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow8PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Gsteigwiler-Interlaken</h3>Buchenstutz 136 <br />CH-3814 Gsteigwiler-Interlaken<br /><br /> <a href=\"https://api.whatsapp.com/send?phone=41798289000\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 33 828 90 00\">Tel. +41 33 828 90 00</a><br /><a href=\"mailto:berneroberland&#64;swisshelicopter.ch\">berneroberland&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/gsteigwiler-interlaken\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker8PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow8PlgPM1.open(map, markerPhocaMarker8PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow8PlgPM1
+ });
+ var phocaPoint9PlgPM1 = new google.maps.LatLng(47.09052399999999, 8.414273399999956);
+ var markerPhocaMarker9PlgPM1 = new google.maps.Marker({
+ title:"Basis Küssnacht", 
+   markerId:9, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint9PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow9PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Küssnacht</h3>Haltikon 32 <br />CH-6403 Küssnacht<br /><br /><a href=\"tel:+41 41 854 30 70\">Tel. +41 41 854 30 70</a><br /><a href=\"mailto:kuessnacht&#64;swisshelicopter.ch\">kuessnacht&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/kuessnacht\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker9PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow9PlgPM1.open(map, markerPhocaMarker9PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow9PlgPM1
+ });
+ var phocaPoint10PlgPM1 = new google.maps.LatLng(46.61060, 7.94180);
+ var markerPhocaMarker10PlgPM1 = new google.maps.Marker({
+ title:"Basis Männlichen", 
+   markerId:10, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint10PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow10PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Winterflugfeld Männlichen</h3>Buchenstutz 136 <br />CH-3814 <br />Gsteigwiler-Interlaken, Schweiz <br /><br /><a href=\"tel:+41 33 828 90 00\">Tel. +41 33 828 90 00</a><br /><a href=\"mailto:berneroberland&#64;swisshelicopter.ch\">berneroberland&#64;swisshelicopter.ch</a> <br /><br /><a href=\"index.php?option=com_content&amp;view=article&amp;id=208&amp;Itemid=332&amp;lang=de\" class=\"basebutton\">Zur Basis</a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker10PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow10PlgPM1.open(map, markerPhocaMarker10PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow10PlgPM1
+ });
+ var phocaPoint11PlgPM1 = new google.maps.LatLng(47.2349282, 7.909946600000012);
+ var markerPhocaMarker11PlgPM1 = new google.maps.Marker({
+ title:"Basis Pfaffnau", 
+   markerId:11, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint11PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow11PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Pfaffnau</h3>Brunnmatt 6a <br />CH-6264 Pfaffnau <br /> <br /><a href=\"https://api.whatsapp.com/send?phone=41797540101\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a> <br /><a href=\"tel:+41 62 754 01 01\">Tel. +41 62 754 01 01</a><br /><a href=\"mailto:pfaffnau&#64;swisshelicopter.ch\">pfaffnau&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/pfaffnau\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker11PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow11PlgPM1.open(map, markerPhocaMarker11PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow11PlgPM1
+ });
+ var phocaPoint12PlgPM1 = new google.maps.LatLng(46.5303702, 9.878737399999977);
+ var markerPhocaMarker12PlgPM1 = new google.maps.Marker({
+ title:"Basis Samedan-St. Moritz", 
+   markerId:12, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint12PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow12PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Samedan-St. Moritz</h3>Plazza Aviatica 6a <br />CH-7503 Samedan<br /><br /> <br /><a href=\"https://api.whatsapp.com/send?phone=41798523535\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 81 852 35 35\">Tel. +41 81 852 35 35</a><br /><a href=\"mailto:samedan&#64;swisshelicopter.ch\">samedan&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/samedan-st-moritz\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker12PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow12PlgPM1.open(map, markerPhocaMarker12PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow12PlgPM1
+ });
+ var phocaPoint13PlgPM1 = new google.maps.LatLng(46.71081, 8.20152);
+ var markerPhocaMarker13PlgPM1 = new google.maps.Marker({
+ title:"Basis Schattenhalb-Meiringen", 
+   markerId:13, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint13PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow13PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Schattenhalb-Meiringen</h3>Geissholz 198a<br />CH-3860 Schattenhalb<br /><br /><a href=\"https://api.whatsapp.com/send?phone=41798289000\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 33 828 90 00\">Tel. +41 33 828 90 00</a><br /><a href=\"mailto:berneroberland&#64;swisshelicopter.ch\">berneroberland&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/schattenhalb-meiringen\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker13PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow13PlgPM1.open(map, markerPhocaMarker13PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow13PlgPM1
+ });
+ var phocaPoint14PlgPM1 = new google.maps.LatLng(46.7606893, 9.092775699999999);
+ var markerPhocaMarker14PlgPM1 = new google.maps.Marker({
+ title:"Basis Tavanasa", 
+   markerId:14, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint14PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow14PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Tavanasa</h3>Via Alpsu 7<br /> CH-7162 Tavanasa<br /><br /> <br /><a href=\"https://api.whatsapp.com/send?phone=41795225757\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 81 936 22 22\">Tel. +41 81 936 22 22</a><br /><a href=\"mailto:tavanasa&#64;swisshelicopter.ch\">tavanasa&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/tavanasa\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker14PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow14PlgPM1.open(map, markerPhocaMarker14PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow14PlgPM1
+ });
+ var phocaPoint15PlgPM1 = new google.maps.LatLng(46.91283, 9.551310000000058);
+ var markerPhocaMarker15PlgPM1 = new google.maps.Marker({
+ title:"Basis Untervaz", 
+   markerId:15, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint15PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow15PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Untervaz</h3>Polenlöserweg 30 <br />CH-7204 Untervaz<br /><br /> <br /><a href=\"https://api.whatsapp.com/send?phone=41795225757\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a> <br /><a href=\"tel: +41813225757\">Tel. +41 81 322 57 57</a><br /><a href=\"mailto:untervaz&#64;swisshelicopter.ch\">untervaz&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/untervaz\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker15PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow15PlgPM1.open(map, markerPhocaMarker15PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow15PlgPM1
+ });
+ var phocaPoint16PlgPM1 = new google.maps.LatLng(46.5551164, 7.378888999999958);
+ var markerPhocaMarker16PlgPM1 = new google.maps.Marker({
+ title:"Basis Zweisimmen", 
+   markerId:16, 
+   icon: phocaImage7PlgPM1, 
+   position: phocaPoint16PlgPM1, 
+   map: map
+ });
+ var infoPhocaWindow16PlgPM1 = new google.maps.InfoWindow({
+   content: '    <div><h3>Basis Zweisimmen</h3>Lischerengasse 3 <br />CH-3770 Zweisimmen<br /><br /><a href=\"https://api.whatsapp.com/send?phone=41798289000\" class=\"wa-contact\" target=\"_blank\" rel=\"noopener\"> <img src=\"/images/whatsapp.svg\" alt=\"whatsapp\" /></a><br /><a href=\"tel:+41 33 729 90 00\">Tel. +41 33 729 90 00</a><br /><a href=\"mailto:zweisimmen&#64;swisshelicopter.ch\">zweisimmen&#64;swisshelicopter.ch</a> <br /> <a href=\"/de/ueber-uns/standorte/zweisimmen\" class=\"basebutton\"><br />Zur Basis<br /></a></div>'
+ });
+ google.maps.event.addListener(markerPhocaMarker16PlgPM1, 'click', function() {
+   if(PhocaOpenedWindow) PhocaOpenedWindow.close();
+   infoPhocaWindow16PlgPM1.open(map, markerPhocaMarker16PlgPM1 );
+   PhocaOpenedWindow = infoPhocaWindow16PlgPM1
+ });
+   }
+ }
+
+function initMapPlgPM1() {
+   tst.setAttribute("oldValuePlgPM1",0);
+   tst.setAttribute("refreshMapPlgPM1",0);
+   tstInt = setInterval("Check()",500);
+}
+//]]></script>
+<noscript><p class="p-noscript">JavaScript must be enabled in order for you to use Google Maps. However, it seems JavaScript is either disabled or not supported by your browser. To view Google Maps, enable JavaScript by changing your browser options, and then try again.</p><p>&nbsp;</p></noscript>
+
+<div style="clear:both"></div></div><script type="text/javascript">//<![CDATA[
+   initMapPlgPM1();
+//]]></script>
+<script type="text/javascript" data-gdprlock-original-script-src="https://maps.googleapis.com/maps/api/js?&key=AIzaSyBrSiRdaQ1b2Rub31bINqdGaVw5T_yNBB4" data-source="gdprlock"></script></div>
+</div>
+
+			</div>
+		
+					<div id="content-bottom4">
+				<div class="container">
+					<div class="row">
+						<div class="col col-6">
+							<div class="sh-newsletter">
+								
+<div id="mod-custom747" class="mod-custom custom  newsletter-headline">
+    <h3>Lust auf exklusive Updates?</h3></div>
+
+<div id="mod-custom755" class="mod-custom custom">
+    <script id="n2g_script" type="text/javascript">
+	! function(e, t, n, c, r, a, i) {
+		e.Newsletter2GoTrackingObject = r, e[r] = e[r] || function() {
+			(e[r].q = e[r].q || []).push(arguments)
+		}, e[r].l = 1 * new Date, a = t.createElement(n), i = t.getElementsByTagName(n)[0], a.async = 1, a.src = c, i.parentNode.insertBefore(a, i)
+	}(window, document, "script", "https://static.newsletter2go.com/utils.js", "n2g");
+	n2g('create', 'yj78q0r7-3x7caqtz-hmn');
+	n2g('subscribe:createForm');
+</script></div>
+
+<div id="mod-custom820" class="mod-custom custom  newsletter-headline">
+    <p class="nl-archiv-bottom"><a class="nl-archiv-inner" href="/de/narchiv">Newsletter Archiv</a></p></div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		
+					<div id="content-bottom5">
+				<div class="container">
+					<div class="row">
+						<div class="module">
+
+<div id="mod-custom105" class="mod-custom custom">
+    <a class="sh-icon-whatsapp" href="https://api.whatsapp.com/send?l=de&amp;phone=41798289000" target="_blank" rel="noopener">Whatsapp</a> <a class="sh-icon-phone" href="tel:+41338289000">+41 33 828 90 00</a> <a class="sh-icon-email" href="mailto:mail@swisshelicopter.ch">mail@swisshelicopter.ch</a></div>
+</div>
+<div class="module">
+
+<div id="mod-custom104" class="mod-custom custom">
+    <span class="sh-icon-location small">Hauptsitz Chur<br>Swiss Helicopter AG<br>Hartbertstrasse 11<br>CH-7000 Chur</span>
+<br>
+<div class="moduletable socials">
+        
+<div id="mod-custom109" class="mod-custom custom socials">
+    <a href="https://www.instagram.com/swisshelicopter/" target="_blank" rel="noopener noreferrer"><img src="/images/icons/instagram.svg" alt="instagram"></a>
+<a href="https://de-de.facebook.com/swisshelicopter/" target="_blank" rel="noopener noreferrer"><img src="/images/icons/facebook.svg" alt="facebook"></a> 
+<a href="https://www.youtube.com/channel/UCsYI-laN2-MJlPEz7BFpqCA/feed" target="_blank" rel="noopener noreferrer"><img src="/images/icons/youtube.svg" alt="youtube"></a>
+<a href="https://sg.linkedin.com/company/swiss-helicopter-ag" target="_blank" rel="noopener noreferrer"><img src="/images/icons/linkedin.svg" alt="linkedin"></a>  
+<a href="https://twitter.com/swisshelicopter" target="_blank" rel="noopener noreferrer"><img src="/images/icons/x.svg" alt="x"></a></div>
+</div>
+</div>
+</div>
+<div class="module  logos">
+
+<div id="mod-custom919" class="mod-custom custom  logos">
+    <a href="/de/ueber-uns/swisshelicopter/nachhaltigkeit" id="nachhaltigkeit-link"><img src="/images/Nachhaltigkeits_Label_SwissHelicopter.png" alt="Nachhaltigkeits Label SwissHelicopter" id="nachhaltigkeit" width="102" height="117"></a> <a href="https://www.stnet.ch/de/swisstainable/" target="_blank" rel="noopener" id="swisstainable-link"><img src="/images/Swisstainable_Committed_Web.svg" alt="Swisstainable" id="swisstainable"></a> <a href="https://www.hellyhansen.com/de_ch" target="_blank" rel="noopener" id="hellyhansen-link"><img src="/images/Helly_Hansen_Logo_Web.svg" alt="Helly Hansen" id="hellyhansen"></a> <a href="https://www.myswitzerland.com/de-ch/" target="_blank" rel="noopener" id="st-mitglied-link"><img src="/images/Switzerland_Member_W.svg" alt="Switzerland Member" id="st-mitglied" width="300" height="80"></a></div>
+</div>
+
+					</div>
+				</div>
+			</div>
+		
+		<div id="footer">
+			<div class="container">
+				<div class="row">
+				<div class="module   col col-8">
+<ul class="mod-menu mod-list nav menu_footer">
+<li class="nav-item item-196 divider"><span class="mod-menu__separator separator copyright-date">© Copyright 2026 Swiss Helicopter AG</span>
+</li><li class="nav-item item-197"><a href="/de/impressum" >Impressum</a></li><li class="nav-item item-756"><a href="/de/datenschutz" >Datenschutz</a></li><li class="nav-item item-198"><a href="/de/sitemap?view=html&amp;id=2" >Sitemap</a></li><li class="nav-item item-199"><a href="/de/agb" >AGB</a></li><li class="nav-item item-2352"><a href="/de/intranet-downloads" >Intranet</a></li><li class="nav-item item-786"><a href="/de/ueber-uns/swisshelicopter/feedback" >Feedback</a></li></ul>
+</div>
+<div class="module col col-4">
+
+<div id="mod-custom1040" class="mod-custom custom col col-4">
+    <a href="https://swisshelicopter-group.ch/" target="_blank" rel="noopener"><img src="/images/Swiss-Helicopter-Group-Logo-W.svg" alt="Swiss Helicopter Group"></a></div>
+</div>
+
+				</div>
+			</div>
+		</div>
+
+					<div id="backtotop" class="clear">
+				
+<div id="mod-custom805" class="mod-custom custom">
+    <div class="click"><!--#--></div></div>
+
+			</div>
+		
+		<div id="hidden"></div>
+	</div>
+	
+<button type="button" class="mod-popup-button btn btn-primary topleft hidemobile" data-bs-toggle="modal" data-bs-target="#popupLogin-1060">
+	<i class="fa fa-solid fa-lock"></i>
+</button>
+
+<div class="modal mod-popup-modal fade" id="popupLogin-1060" tabindex="-1" aria-label="Popup Login" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title">Login</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+
+				<form id="login-form-1060" class="mod-login" action="/de/error-404" method="post">
+
+					
+					<div class="mod-login__userdata userdata">
+						<div class="mod-login__username form-group">
+															<div class="input-group">
+									<input id="modlgn-username-1060" type="text" name="username" class="form-control" autocomplete="username" placeholder="Username">
+									<label for="modlgn-username-1060" class="visually-hidden">Username</label>
+									<span class="input-group-text" title="Username">
+										<span class="icon-user icon-fw" aria-hidden="true"></span>
+									</span>
+								</div>
+													</div>
+
+						<div class="mod-login__password form-group">
+															<div class="input-group">
+									<input id="modlgn-passwd-1060" type="password" name="password" autocomplete="current-password" class="form-control" placeholder="Passwort">
+									<label for="modlgn-passwd-1060" class="visually-hidden">Passwort</label>
+									<button type="button" class="btn btn-secondary input-password-toggle">
+										<span class="icon-eye icon-fw" aria-hidden="true"></span>
+										<span class="visually-hidden">Passwort anzeigen</span>
+									</button>
+								</div>
+													</div>
+
+						
+						
+						
+						<div class="mod-login__submit form-group">
+							<button type="submit" name="Submit" class="btn btn-primary">Anmelden</button>
+						</div>
+
+						<input type="hidden" name="option" value="com_users">
+						<input type="hidden" name="task" value="user.login">
+						<input type="hidden" name="return" value="aHR0cHM6Ly93d3cuaGVsaXN3aXNzLmNoL2RlL2Vycm9yLTQwNA==">
+						<input type="hidden" name="e3272baabe73c53239cf453b625c9a33" value="1">					</div>
+									</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+    	<script>
+        jQuery('.n2g-archive-item a').each(function(index) {
+            var href = jQuery(this).attr('href');
+            var newHref = href.substring(1);
+            jQuery(this).attr('href', newHref);
+        });
+
+        jQuery('.n2g-archive-item-thumbnail img').each(function(index) {
+            var src = jQuery(this).attr('src');
+            var newSrc = src.substring(1);
+            jQuery(this).attr('src', newSrc);
+        });
+	</script>
+</body>
+</html>
