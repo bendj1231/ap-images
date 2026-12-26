@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   id="svg815"
+   width="876"
+   height="241.27919"
+   viewBox="0 0 876 241.27919"
+   sodipodi:docname="Draken signage.svg"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)">
+  <metadata
+     id="metadata821">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs819" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     id="namedview817"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:zoom="0.5"
+     inkscape:cx="527.87292"
+     inkscape:cy="273.70406"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg815" />
+  <rect
+     style="color:#000000;overflow:visible;opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:26.60475159;stroke-miterlimit:4;stroke-dasharray:none"
+     id="rect959"
+     width="876"
+     height="241.27919"
+     x="0"
+     y="0"
+     ry="0.16274637" />
+  <g
+     style="fill:#000000"
+     id="g957"
+     transform="matrix(4.5456817,0,0,4.5456817,69.799785,50.454134)">
+    <path
+       id="path925"
+       d="M 102.095,30.0001 93.2969,18.6436 h 7.8241 l 8.798,11.3565 z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+    <path
+       id="path927"
+       d="M 72.8871,0 H 63.243 L 53.1758,30 h 6.5991 L 68.0639,4.45831 72.4222,18.2148 H 66.467 L 74.2841,24.0415 76.1855,30 h 6.5572 z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+    <path
+       id="path929"
+       d="M 90.1649,22.6284 V 30 H 83.7773 V 0 h 6.3876 V 13.9708 L 102.094,0 h 7.824 z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+    <path
+       id="path931"
+       d="m 111.115,0 h 21.446 v 5.95619 h -15.1 V 24.0415 h 15.1 V 30 h -21.446 z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+    <path
+       id="path933"
+       d="m 118.602,12.0869 h 12.266 v 5.8267 h -5.388 z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+    <path
+       id="path935"
+       d="m 162,23.7423 h -6.134 L 158.657,30 h -6.218 L 141.866,5.74187 141.949,30 h -6.26 V 0 h 9.603 L 155.866,23.7423 155.74,0 H 162 Z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+    <path
+       id="path937"
+       d="M 52.0643,12.4965 V 5.0212 L 46.4973,0 h -17.968 v 30 h 6.0738 V 16.9713 11.2011 5.77014 h 9.8696 l 1.5178,1.36834 v 3.50212 l -1.5178,1.7287 -9.0468,-0.0024 v 0.0024 H 35.3818 L 35.4817,12.4611 45.9301,30 h 6.1342 L 45.0794,18.1324 h 0.5555 z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+    <path
+       id="path939"
+       d="M 18.9675,0 H 0 V 30 H 6.07378 V 5.77014 H 16.9406 l 1.5202,1.36834 V 22.5012 l -1.5202,1.7287 H 6.34109 L 12.8309,30 h 5.2696 l 6.4317,-5.6406 V 5.0212 Z"
+       inkscape:connector-curvature="0"
+       style="fill:#000000" />
+  </g>
+</svg>
