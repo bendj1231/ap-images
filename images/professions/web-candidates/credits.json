@@ -1,0 +1,966 @@
+{
+  "private/cand-0": {
+    "url": "https://live.staticflickr.com/8621/29169537676_9201f96bd5_b.jpg",
+    "title": "160819-Z-II459-080",
+    "creator": "SC Guard",
+    "license": "pdm",
+    "src": "flickr"
+  },
+  "private/cand-1": {
+    "url": "https://live.staticflickr.com/7752/29169532216_b0d810f6dc_b.jpg",
+    "title": "160819-Z-II459-086",
+    "creator": "SC Guard",
+    "license": "pdm",
+    "src": "flickr"
+  },
+  "private/cand-2": {
+    "url": "https://live.staticflickr.com/7535/29169332436_b9e34b400d_b.jpg",
+    "title": "160819-Z-II459-182",
+    "creator": "SC Guard",
+    "license": "pdm",
+    "src": "flickr"
+  },
+  "private/cand-3": {
+    "url": "https://live.staticflickr.com/8462/29169535156_7e63c2a982_b.jpg",
+    "title": "160819-Z-II459-084",
+    "creator": "SC Guard",
+    "license": "pdm",
+    "src": "flickr"
+  },
+  "captain/cand-0.org&": {
+    "title": "Pilot Captain, Gold Strips Epaulettes, Pilot Airline, Merchant Marine First Officer 4 Bars",
+    "creator": "Igor Chernov",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "captain/cand-1.org&": {
+    "title": "In this house was born Barbara Harmer (1953-2011) first woman supersonic airline pilot.jpg",
+    "creator": "Spudgun67",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "captain/cand-2.org&": {
+    "title": "Barbara Harmer and Oriolet Fruitarian Hospital plaques - 91 Staples Road Loughton Essex IG",
+    "creator": "Spudgun67",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "captain/cand-3.org&": {
+    "title": "Allée Barbara-Harmer vue de l'allée Nicole-Castan (Toulouse).jpg",
+    "creator": "Abdoucondorcet",
+    "license": "CC0",
+    "src": "commons.wikimedia.org"
+  },
+  "senior-captain/cand-0.org&": {
+    "title": "US Navy 100219-N-5961C-002 A pilot aboard an American Airlines flight from Miami waves a H",
+    "creator": "U.S. Navy photo by Senior Chief Mass Communication Specialis",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "senior-captain/cand-1.org&": {
+    "title": "Boeing 747 cockpit (Northwest Airlines) - Flickr - skinnylawyer.jpg",
+    "creator": "skinnylawyer from Los Angeles, California, USA",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "senior-captain/cand-2.org&": {
+    "title": "American Airlines friendly pilot (4435687235).jpg",
+    "creator": "Maarten Visser from Capelle aan den IJssel, Nederland",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "senior-captain/cand-3.org&": {
+    "title": "Cockpit of P-8A Poseidon of VP-16 in March 2014.JPG",
+    "creator": "U.S. Navy photo by Mass Communication Specialist 2nd Class E",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "first-officer/cand-0.org&": {
+    "title": "US Navy 050111-N-1444C-004 Royal Air Force Flight Lt. Ronnie Trasler (captain), Flying Off",
+    "creator": "\nU.S. Navy photo by Photographer's Mate Class 2nd Peter J. C",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "first-officer/cand-1.org&": {
+    "title": "US Navy 030625-N-0493B-004 Royal Brunei Air Force (RBAirF) pilot, Capt. Mohammad Sharif ta",
+    "creator": "U.S. Navy photo by Lt. Chuck Bell.",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "first-officer/cand-2.org&": {
+    "title": "Global Express Cockpit - geograph.org.uk - 1294534.jpg",
+    "creator": "Richard Smith",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "first-officer/cand-3.org&": {
+    "title": "U.S. Air Force Capt. David Tomlinson, left, a pilot, and Capt. Matt Lund, a co-pilot, both",
+    "creator": "TSgt Bradley C. Church",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "second-officer/cand-0.org&": {
+    "title": "Solent Cockpit, instruments, pilots seats, crew stations (6097542276).jpg",
+    "creator": "Bill Abbott",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "second-officer/cand-1.org&": {
+    "title": "When pilots away, crew chiefs play (12240675635).jpg",
+    "creator": "US Air Force from USA",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "second-officer/cand-2.org&": {
+    "title": "United States bomber crew- Pilot, Co-pilot and Bombardier in the nose of a B-29.jpg",
+    "creator": "United States Air Force",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "second-officer/cand-3.org&": {
+    "title": "Pilot and Crew in the Cockpit of an Aircraft during a Flight Over Oahu, Hawaii - DPLA - f3",
+    "creator": "President (1969-1974 : Nixon). White House Photo Office. 196",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "pilot/cand-0.org&": {
+    "title": "Jak-18 Góraszka 2008 1.JPG",
+    "creator": "\nŁukasz Golowanow, Maciej Hypś, Konflikty.pl",
+    "license": "Attribution",
+    "src": "commons.wikimedia.org"
+  },
+  "pilot/cand-1.org&": {
+    "title": "Pilot boat at Landsort April 2012.jpg",
+    "creator": "Arild Vågen",
+    "license": "CC BY-SA 3.0",
+    "src": "commons.wikimedia.org"
+  },
+  "pilot/cand-2.org&": {
+    "title": "Thulin-Blériot XI replica.jpg",
+    "creator": "Stefan Krause, Germany",
+    "license": "FAL",
+    "src": "commons.wikimedia.org"
+  },
+  "pilot/cand-3.org&": {
+    "title": "Pilatus P3-03 P3-Flyers HB-RBP OTT 2013 02.jpg",
+    "creator": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "ndt/cand-0.org&": {
+    "title": "U.S. Marine Corps Cpl. Cedric L. Jones, an airframes collateral duty inspector assigned to",
+    "creator": "Sgt Paulo Keonaona",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ndt/cand-1.org&": {
+    "title": "HMLA-167 Night Crew Perform Aircraft Maintenance 130624-M-SA716-055.jpg",
+    "creator": "Sgt. Gabriela Garcia",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ndt/cand-2.org&": {
+    "title": "HMLA-167 Night Crew Perform Aircraft Maintenance 130624-M-SA716-078.jpg",
+    "creator": "Sgt. Gabriela Garcia",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ndt/cand-3.org&": {
+    "title": "U.S. Air Force AIRMAN First Class Michael Walters, Non-Destructive Inspector, 31st Mainten",
+    "creator": "Department of Defense. American Forces Information Service. ",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "loadmaster/cand-0.org&": {
+    "title": "U.S. Air Force Staff Sgt. Chris Fullmer, a C-17 Globemaster III aircraft loadmaster with t",
+    "creator": "SSgt Stephenie Wade",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "loadmaster/cand-1.org&": {
+    "title": "U.S. Air Force Senior Airman Christian McDevitt, a loadmaster with the 37th Airlift Squadr",
+    "creator": "A1C Jordan Castelan",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "loadmaster/cand-2.org&": {
+    "title": "U.S. Air Force SENIOR AIRMAN Thomas Elsworth, a C-17 Globemaster III cargo aircraft loadma",
+    "creator": "Department of Defense. American Forces Information Service. ",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "loadmaster/cand-3.org&": {
+    "title": "The loadmaster of a C-141B Starlifter aircraft guides a portable electric generator into t",
+    "creator": "Department of Defense. American Forces Information Service. ",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "marshaller/cand-0.org&": {
+    "title": "Sado Airport BN-2B.JPG",
+    "creator": "まも",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "marshaller/cand-1.org&": {
+    "title": "DF-ST-83-07415 An A-10 Thunderbolt II aircraft is marshalled off the runway apron upon its",
+    "creator": "TSGT Ken Hammond",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "marshaller/cand-2.org&": {
+    "title": "Strike Eagle Routine Maintenance (7015456).jpg",
+    "creator": "U.S. Air Force photo by Airman Olivia Gibson",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "marshaller/cand-3.org&": {
+    "title": "Liberty Wing evening operations (6507944).jpg",
+    "creator": "U.S. Air Force photo by Airman 1st Class Jessi Roth",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "avsec/cand-0.org&": {
+    "title": "Security Screening at the Denver Airport.jpg",
+    "creator": "Danpaluska",
+    "license": "CC0",
+    "src": "commons.wikimedia.org"
+  },
+  "avsec/cand-1.org&": {
+    "title": "Jomo Kenyatta International Airport vehicle screening station.jpg",
+    "creator": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "avsec/cand-2.org&": {
+    "title": "Brisbane Airport Domestic Terminal new security screening entry point, Jan 2026.jpg",
+    "creator": "DaHuzyBru",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "avsec/cand-3.org&": {
+    "title": "Brisbane Airport Domestic Terminal new central security screening area, Jan 2026 01.jpg",
+    "creator": "DaHuzyBru",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "arff/cand-0.org&": {
+    "title": "Republic Airport Fire Rescue Patch.png",
+    "creator": "Republic Airport Fire Rescue",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "arff/cand-1.org&": {
+    "title": "KM23- Chuuk Aircraft Rescue Fire Fighting Training (7976072).jpg",
+    "creator": "U.S. Marine Corps photo by Lance Cpl. Trent A. Henry",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "arff/cand-2.org&": {
+    "title": "KM23- Chuuk Aircraft Rescue Fire Fighting Training (7976074).jpg",
+    "creator": "U.S. Marine Corps photo by Lance Cpl. Trent A. Henry",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "arff/cand-3.org&": {
+    "title": "KM23- Chuuk Aircraft Rescue Fire Fighting Training (7976075).jpg",
+    "creator": "U.S. Marine Corps photo by Lance Cpl. Trent A. Henry",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-navigator/cand-0.jpg": {
+    "title": "Tornado navigator DN-SD-01-05054.JPEG",
+    "creator": "PH1 TODD P. CICHONOWICZ, USN",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-navigator/cand-1.jpg": {
+    "title": "US Navy 050111-N-1444C-004 Royal Air Force Flight Lt. Ronnie Trasler (captain), Flying Off",
+    "creator": "\nU.S. Navy photo by Photographer's Mate Class 2nd Peter J. C",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-navigator/cand-2.jpg": {
+    "title": "US Navy 040818-N-2559S-013 Patrol Squadron Three Zero (VP-30) navigator, Ensign Jeremy M. ",
+    "creator": "U.S. Navy photo by Photographer's Mate 2nd Class Alesha A. S",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-navigator/cand-3.jpg": {
+    "title": "Lancaster navigator WWII IWM CH 12288.jpg",
+    "creator": "Devon S A (Flt Lt), Royal Air Force official photographer",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-engineer/cand-0.jpg": {
+    "title": "Flight engineer station on board Lockheed Constellation N749NL.JPG",
+    "creator": "Felix Stember",
+    "license": "CC BY-SA 3.0",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-engineer/cand-1.jpg": {
+    "title": "US Navy 011028-N-1523C-005 Flight Engineer aboard P-3C.jpg",
+    "creator": "U.S. Navy Photo by Master Chief Photographer’s Mate Terry Co",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-engineer/cand-2.jpg": {
+    "title": "US Navy 040720-N-3658D-002 Flight Engineer Chief Aviation Electrician's Mate Jacob Bristow",
+    "creator": "U.S. Navy photo by Photographer's Mate 1st Class Brad Dillon",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "flight-engineer/cand-3.jpg": {
+    "title": "ETHBIB.Bildarchiv 259179 Flight Engineer Jakob Kübler im Cockpit einer Boeing 747-257B der",
+    "creator": "\nSwissair",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "cabin-crew/cand-0.jpg": {
+    "title": "Garuda Indonesia Flight Attendants Serving Refreshment.jpg",
+    "creator": "Gunawan Kartapranata",
+    "license": "CC BY-SA 3.0",
+    "src": "commons.wikimedia.org"
+  },
+  "cabin-crew/cand-1.jpg": {
+    "title": "Emirates employees at the inaugural flight to Brussels.jpg",
+    "creator": "Brussels Airport/Aéroport de Bruxelles/Luchthaven Brussel",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "cabin-crew/cand-2.jpg": {
+    "title": "Emirates flight attendant in the Airbus A380 bar.jpg",
+    "creator": "Brussels Airport",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "cabin-crew/cand-3.jpg": {
+    "title": "Nelly Diener cropped.jpg",
+    "creator": "Swissair",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "ems/cand-0.jpg": {
+    "title": "North West Air Ambulance G-NWAA (3).jpg",
+    "creator": "North West Air Ambulance",
+    "license": "CC BY 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "ems/cand-1.jpg": {
+    "title": "U.S. Army Spc. Nicholas Mouyos, a flight medic, is on a hoist controlled by Spc. Giles Dun",
+    "creator": "Sgt. Harley Jelis",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ems/cand-2.jpg": {
+    "title": "Coast Guard Air Station Kodiak MH-60 Jayhawk helicopter crew safely returns from a medevac",
+    "creator": "Petty Officer 3rd Class Jonathan Lally",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ems/cand-3.jpg": {
+    "title": "Hampshire and Isle of Wight Air Ambulance crew re-loading G-HIOW on the Queen Alexandra Ho",
+    "creator": "Deirge Ó Dhaoinebeaga",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "heli/cand-0.jpg": {
+    "title": "Helicopter Cockpit Mil Mi-24D Hind.jpg",
+    "creator": "User Mike1024",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "heli/cand-1.jpg": {
+    "title": "Army Air Corps Pilot in the Cockpit of an Apache Helicopter MOD 45153321.jpg",
+    "creator": "Peter Davies",
+    "license": "OGL v1.0",
+    "src": "commons.wikimedia.org"
+  },
+  "heli/cand-2.jpg": {
+    "title": "A WAH64 Apache attack helicopter pilot holding the cyclic in the cockpit MOD 45148278.jpg",
+    "creator": "Graeme Main",
+    "license": "OGL v1.0",
+    "src": "commons.wikimedia.org"
+  },
+  "heli/cand-3.jpg": {
+    "title": "Classroom to cockpit- Day in the life of a student helicopter pilot (12001993994).jpg",
+    "creator": "Fort Rucker",
+    "license": "CC BY 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "test/cand-0.jpg": {
+    "title": "Test Pilot John A. Manke and M2-F3 Lifting Body - GPN-2000-000207.jpg",
+    "creator": "NASA",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "test/cand-1.jpg": {
+    "title": "Test pilot with Convair XFY-1 c1954.jpeg",
+    "creator": "U.S. Navy",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "test/cand-2.jpg": {
+    "title": "Kelly Latimer, Dryden's first female research test pilot (5134455019).jpg",
+    "creator": "NASA on The Commons",
+    "license": "No restrictions",
+    "src": "commons.wikimedia.org"
+  },
+  "test/cand-3.jpg": {
+    "title": "Test pilots 1952 - Walker, Butchart, and Jones (E-676).jpg",
+    "creator": "NASA Armstrong Flight Research Center / NASA",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ferry/cand-0.jpg": {
+    "title": "C130 cockpit.jpg",
+    "creator": "\nPhotographer's Mate 2nd Class Saul McSween, US Navy",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ferry/cand-1.jpg": {
+    "title": "Cockpit View PR-AVP A320-214 msn 4891 (6349154954).jpg",
+    "creator": "Joao Carlos Medau from Campinas, Brazil",
+    "license": "CC BY 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "ferry/cand-2.jpg": {
+    "title": "Pauline Gower, Commandant of the Air Transport Auxiliary Women's Section, waving from the ",
+    "creator": "\nDaventry B J H (Mr), Royal Air Force official photographer",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ferry/cand-3.jpg": {
+    "title": "Sikorsky S-43, Fantasy of Flight aircraft resoration shop.jpg",
+    "creator": "Eric Friedebach",
+    "license": "CC BY 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "instructor/cand-0.jpg": {
+    "title": "US Navy 050622-N-6630C-010 Flight Instructor Lt. Jason Wells, assigned to Training Squadro",
+    "creator": "U.S. Navy photo by Sheri L. Crowe",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "instructor/cand-1.jpg": {
+    "title": "US Navy 050803-N-0295M-078 Flight Instructor, U.S. Marine Corps Maj. Michael Dehner, right",
+    "creator": "U.S. Navy photo by Photographer’s Mate 2nd Class Daniel J. M",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "instructor/cand-2.jpg": {
+    "title": "150408-F-IJ798-085 Lt. Kinder McCullough, 435th FTS Female instructor pilot student, adjus",
+    "creator": "U.S. Air Force photo by Joel Martinez",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "instructor/cand-3.jpg": {
+    "title": "Flight Zone simulators at the Aerospace Museum of California.jpg",
+    "creator": "LEHarrison",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "examiner/cand-0.jpg": {
+    "title": "130110-f-oc707-000 Female A-10 Thunderbolt II Pilot Maj. Olivia Elliott examines the LITEN",
+    "creator": "U.S. Air Force photo / Samuel King Jr.",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "examiner/cand-1.jpg": {
+    "title": "130110-f-oc707-002 Female Fighter Pilot Maj. Olivia Elliott examines the logbook for her A",
+    "creator": "U.S. Air Force photo / Samuel King Jr.",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "examiner/cand-2.jpg": {
+    "title": "S03-23-177 - STS-003 - Pilot Fullerton examines Insect Flight Motion Study - DPLA - 4773e2",
+    "creator": "National Aeronautics and Space Administration. Lyndon B. Joh",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "examiner/cand-3.jpg": {
+    "title": "No. 9 Squadron pilots examine the newly issued M16 at Vung Tau Air Base.jpg",
+    "creator": "Westbury, Gerald Wallace",
+    "license": "CC0",
+    "src": "commons.wikimedia.org"
+  },
+  "student/cand-0.jpg": {
+    "title": "Student pilot training (16615154568).jpg",
+    "creator": "US Air Force from USA",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "student/cand-1.jpg": {
+    "title": "Miami-Dade Junior College student pilot training in a DC-3 at the school of aviation (4176",
+    "creator": "State Library and Archives of Florida",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "student/cand-2.jpg": {
+    "title": "Become A Pilot - Flight Training Programs.jpg",
+    "creator": "Johnpilot",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "student/cand-3.jpg": {
+    "title": "2nd Lt. Rosaria, 47th Flying Training Wing international student pilot, Capt. Curtis Billi",
+    "creator": "Senior Airman David Phaff",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "drone/cand-0.jpg": {
+    "title": "Drone UAV 4X-UEC.jpg",
+    "creator": "Mussi Katz",
+    "license": "CC0",
+    "src": "commons.wikimedia.org"
+  },
+  "drone/cand-1.jpg": {
+    "title": "Mohajer-1 UAV with drone operator unit.jpg",
+    "creator": "AnonymousUnknown author",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "drone/cand-2.jpg": {
+    "title": "Australian UAV Service drone operator at beach monitoring station.jpg",
+    "creator": "JaredMcKenzie",
+    "license": "CC0",
+    "src": "commons.wikimedia.org"
+  },
+  "drone/cand-3.jpg": {
+    "title": "Uav operator 148th arty brig.webp",
+    "creator": "Ministry of Defense of Ukraine",
+    "license": "CC BY 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "military/cand-0.jpg": {
+    "title": "Defense.gov News Photo 060803-F-2907C-107.jpg",
+    "creator": "Master Sgt. Lance Cheung, U.S. Air Force",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "military/cand-1.jpg": {
+    "title": "130110-f-oc707-002 Female Fighter Pilot Maj. Olivia Elliott examines the logbook for her A",
+    "creator": "U.S. Air Force photo / Samuel King Jr.",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "military/cand-2.jpg": {
+    "title": "USAF Female F-15 Fighter Pilot Maj. Ashley Rolfe 2764434.jpg",
+    "creator": "Photo by Master Sgt. Julie Avey",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "military/cand-3.jpg": {
+    "title": "USAF Female F-15 Fighter Pilot Maj. Ashley Rolfe 2764436.jpg",
+    "creator": "Photo by Master Sgt. Julie Avey",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "atc/cand-0.jpg": {
+    "title": "Air traffic controller schiphol tower.jpg",
+    "creator": "Mark Brouwer",
+    "license": "CC BY-SA 2.5",
+    "src": "commons.wikimedia.org"
+  },
+  "atc/cand-1.jpg": {
+    "title": "US Navy 021114-N-0226M-001 On duty in the base air traffic control tower, Air Traffic Cont",
+    "creator": "U.S. Navy photo by Chief Photographer’s Mate Mahlon K. Mille",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "atc/cand-2.jpg": {
+    "title": "US Navy 040707-N-6551H-037 Air Traffic Controller 2nd Class Eric Calbang, Chief Air Traffi",
+    "creator": "U.S. Navy photo by Photographer's Mate 1st Class Michelle R.",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "atc/cand-3.jpg": {
+    "title": "Air traffic controller Skyguide at Airport Zurich.jpg",
+    "creator": "Petar Marjanovic",
+    "license": "CC BY-SA 3.0",
+    "src": "commons.wikimedia.org"
+  },
+  "dispatcher/cand-0.jpg": {
+    "title": "Flugdienstberaterlizenz - Flight Operations Officer Licence.png",
+    "creator": "MichiLi90",
+    "license": "CC BY-SA 3.0",
+    "src": "commons.wikimedia.org"
+  },
+  "dispatcher/cand-1.jpg": {
+    "title": "Wing Petugas Operasi Penerbangan (Flight Operation Officer).png",
+    "creator": "Anritora",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "dispatcher/cand-2.jpg": {
+    "title": "100th AMXS supports KC-135 flight operations (6322872).jpg",
+    "creator": "U.S. Air Force photo by Airman 1st Class Joseph Barron",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "dispatcher/cand-3.jpg": {
+    "title": "St. Louis Post-Dispatch of St. Louis, Missouri on August 2, 1943.jpg",
+    "creator": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ame/cand-0.jpg": {
+    "title": "US Navy 030605-N-0413R-002 Aviation Structural Mechanic Airman Robert Rydwin from Bayonne,",
+    "creator": "U.S. Navy photo by Photographer’s Mate Airman Shannon Renfro",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ame/cand-1.jpg": {
+    "title": "US Navy 070403-N-2659P-054 Aviation Structural Mechanic Airman Joshua Burton, left, and Av",
+    "creator": "U.S. Navy photo by Mass Communication Specialist 3rd Class P",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ame/cand-2.jpg": {
+    "title": "US Navy 031119-N-9769P-020 Aviation Structural Mechanic 3rd Class Seth Ignasiak displays a",
+    "creator": "U.S. Navy photo by Photographer's Mate 2nd Class Jayme Pasto",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "ame/cand-3.jpg": {
+    "title": "US Navy 081112-N-7918H-004 Aviation Machinist Mate 2nd class Prince Agyemang and Aviation ",
+    "creator": "U.S. Navy photo by Mass Communication Specialist 3rd Class J",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "avionics/cand-0.jpg": {
+    "title": "US Navy 060504-N-7981E-012 Aviation Electronics Technician Airman Gary Kopf uses an oscill",
+    "creator": "U.S. Navy photo by Photographer's Mate Airman James R. Evans",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "avionics/cand-1.jpg": {
+    "title": "Avionics Technician Rodney Burroughs, circa 1968.jpg",
+    "creator": "Archives Branch, USMC History Division",
+    "license": "CC BY 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "avionics/cand-2.jpg": {
+    "title": "Avionics Airmen- back shop behind the scenes keeping Aircraft mission capable (8228712).jp",
+    "creator": "U.S. Air Force AFCENT by Senior Airman Sarah Williams",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "avionics/cand-3.jpg": {
+    "title": "Avionics Airmen- back shop behind the scenes keeping Aircraft mission capable (8228714).jp",
+    "creator": "U.S. Air Force AFCENT by Senior Airman Sarah Williams",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "aero-eng/cand-0.jpg": {
+    "title": "Apollo 13 Mailbox at Mission Control.jpg",
+    "creator": "NASA",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "aero-eng/cand-1.jpg": {
+    "title": "Malcolm Macdonald (engineer) July 2018 headshot.jpg",
+    "creator": "uk gov",
+    "license": "OGL 3",
+    "src": "commons.wikimedia.org"
+  },
+  "aero-eng/cand-2.jpg": {
+    "title": "Eileen Collins (S93-E-5033, 1999-07-24).jpg",
+    "creator": "This image or video was catalogued by Lyndon B. Johnson Spac",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "aero-eng/cand-3.jpg": {
+    "title": "NanoAvionics Production.jpg",
+    "creator": "Ievag",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "fuel/cand-0.jpg": {
+    "title": "20080406165033!V-22 Osprey refueling edit1.jpg",
+    "creator": "Chief Petty Officer Joe Kane (U.S. Navy)",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "fuel/cand-1.jpg": {
+    "title": "2nd Air Refueling Squadron refuels B-2's 161110-F-GV347-141.jpg",
+    "creator": "Senior Airman Keith James",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "fuel/cand-2.jpg": {
+    "title": "A U.S. Air Force 509th Bomb Wing, B-2 Spirit bomber aircraft, prepares for a refueling by ",
+    "creator": "Department of Defense. American Forces Information Service. ",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "fuel/cand-3.jpg": {
+    "title": "Refueling Eagles (6184866).jpg",
+    "creator": "U.S. Air Force photo by Tech. Sgt. Emerson Nunez",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "pax/cand-0.jpg": {
+    "title": "Passengers' body temperature check in KBP (3).jpg",
+    "creator": "Vasyatka1",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "pax/cand-1.jpg": {
+    "title": "Passengers' body temperature check in KBP (2).jpg",
+    "creator": "Vasyatka1",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "pax/cand-2.jpg": {
+    "title": "Passengers' body temperature check in KBP (1).jpg",
+    "creator": "Vasyatka1",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "pax/cand-3.jpg": {
+    "title": "Passengers' body temperature check in KBP (6).jpg",
+    "creator": "Vasyatka1",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "warehouse/cand-0.jpg": {
+    "title": "Benair Freight warehouse, Manchester Airport Cargo - geograph.org.uk - 2755748.jpg",
+    "creator": "Peter Bond ",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "warehouse/cand-1.jpg": {
+    "title": "515 AMOW-CC, CCC get hands-on at 733 AMS freight warehouse (9997933).jpg",
+    "creator": "U.S. Air Force photo by Staff Sgt. Shelby Williams",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "warehouse/cand-2.jpg": {
+    "title": "515 AMOW-CC, CCC get hands-on at 733 AMS freight warehouse (9997935).jpg",
+    "creator": "U.S. Air Force photo by Staff Sgt. Shelby Williams",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "warehouse/cand-3.jpg": {
+    "title": "515 AMOW-CC, CCC get hands-on at 733 AMS freight warehouse (9997940).jpg",
+    "creator": "U.S. Air Force photo by Staff Sgt. Shelby Williams",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "inspector/cand-0.jpg": {
+    "title": "Wildlife Inspector in Seattle dons protective gear before checking live primate shipment.j",
+    "creator": "United States Fish and Wildlife Service",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "inspector/cand-1.jpg": {
+    "title": "Ground Crew Working on Fleet Air Arm Aircraft at Rnas Yeovilton, September 1943 TR1276.jpg",
+    "creator": "\nRoyal Navy official photographer, Zimmerman E A (Lt)",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "inspector/cand-2.jpg": {
+    "title": "Task Force Corsair aircraft mechanics keep mighty choppers in the fight 120413-A-ZU930-006",
+    "creator": "Sgt. Ken Scar",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "inspector/cand-3.jpg": {
+    "title": "Airplanes - Materials - Aviation Material. Middle man is United States Government inspecto",
+    "creator": "\nUnknown authorUnknown author or not provided",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "investigator/cand-0.jpg": {
+    "title": "An A-10 recovery team member holds one of the thousands of pieces that the accident invest",
+    "creator": "Department of Defense. American Forces Information Service. ",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "investigator/cand-1.jpg": {
+    "title": "NTSB investigators document the wreckage of the aircraft involved in the mid-air collision",
+    "creator": "NTSBgov",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "investigator/cand-2.jpg": {
+    "title": "NTSB investigators document the wreckage of the aircraft involved in the mid-air collision",
+    "creator": "NTSBgov",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "investigator/cand-3.jpg": {
+    "title": "NTSB investigators document the wreckage of the aircraft involved in the mid-air collision",
+    "creator": "NTSBgov",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "tourism/cand-0.jpg": {
+    "title": "Travel agent counters at Franz Josef Strauss International Airport near Munich, Germany (T",
+    "creator": "User:Mattes",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "tourism/cand-1.jpg": {
+    "title": "AIRLINERS AT MAUI ISLAND. JET TRAVEL BETWEEN THE ISLANDS IS A CAUSE OF RAPID DEVELOPMENT. ",
+    "creator": "Charles O'Rear",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "tourism/cand-2.jpg": {
+    "title": "Avoiding travel through the United States banner 1.jpg",
+    "creator": "U.S. Customs and Border Protection",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "tourism/cand-3.jpg": {
+    "title": "Avoiding travel through the United States banner 2.jpg",
+    "creator": "U.S. Customs and Border Protection",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "gse/cand-0.jpg": {
+    "title": "Follow me car 1.jpg",
+    "creator": "",
+    "license": "CC BY-SA 3.0",
+    "src": "commons.wikimedia.org"
+  },
+  "gse/cand-1.jpg": {
+    "title": "Turkish air force transall c-160d followmecar arp.jpg",
+    "creator": "Adrian Pingstone",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "gse/cand-2.jpg": {
+    "title": "RAF CT Follow Me.jpg",
+    "creator": "Łukasz Golowanow",
+    "license": "Attribution",
+    "src": "commons.wikimedia.org"
+  },
+  "gse/cand-3.jpg": {
+    "title": "Follow-Me Car of CCK Air Force Base 20111112a.jpg",
+    "creator": "玄史生",
+    "license": "CC BY-SA 3.0",
+    "src": "commons.wikimedia.org"
+  },
+  "mro/cand-0.jpg": {
+    "title": "US Navy 050125-N-2198V-026 Aviation Intermediate Maintenance Department's (AIMD) jet shop ",
+    "creator": "U.S. Navy Photo by Photographer’s Mate Airman Crystal Vigil",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "mro/cand-1.jpg": {
+    "title": "Maintenance platoon conducts overhauls, keeps aircraft mission-ready and aircrews safe 130",
+    "creator": "Staff Sgt. Todd Pouliot",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "mro/cand-2.jpg": {
+    "title": "Randolph Field - 1938 - Engine Overhaul Class.jpg",
+    "creator": "United States Army Air Corps",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "mro/cand-3.jpg": {
+    "title": "Civil Air Patrol Base, Bar Harbor, Maine. Ground crew making a routine overhaul of a patro",
+    "creator": "Collier, John, Jr., 1913-1992, photographer",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "media/cand-0.jpg": {
+    "title": "Two photographers and plane. Photographer Sergey Riabsev – Russian AviaPhoto Team (8513021",
+    "creator": "Aleksandr Markin",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "media/cand-1.jpg": {
+    "title": "The photographer and a doggie on a plane wing (7456031710).jpg",
+    "creator": "Aleksandr Markin",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "media/cand-2.jpg": {
+    "title": "Aviation Discovery Centre Simulation Plane 2007.jpg",
+    "creator": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "media/cand-3.jpg": {
+    "title": "Transport - Air - Aircraft Publicity Caption An air Safaris plane over Tekapo Township Pho",
+    "creator": "Archives New Zealand",
+    "license": "CC BY 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "met/cand-0.jpg": {
+    "title": "2015-04-28 19 05 14 Meteorologist-In-Charge (MIC) desk at the National Weather Service Wea",
+    "creator": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "met/cand-1.jpg": {
+    "title": "JAMES GLAISHER 1809-1903 Astronomer Meteorologist and pioneer of weather forecasting lived",
+    "creator": "Spudgun67",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "met/cand-2.jpg": {
+    "title": "IBM 7090 console used by a meteorologist, 1965.jpg",
+    "creator": "Credit: U. S. Weather Bureau",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "met/cand-3.jpg": {
+    "title": "2022-05-05 01 43 22 Meteorologist-in-Charge's Office at the National Weather Service's Bal",
+    "creator": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "fiso/cand-0.jpg": {
+    "title": "Coleman Municipal Airport - Operations Building.jpg",
+    "creator": "United States Army Air Forces",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "fiso/cand-1.jpg": {
+    "title": "CBP officers conduct operations at Philadelphia International Airport (53923805602).jpg",
+    "creator": "CBP Photography",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "fiso/cand-2.jpg": {
+    "title": "CBP officers conduct operations at Philadelphia International Airport (53924944418).jpg",
+    "creator": "CBP Photography",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "fiso/cand-3.jpg": {
+    "title": "CBP officers conduct operations at Philadelphia International Airport (53925046789).jpg",
+    "creator": "CBP Photography",
+    "license": "Public domain",
+    "src": "commons.wikimedia.org"
+  },
+  "airport-ops/cand-0.jpg": {
+    "title": "What it means to be..tower pusher @ Brussels Airport (7975517658).jpg",
+    "creator": "Brussels  Airport from Belgium",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "airport-ops/cand-1.jpg": {
+    "title": "What it means to be..tower pusher @ Brussels Airport (7975517023).jpg",
+    "creator": "Brussels  Airport from Belgium",
+    "license": "CC BY-SA 2.0",
+    "src": "commons.wikimedia.org"
+  },
+  "airport-ops/cand-2.jpg": {
+    "title": "20140308 Airport ground operations.jpg",
+    "creator": "Sebaso",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  },
+  "airport-ops/cand-3.jpg": {
+    "title": "2016 airport ramp vehicles.jpg",
+    "creator": "Nicholas Hartmann",
+    "license": "CC BY-SA 4.0",
+    "src": "commons.wikimedia.org"
+  }
+}
