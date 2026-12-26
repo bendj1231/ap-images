@@ -1,0 +1,425 @@
+{
+  "country": "philippines",
+  "region": "APAC",
+  "totalSchools": 52,
+  "downloadedLogos": 49,
+  "missingLogos": 3,
+  "schools": [
+    {
+      "id": "flight-school-1",
+      "name": "Alpha Aviation Group (AAG)",
+      "website": "https://aag.aero",
+      "location": "Jose Abad Santos Avenue, Clark Freeport Zone, Pampanga, Philippines",
+      "logoFile": "alpha-aviation-group.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-2",
+      "name": "Omni Aviation Corporation",
+      "website": "https://omniaviationcorp.com",
+      "location": "Manuel A. Roxas Highway, Clark Freeport Zone, Pampanga, Philippines",
+      "logoFile": "omni-aviation-corporation.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-3",
+      "name": "CAE Philippines (PAAT)",
+      "website": "https://www.cae.com/civil-aviation/locations/asia-pacific/cae-philippines/",
+      "location": null,
+      "logoFile": "cae-philippines.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-4",
+      "name": "Delta Air International Aviation Academy (DAIAA)",
+      "website": "https://daiaa.edu.ph",
+      "location": "Plaridel, Bulacan, Philippines",
+      "logoFile": "delta-air-international-aviation-academy.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-5",
+      "name": "APG International Aviation Academy",
+      "website": null,
+      "location": "Mabalacat City, Pampanga, Philippines",
+      "logoFile": "apg-international-aviation-academy.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-6",
+      "name": "FDSA Aviation College",
+      "website": "https://fdsaaviation.com",
+      "location": "BKN Bldg., McArthur Hi-way, Dau, Mabalacat City, Pampanga, Philippines",
+      "logoFile": "fdsa-aviation-college.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-7",
+      "name": "All Asia Aviation Academy (AAA)",
+      "website": "https://aaa-central.com",
+      "location": "Iba Airport, Iba, Zambales, Philippines",
+      "logoFile": "all-asia-aviation-academy.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-8",
+      "name": "Leading Edge International Aviation Academy (LEIAAI)",
+      "website": "https://leadingedge.com.ph",
+      "location": null,
+      "logoFile": "leading-edge-international-aviation-academy.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-9",
+      "name": "Laminar Aviation, Inc.",
+      "website": "https://laminaraviation.com",
+      "location": null,
+      "logoFile": "laminar-aviation-inc.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-10",
+      "name": "AERO Equipt Aviation, Inc.",
+      "website": "https://aeroequiptaviation.ph",
+      "location": null,
+      "logoFile": "aero-equipt-aviation-inc.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-11",
+      "name": "Masters Flying School, Inc.",
+      "website": "https://mastersflyingschool.com",
+      "location": "Plaridel Airport, Bulacan, Philippines (Office: Pasay City, Metro Manila)",
+      "logoFile": "masters-flying-school-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-12",
+      "name": "Strike Wing Aviation Training Center, Inc.",
+      "website": "https://strikewingph.com",
+      "location": "Plaridel Airport, 0365 Lumang Bayan, Plaridel, Bulacan, Philippines",
+      "logoFile": "strike-wing-aviation-training-center-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-13",
+      "name": "Precision Flight Controls Philippines, Inc.",
+      "website": "https://pfcphil.com",
+      "location": "Plaridel Airport, Bulacan, Philippines (Admin: Pasay City)",
+      "logoFile": "precision-flight-controls-philippines-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-14",
+      "name": "Fliteline Aviation School, Inc.",
+      "website": "https://flitelineaviation.ph",
+      "location": "Plaridel Airport, 0380 Lumang Bayan, Plaridel, Bulacan, Philippines",
+      "logoFile": "fliteline-aviation-school-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-15",
+      "name": "Masters-Aviation Academy Inc. (MAAI)",
+      "website": null,
+      "location": "Lumang Bayan, Plaridel, Bulacan, Philippines",
+      "logoFile": "masters-aviation-academy-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-16",
+      "name": "Airworks Aviation Academy",
+      "website": "https://airworksph.com",
+      "location": null,
+      "logoFile": "airworks-aviation-academy.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-17",
+      "name": "Contrails International Aviation Academy (CIAAI)",
+      "website": "https://contrailsaviation.com.ph",
+      "location": "Lot 2797, General Aviation Road, Basak, Lapu-Lapu City, Cebu, Philippines",
+      "logoFile": "contrails-international-aviation-academy.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-18",
+      "name": "CATS Aero College, Inc.",
+      "website": "https://cats.edu.ph",
+      "location": "Salinas Drive, Lahug, Cebu City, Philippines",
+      "logoFile": "cats-aero-college-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-19",
+      "name": "Indiana Aerospace University (IAU)",
+      "website": "https://iau.com.ph",
+      "location": "IAU Town Center, Kagodoy Road, Basak, Lapu-Lapu City, Cebu, Philippines",
+      "logoFile": "indiana-aerospace-university.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-20",
+      "name": "Aeronavigation Academy International Philippines, Inc. (AAIPI)",
+      "website": "https://aeronavacademy.com",
+      "location": null,
+      "logoFile": "aeronavigation-academy-international-philippines-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-21",
+      "name": "Continental Aero Flying School, Inc. (CAFS)",
+      "website": "https://continentalaero.com",
+      "location": "Hangar 11, General Aviation Road, Basak, Lapu-Lapu City, Cebu, Philippines",
+      "logoFile": "continental-aero-flying-school-inc.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-22",
+      "name": "Philippine Airlines (PAL) Aviation School",
+      "website": "https://pal.com.ph",
+      "location": null,
+      "logoFile": "philippine-airlines-aviation-school.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-23",
+      "name": "Air Link International Aviation College (ALIAC)",
+      "website": "https://aliac.edu.ph",
+      "location": null,
+      "logoFile": "air-link-international-aviation-college.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-24",
+      "name": "PATTS College of Aeronautics",
+      "website": "https://patts.edu.ph",
+      "location": "Lombos Avenue, San Isidro, Parañaque City, Philippines",
+      "logoFile": "patts-college-of-aeronautics.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-25",
+      "name": "Sapphire International Aviation Academy (SIAA)",
+      "website": "https://sapphireaviationacademy.edu.ph",
+      "location": null,
+      "logoFile": "sapphire-international-aviation-academy.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-26",
+      "name": "WCC Aeronautical and Technological College (WCC ATC)",
+      "website": "https://wccaviation.com",
+      "location": "Binalonan Airfield, Brgy. Linmansangan, Binalonan, Pangasinan, Philippines",
+      "logoFile": "wcc-aeronautical-and-technological-college.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-27",
+      "name": "Eagle Air Academy, Inc. (EAA)",
+      "website": "https://eagleairacademyinc.net",
+      "location": "EAA Hangar, Marinduque Airport, Brgy. Masiga, Gasan, Marinduque, Philippines",
+      "logoFile": "eagle-air-academy-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-28",
+      "name": "St. Alexius College Flying School (SACFS)",
+      "website": null,
+      "location": "General Aviation Group, Old Airport Road, Sasa, Davao City, Philippines",
+      "logoFile": "st-alexius-college-flying-school.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-29",
+      "name": "MATS College of Technology",
+      "website": null,
+      "location": "R. Castillo Street, Agdao, Davao City, 8000 Davao del Sur, Philippines",
+      "logoFile": null,
+      "logoStatus": "missing"
+    },
+    {
+      "id": "flight-school-30",
+      "name": "Topflite Academy of Aviation, Inc.",
+      "website": "https://topfliteacademy.com",
+      "location": null,
+      "logoFile": "topflite-academy-of-aviation-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-31",
+      "name": "Cyclone Flying School, Inc.",
+      "website": null,
+      "location": "Cauayan Airport, San Fermin, Cauayan City, 3305 Isabela, Philippines",
+      "logoFile": null,
+      "logoStatus": "missing"
+    },
+    {
+      "id": "flight-school-32",
+      "name": "Echo Air International Aviation Academy, Inc. (EAIAAI)",
+      "website": "https://echoairinternational.com",
+      "location": null,
+      "logoFile": "echo-air-international-aviation-academy-inc.webp",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-33",
+      "name": "Camiguin Aviation Holdings, Inc.",
+      "website": "https://camiguinaviation.com",
+      "location": "Camiguin Airport, Lumad, Mambajao, Camiguin 9100, Philippines",
+      "logoFile": "camiguin-aviation-holdings-inc.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-34",
+      "name": "Orient Aviation Corporation",
+      "website": "https://orientaviationph.com",
+      "location": "Northsky Air Inc. Hangar, Tuguegarao Airport, Tuguegarao City, Cagayan, Philippines",
+      "logoFile": "orient-aviation-corporation.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-35",
+      "name": "FAST Aviation Academy, Inc.",
+      "website": "https://fastaviationacademy.com",
+      "location": "Domestic Road, Pasay City, Philippines (Flight Base: Lingayen Airport, Pangasinan)",
+      "logoFile": "fast-aviation-academy-inc.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-36",
+      "name": "Adventure Flight Education and Sports, Inc. (AFES)",
+      "website": "https://adventureflight.ph",
+      "location": "MCIAA, Lapu-Lapu City, Cebu, Philippines (Satellite: Old Airport Road, Davao City)",
+      "logoFile": "adventure-flight-education-and-sports-inc.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-37",
+      "name": "Echo Air International Aviation Academy, Inc. (EAIAAI)",
+      "website": "https://echoairinternational.com",
+      "location": null,
+      "logoFile": "echo-air-international-aviation-academy-inc-2.webp",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-38",
+      "name": "National Aviation Academy of the Philippines (NAAP)",
+      "website": "https://naap.edu.ph",
+      "location": "Piccio Garden, Villamor, Pasay City, Metro Manila, Philippines",
+      "logoFile": "national-aviation-academy-of-the-philippines.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-39",
+      "name": "FEATI University",
+      "website": "https://featiu.edu.ph",
+      "location": "Helios Street, Sta. Cruz, Manila, Philippines",
+      "logoFile": "feati-university.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-40",
+      "name": "Holy Angel University (HAU)",
+      "website": "https://hau.edu.ph",
+      "location": "#1 Holy Angel Avenue, Sto. Rosario Street, Angeles City, Pampanga, Philippines",
+      "logoFile": "holy-angel-university.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-41",
+      "name": "Cheynair Aviation Training Services, Inc.",
+      "website": "https://cheynairaviation.com",
+      "location": "Lot 21 MCIAA, General Aviation Area, Pajac, Lapu-Lapu City, Cebu, Philippines",
+      "logoFile": "cheynair-aviation-training-services-inc.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-42",
+      "name": "Helicopter Flight School",
+      "website": null,
+      "location": "Colorado, USA",
+      "logoFile": "helicopter-flight-school.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-43",
+      "name": "Pilipinas Space and Aviation Academy, Inc. (PSAAI)",
+      "website": "https://pilipinasspaceaviation.com",
+      "location": null,
+      "logoFile": "pilipinas-space-and-aviation-academy-inc.svg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-44",
+      "name": "Royhle Aviation Academy, Inc. International",
+      "website": "https://royhleaviation.com",
+      "location": null,
+      "logoFile": "royhle-aviation-academy-inc-international.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-45",
+      "name": "Secdea Aviation Corporation",
+      "website": null,
+      "location": null,
+      "logoFile": "secdea-aviation-corporation.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-46",
+      "name": "Southern Aeronautics and Holders, Inc. (SCC School of Aviation)",
+      "website": "https://aviation.scci.edu.ph",
+      "location": "San Jose Gusu, Zamboanga City, Zamboanga del Sur 7000, Philippines",
+      "logoFile": "southern-aeronautics-and-holders-inc.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-47",
+      "name": "Safe-Jet Hangar Aviation (Affiliated with Coastal Aviation Academy)",
+      "website": null,
+      "location": null,
+      "logoFile": null,
+      "logoStatus": "missing"
+    },
+    {
+      "id": "flight-school-48",
+      "name": "Precision Flight Controls Philippines, Inc. (PFCPI)",
+      "website": null,
+      "location": "Plaridel, Bulacan & Pasay City, Metro Manila, Philippines",
+      "logoFile": "precision-flight-controls-philippines-inc-2.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-49",
+      "name": "CAE Philippines (formerly PAAT)",
+      "website": null,
+      "location": "Clark Freeport Zone, Pampanga, Philippines",
+      "logoFile": "cae-philippines-2.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-50",
+      "name": "Sputnik Aviation",
+      "website": null,
+      "location": "Philippines",
+      "logoFile": "sputnik-aviation.png",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-51",
+      "name": "NEWSIM (New Simulator Center)",
+      "website": null,
+      "location": "Makati City, Metro Manila, Philippines",
+      "logoFile": "newsim.jpg",
+      "logoStatus": "downloaded"
+    },
+    {
+      "id": "flight-school-52",
+      "name": "Airways Aviation Academy Philippines",
+      "website": "https://www.flugschule-hamburg.de",
+      "location": "Pasay City, Metro Manila, Philippines",
+      "logoFile": "airways-aviation-academy-philippines.jpg",
+      "logoStatus": "downloaded"
+    }
+  ]
+}
