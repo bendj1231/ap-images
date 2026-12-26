@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="630"
+   height="630"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.5 r10040"
+   sodipodi:docname="Arab_Emirates_AF_roundel.svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1"
+     inkscape:cx="204.76899"
+     inkscape:cy="409.83854"
+     inkscape:document-units="px"
+     inkscape:current-layer="g3966"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1600"
+     inkscape:window-height="838"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-21.449592,-20.21933)">
+    <g
+       id="g3007">
+      <circle
+         transform="translate(21.449592,20.21933)"
+         id="circle3010"
+         r="315"
+         cy="315"
+         cx="315"
+         sodipodi:cx="315"
+         sodipodi:cy="315"
+         sodipodi:rx="315"
+         sodipodi:ry="315"
+         style="fill:#00843D"
+         d="M 630,315 C 630,488.9697 488.9697,630 315,630 141.0303,630 0,488.9697 0,315 0,141.0303 141.0303,0 315,0 488.9697,0 630,141.0303 630,315 z" />
+      <circle
+         transform="translate(21.449592,20.21933)"
+         id="circle3012"
+         r="203"
+         cy="315"
+         cx="315"
+         sodipodi:cx="315"
+         sodipodi:cy="315"
+         sodipodi:rx="203"
+         sodipodi:ry="203"
+         style="fill:#ffffff"
+         d="m 518,315 c 0,112.1138 -90.8862,203 -203,203 -112.1138,0 -203,-90.8862 -203,-203 0,-112.1138 90.8862,-203 203,-203 112.1138,0 203,90.8862 203,203 z" />
+      <g
+         style="fill:#ff0000"
+         clip-path="url(#r)"
+         id="g3966"
+         transform="matrix(1.0705835,0.32765306,-0.32765306,1.0705835,-5680.6255,161.43728)">
+        <path
+           style="fill:#C8102E;fill-opacity:1"
+           d="M 315 0 C 275.99966 0 238.65923 7.1051189 204.1875 20.0625 L 279.375 346.125 L 315.1875 270.3125 L 348.59375 346.125 L 424.21875 19.46875 C 390.1851 6.8842022 353.40774 0 315 0 z "
+           transform="matrix(0.8540716,-0.2613894,0.2613894,0.8540716,4833.0675,-1611.0722)"
+           id="path3968" />
+      </g>
+      <circle
+         transform="translate(21.449592,20.21933)"
+         id="circle3023"
+         r="90"
+         cy="315"
+         cx="315"
+         sodipodi:cx="315"
+         sodipodi:cy="315"
+         sodipodi:rx="90"
+         sodipodi:ry="90"
+         style="fill:#010101"
+         d="m 405,315 c 0,49.70563 -40.29437,90 -90,90 -49.70563,0 -90,-40.29437 -90,-90 0,-49.70563 40.29437,-90 90,-90 49.70563,0 90,40.29437 90,90 z" />
+    </g>
+  </g>
+</svg>
